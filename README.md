@@ -1,51 +1,58 @@
-# ZouviroWiki Android
+# ZouviroWiki for Android
 
-A modular, offline-first Android platform for game wikis.
+[ZouviroWiki](https://github.com/N4choiR/ZouviroWiki-Android) is an Android application platform dedicated to providing comprehensive and accessible information about video games.
 
-## Overview
+It aims to bring game-related information, guides, maps, items, weapons, and other useful content together in one place, with an offline-first experience and support for multiple languages.
 
-ZouviroWiki Android is the Android implementation of the ZouviroWiki platform, designed to provide standalone, fully offline game wiki applications using a shared and reusable architecture.
+This repository contains the official source code for ZouviroWiki for Android.
 
-Each game wiki is organized as an independent application module, while common functionality and infrastructure are shared across the platform.
+## Applications
 
-The first application is **Counter-Strike 2 Wiki**.
+ZouviroWiki provides dedicated wiki applications for different games. Each application includes carefully organized content and information specific to its game.
 
-## Goals
+The first application is dedicated to **Counter-Strike 2**.
 
-- Fully offline functionality
-- No backend or hosting requirements
-- Modular architecture for multiple game wikis
-- Reusable shared components and features
-- Persian and English language support
-- Light and dark themes
-- Local search and favorites
-- Native Android experience
+More games and applications will be added over time.
+
+## Features
+
+- Offline access to game information.
+- English and Persian language support.
+- Light and dark themes.
+- Organized game content and categories.
+- Search through wiki content.
+- Modular architecture for supporting multiple games.
+
+## Download
+
+Official releases are available on GitHub:
+
+[**Download ZouviroWiki**](https://github.com/N4choiR/ZouviroWiki-Android/releases)
 
 ## Technology Stack
 
 - Kotlin
 - Jetpack Compose
-- Android SDK
-- Room / SQLite
+- Room
 - DataStore
-- Gradle
+- Navigation Compose
 
-## Project Structure
+## Compilation Guide
 
-- `apps/` - Standalone game wiki applications
-- `core/` - Shared application components and infrastructure
-- `games/` - Game-specific content and configuration
-- `docs/` - Project documentation
-- `gradle/` - Gradle configuration and build logic
+The project can be opened and built using Android Studio with the required Android SDK.
 
-## First Application
+Clone the repository:
 
-### Counter-Strike 2 Wiki
+```bash
+git clone https://github.com/N4choiR/ZouviroWiki-Android.git
+```
 
-An unofficial, community-oriented offline reference application for Counter-Strike 2.
+Open the project in Android Studio to explore the source code and build the application.
 
-Not affiliated with or endorsed by Valve.
+## Localization
+
+ZouviroWiki currently supports English and Persian (Farsi).
 
 ## License
 
-License to be determined.
+See the [LICENSE](LICENSE) file for licensing information.

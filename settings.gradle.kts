@@ -44,3 +44,7 @@ include(":core:theme")
 include(":core:ui")
 
 include(":games:cs2")
+
+
+include(":apps:dota2")
+include(":games:dota2")

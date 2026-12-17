@@ -1,0 +1,56 @@
+﻿[
+  {
+    "id": "axe",
+    "category": "heroes",
+    "title": {
+      "en": "Axe",
+      "fa": "آکس"
+    },
+    "description": {
+      "en": "A durable strength hero who excels at initiating fights and disrupting enemy formations.",
+      "fa": "قهرمانی قدرتمند و مقاوم که در شروع نبردها و برهم زدن آرایش دشمنان مهارت دارد."
+    },
+    "tags": ["strength", "initiator", "durable", "melee"],
+    "fields": {
+      "attribute": "Strength",
+      "attack_type": "Melee",
+      "roles": "Initiator, Durable, Disabler"
+    }
+  },
+  {
+    "id": "pudge",
+    "category": "heroes",
+    "title": {
+      "en": "Pudge",
+      "fa": "پاج"
+    },
+    "description": {
+      "en": "A strength hero known for hooking enemies and controlling fights with powerful disables.",
+      "fa": "قهرمانی قدرتمند که با قلاب خود دشمنان را شکار می‌کند و با توانایی‌های کنترلی نبرد را تحت تأثیر قرار می‌دهد."
+    },
+    "tags": ["strength", "disabler", "initiator", "melee"],
+    "fields": {
+      "attribute": "Strength",
+      "attack_type": "Melee",
+      "roles": "Disabler, Initiator, Durable"
+    }
+  },
+  {
+    "id": "invoker",
+    "category": "heroes",
+    "title": {
+      "en": "Invoker",
+      "fa": "اینووکر"
+    },
+    "description": {
+      "en": "An intelligence hero with a complex spell system and a wide range of abilities.",
+      "fa": "قهرمانی باهوش با سیستم جادویی پیچیده و مجموعه گسترده‌ای از توانایی‌ها."
+    },
+    "tags": ["intelligence", "ranged", "nuker", "disabler"],
+    "fields": {
+      "attribute": "Intelligence",
+      "attack_type": "Ranged",
+      "roles": "Carry, Nuker, Disabler, Escape"
+    }
+  }
+]

@@ -1,0 +1,56 @@
+﻿[
+  {
+    "id": "axe-berserkers-call",
+    "category": "abilities",
+    "title": {
+      "en": "Berserker's Call",
+      "fa": "فراخوان جنگجوی آکس"
+    },
+    "description": {
+      "en": "Axe taunts nearby enemy units, forcing them to attack him while gaining bonus armor.",
+      "fa": "آکس دشمنان نزدیک را مجبور می‌کند به او حمله کنند و هم‌زمان زره بیشتری به دست می‌آورد."
+    },
+    "tags": ["axe", "disable", "taunt"],
+    "fields": {
+      "hero": "Axe",
+      "type": "Active",
+      "target": "Area"
+    }
+  },
+  {
+    "id": "pudge-meat-hook",
+    "category": "abilities",
+    "title": {
+      "en": "Meat Hook",
+      "fa": "قلاب پاج"
+    },
+    "description": {
+      "en": "Pudge launches a hook that pulls the first enemy unit it hits toward him.",
+      "fa": "پاج قلابی پرتاب می‌کند که اولین واحد دشمن برخوردکرده را به سمت او می‌کشد."
+    },
+    "tags": ["pudge", "disable", "hook"],
+    "fields": {
+      "hero": "Pudge",
+      "type": "Active",
+      "target": "Unit"
+    }
+  },
+  {
+    "id": "invoker-sun-strike",
+    "category": "abilities",
+    "title": {
+      "en": "Sun Strike",
+      "fa": "ضربه خورشیدی"
+    },
+    "description": {
+      "en": "Invoker summons a devastating solar strike at a chosen location.",
+      "fa": "اینووکر در نقطه انتخاب‌شده یک حمله خورشیدی قدرتمند فرود می‌آورد."
+    },
+    "tags": ["invoker", "damage", "global"],
+    "fields": {
+      "hero": "Invoker",
+      "type": "Active",
+      "target": "Point"
+    }
+  }
+]

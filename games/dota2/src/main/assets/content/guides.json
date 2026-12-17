@@ -1,0 +1,53 @@
+﻿[
+  {
+    "id": "beginner-guide",
+    "category": "guides",
+    "title": {
+      "en": "Beginner's Guide",
+      "fa": "راهنمای شروع بازی"
+    },
+    "description": {
+      "en": "Learn the basics of Dota 2, including lanes, roles, objectives and teamwork.",
+      "fa": "با اصول اولیه دوتا ۲ شامل مسیرها، نقش‌ها، اهداف بازی و کار تیمی آشنا شوید."
+    },
+    "tags": ["beginner", "basics", "gameplay"],
+    "fields": {
+      "difficulty": "Beginner",
+      "topic": "Basics"
+    }
+  },
+  {
+    "id": "hero-roles",
+    "category": "guides",
+    "title": {
+      "en": "Understanding Hero Roles",
+      "fa": "آشنایی با نقش قهرمان‌ها"
+    },
+    "description": {
+      "en": "Understand the five positions and how each role contributes to the team.",
+      "fa": "با پنج پوزیشن بازی و نقش هرکدام در موفقیت تیم آشنا شوید."
+    },
+    "tags": ["roles", "positions", "strategy"],
+    "fields": {
+      "difficulty": "Beginner",
+      "topic": "Roles"
+    }
+  },
+  {
+    "id": "itemization",
+    "category": "guides",
+    "title": {
+      "en": "Itemization Basics",
+      "fa": "آموزش انتخاب آیتم"
+    },
+    "description": {
+      "en": "Learn how to choose items based on your hero, opponents and match situation.",
+      "fa": "یاد بگیرید با توجه به قهرمان خود، حریفان و شرایط مسابقه آیتم مناسب انتخاب کنید."
+    },
+    "tags": ["items", "strategy", "beginner"],
+    "fields": {
+      "difficulty": "Beginner",
+      "topic": "Items"
+    }
+  }
+]

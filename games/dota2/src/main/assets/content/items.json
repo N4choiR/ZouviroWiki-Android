@@ -1,0 +1,53 @@
+﻿[
+  {
+    "id": "blink-dagger",
+    "category": "items",
+    "title": {
+      "en": "Blink Dagger",
+      "fa": "بلینک دگر"
+    },
+    "description": {
+      "en": "An item that allows its owner to teleport a short distance, enabling quick initiation or escape.",
+      "fa": "آیتمی که امکان جابه‌جایی سریع در فاصله‌ای کوتاه را فراهم می‌کند و برای شروع نبرد یا فرار کاربرد دارد."
+    },
+    "tags": ["mobility", "active", "core-item"],
+    "fields": {
+      "type": "Active",
+      "category": "Mobility"
+    }
+  },
+  {
+    "id": "black-king-bar",
+    "category": "items",
+    "title": {
+      "en": "Black King Bar",
+      "fa": "بلک کینگ بار"
+    },
+    "description": {
+      "en": "An item that grants a spell immunity effect for a limited duration.",
+      "fa": "آیتمی که برای مدت محدودی در برابر بسیاری از اثرات جادویی محافظت ایجاد می‌کند."
+    },
+    "tags": ["defense", "active", "core-item"],
+    "fields": {
+      "type": "Active",
+      "category": "Survivability"
+    }
+  },
+  {
+    "id": "power-treads",
+    "category": "items",
+    "title": {
+      "en": "Power Treads",
+      "fa": "پاور تردز"
+    },
+    "description": {
+      "en": "Boots that provide attack speed and allow switching between attributes.",
+      "fa": "چکمه‌ای که سرعت حمله را افزایش می‌دهد و امکان تغییر ویژگی اصلی را فراهم می‌کند."
+    },
+    "tags": ["boots", "movement", "attributes"],
+    "fields": {
+      "type": "Passive",
+      "category": "Movement"
+    }
+  }
+]

@@ -42,9 +42,7 @@ class Dota2ContentRepository(
         }
     }
 
-    override suspend fun getAll(): List<GameContent> {
-        return loadContent()
-    }
+    override suspend fun getAll(): List<GameContent> = loadContent()
 
     override suspend fun getByCategory(category: String): List<GameContent> {
         return loadContent().filter {
@@ -56,22 +54,41 @@ class Dota2ContentRepository(
         return loadContent().firstOrNull { it.id == id }
     }
 
-    override suspend fun search(query: String): List<GameContent> {
-        val normalizedQuery = query.trim()
+    private fun normalize(value: String): String {
+        return value
+            .lowercase()
+            .replace('ي', 'ی')
+            .replace('ك', 'ک')
+            .replace('أ', 'ا')
+            .replace('إ', 'ا')
+            .replace('آ', 'ا')
+            .trim()
+    }
 
-        if (normalizedQuery.isBlank()) {
-            return emptyList()
-        }
+    override suspend fun search(query: String): List<GameContent> {
+        val normalizedQuery = normalize(query)
+        if (normalizedQuery.isBlank()) return emptyList()
+
+        val queryWords = normalizedQuery
+            .split(Regex("\\s+"))
+            .filter { it.isNotBlank() }
 
         return loadContent().filter { item ->
-            item.title.en.contains(normalizedQuery, ignoreCase = true) ||
-                item.title.fa.contains(normalizedQuery, ignoreCase = true) ||
-                item.description.en.contains(normalizedQuery, ignoreCase = true) ||
-                item.description.fa.contains(normalizedQuery, ignoreCase = true) ||
-                item.category.contains(normalizedQuery, ignoreCase = true) ||
-                item.tags.any {
-                    it.contains(normalizedQuery, ignoreCase = true)
-                }
+            val searchableText = normalize(
+                listOf(
+                    item.title.en,
+                    item.title.fa,
+                    item.description.en,
+                    item.description.fa,
+                    item.category,
+                    item.tags.joinToString(" "),
+                    item.fields.values.joinToString(" ")
+                ).joinToString(" ")
+            )
+
+            queryWords.all { word ->
+                searchableText.contains(word)
+            }
         }
     }
 }

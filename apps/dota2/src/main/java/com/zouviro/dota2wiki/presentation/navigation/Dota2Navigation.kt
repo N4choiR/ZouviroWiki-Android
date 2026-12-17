@@ -10,13 +10,13 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Favorite
@@ -33,13 +33,18 @@ import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.zouviro.dota2wiki.presentation.home.Dota2ViewModel
+import com.zouviro.dota2wiki.presentation.home.HomeScreen
+import com.zouviro.games.dota2.content.Dota2ContentRepository
 
 private data class DotaDestination(
     val route: String,
@@ -57,6 +62,18 @@ private val destinations = listOf(
 @Composable
 fun Dota2Navigation() {
     val navController = rememberNavController()
+
+    val context = LocalContext.current
+    val repository = remember(context) {
+        Dota2ContentRepository(context.applicationContext)
+    }
+
+    val homeViewModel: Dota2ViewModel = viewModel(
+        factory = remember(repository) {
+            Dota2ViewModel.factory(repository)
+        }
+    )
+
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = backStackEntry?.destination
 
@@ -91,7 +108,16 @@ fun Dota2Navigation() {
                 .padding(innerPadding)
         ) {
             composable("home") {
-                DotaPlaceholderScreen("Dota 2 Wiki")
+                HomeScreen(
+                    viewModel = homeViewModel,
+                    language = "en",
+                    onCategoryClick = { category ->
+                        homeViewModel.selectCategory(category)
+                    },
+                    onItemClick = {
+                        navController.navigate("explore")
+                    }
+                )
             }
 
             composable("explore") {
@@ -203,3 +229,4 @@ private fun DotaPlaceholderScreen(title: String) {
         Text(text = title)
     }
 }
+

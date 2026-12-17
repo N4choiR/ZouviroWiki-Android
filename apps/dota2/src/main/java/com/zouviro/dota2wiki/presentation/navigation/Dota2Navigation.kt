@@ -1,4 +1,6 @@
-﻿package com.zouviro.dota2wiki.presentation.navigation
+package com.zouviro.dota2wiki.presentation.navigation
+
+import androidx.activity.compose.BackHandler
 
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.animateDpAsState
@@ -28,8 +30,10 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -42,9 +46,15 @@ import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
+import com.zouviro.core.database.preferences.FavoritesPreferencesRepository
+import com.zouviro.dota2wiki.presentation.explore.Dota2ExploreViewModel
+import com.zouviro.dota2wiki.presentation.explore.ExploreScreen
+import com.zouviro.dota2wiki.presentation.favorites.Dota2FavoritesViewModel
+import com.zouviro.dota2wiki.presentation.favorites.FavoritesScreen
 import com.zouviro.dota2wiki.presentation.home.Dota2ViewModel
 import com.zouviro.dota2wiki.presentation.home.HomeScreen
 import com.zouviro.games.dota2.content.Dota2ContentRepository
+import kotlinx.coroutines.launch
 
 private data class DotaDestination(
     val route: String,
@@ -62,20 +72,79 @@ private val destinations = listOf(
 @Composable
 fun Dota2Navigation() {
     val navController = rememberNavController()
-
     val context = LocalContext.current
-    val repository = remember(context) {
+    val coroutineScope = rememberCoroutineScope()
+
+    val contentRepository = remember(context) {
         Dota2ContentRepository(context.applicationContext)
     }
 
+    val favoritesRepository = remember(context) {
+        FavoritesPreferencesRepository(context.applicationContext)
+    }
+
+    val favoriteIds by favoritesRepository.favoriteIds.collectAsState(
+        initial = emptySet()
+    )
+
     val homeViewModel: Dota2ViewModel = viewModel(
-        factory = remember(repository) {
-            Dota2ViewModel.factory(repository)
+        factory = remember(contentRepository) {
+            Dota2ViewModel.factory(contentRepository)
+        }
+    )
+
+    val exploreViewModel: Dota2ExploreViewModel = viewModel(
+        factory = remember(contentRepository) {
+            Dota2ExploreViewModel.factory(contentRepository)
+        }
+    )
+
+    val favoritesViewModel: Dota2FavoritesViewModel = viewModel(
+        factory = remember(favoritesRepository, contentRepository) {
+            Dota2FavoritesViewModel.factory(
+                favoritesRepository,
+                contentRepository
+            )
         }
     )
 
     val backStackEntry by navController.currentBackStackEntryAsState()
     val currentDestination = backStackEntry?.destination
+    val exploreState by exploreViewModel.uiState.collectAsState()
+
+    val onExploreDetailBack: () -> Unit = {
+        val state = exploreViewModel.uiState.value
+        val returnToPreviousScreen =
+            state.openedFromHome || state.openedFromFavorites
+
+        exploreViewModel.clearItemSelection()
+
+        if (returnToPreviousScreen) {
+            navController.popBackStack()
+        }
+    }
+
+    BackHandler(enabled = currentDestination?.route != "home") {
+        when {
+            currentDestination?.route == "explore" && exploreState.selectedItem != null -> {
+                onExploreDetailBack()
+            }
+
+            currentDestination?.route == "explore" && exploreState.selectedCategory != null -> {
+                exploreViewModel.clearSelection()
+            }
+
+            else -> {
+                navController.navigate("home") {
+                    popUpTo(navController.graph.startDestinationId) {
+                        saveState = false
+                    }
+                    launchSingleTop = true
+                    restoreState = false
+                }
+            }
+        }
+    }
 
     val selectedIndex = destinations.indexOfFirst { destination ->
         currentDestination?.hierarchy?.any {
@@ -114,18 +183,52 @@ fun Dota2Navigation() {
                     onCategoryClick = { category ->
                         homeViewModel.selectCategory(category)
                     },
-                    onItemClick = {
+                    onItemClick = { item ->
+                        exploreViewModel.openItem(item, fromHome = true)
                         navController.navigate("explore")
                     }
                 )
             }
 
             composable("explore") {
-                DotaPlaceholderScreen("Explore")
+                ExploreScreen(
+                    viewModel = exploreViewModel,
+                    language = "en",
+                    favoriteIds = favoriteIds,
+                    onDetailBack = onExploreDetailBack,
+
+                    onFavoriteToggle = { id ->
+                        coroutineScope.launch {
+                            val currentState = exploreViewModel.uiState.value
+                            val isRemovingFavorite = id in favoriteIds
+
+                            favoritesRepository.toggleFavorite(id)
+
+                            if (
+                                isRemovingFavorite &&
+                                currentState.openedFromFavorites &&
+                                currentState.selectedItem?.id == id
+                            ) {
+                                exploreViewModel.clearSelection()
+
+                                navController.navigate("favorites") {
+                                    launchSingleTop = true
+                                }
+                            }
+                        }
+                    }
+                )
             }
 
             composable("favorites") {
-                DotaPlaceholderScreen("Favorites")
+                FavoritesScreen(
+                    viewModel = favoritesViewModel,
+                    language = "en",
+                    onItemClick = { item ->
+                        exploreViewModel.openItem(item, fromFavorites = true)
+                        navController.navigate("explore")
+                    }
+                )
             }
 
             composable("settings") {

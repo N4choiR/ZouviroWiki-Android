@@ -1,4 +1,4 @@
-package com.zouviro.dota2wiki.presentation.navigation
+﻿package com.zouviro.dota2wiki.presentation.navigation
 
 import androidx.activity.compose.BackHandler
 
@@ -23,9 +23,18 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Favorite
 import androidx.compose.material.icons.filled.Home
+import androidx.compose.material.icons.filled.Menu
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.Icon
+import androidx.compose.material3.DrawerValue
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.ModalDrawerSheet
+import androidx.compose.material3.ModalNavigationDrawer
+import androidx.compose.material3.NavigationDrawerItem
+import androidx.compose.material3.TopAppBar
+import androidx.compose.material3.rememberDrawerState
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
@@ -69,11 +78,13 @@ private val destinations = listOf(
     DotaDestination("settings", "Settings", Icons.Filled.Settings)
 )
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun Dota2Navigation() {
     val navController = rememberNavController()
     val context = LocalContext.current
     val coroutineScope = rememberCoroutineScope()
+    val drawerState = rememberDrawerState(initialValue = DrawerValue.Closed)
 
     val contentRepository = remember(context) {
         Dota2ContentRepository(context.applicationContext)
@@ -146,14 +157,124 @@ fun Dota2Navigation() {
         }
     }
 
+    fun navigateToDrawerRoute(route: String) {
+        navController.navigate(route) {
+            popUpTo(navController.graph.startDestinationId) {
+                saveState = false
+            }
+            launchSingleTop = true
+            restoreState = false
+        }
+        coroutineScope.launch { drawerState.close() }
+    }
+
+    fun openDrawerCategory(categoryId: String) {
+        exploreViewModel.selectCategory(categoryId)
+        navigateToDrawerRoute("explore")
+    }
+
     val selectedIndex = destinations.indexOfFirst { destination ->
         currentDestination?.hierarchy?.any {
             it.route == destination.route
         } == true
     }.coerceAtLeast(0)
 
-    Scaffold(
-        containerColor = MaterialTheme.colorScheme.background,
+    ModalNavigationDrawer(
+        drawerState = drawerState,
+        drawerContent = {
+            ModalDrawerSheet {
+                Column(modifier = Modifier.padding(16.dp)) {
+                    Text(
+                        "ZouviroWiki",
+                        style = MaterialTheme.typography.titleLarge
+                    )
+                    Text(
+                        "DOTA 2",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                }
+
+                NavigationDrawerItem(
+                    label = { Text("Home") },
+                    selected = currentDestination?.route == "home",
+                    onClick = { navigateToDrawerRoute("home") }
+                )
+
+                NavigationDrawerItem(
+                    label = { Text("Explore") },
+                    selected = currentDestination?.route == "explore" &&
+                        exploreState.selectedCategory == null,
+                    onClick = {
+                        exploreViewModel.clearSelection()
+                        navigateToDrawerRoute("explore")
+                    }
+                )
+
+                NavigationDrawerItem(
+                    label = { Text("Heroes") },
+                    selected = currentDestination?.route == "explore" &&
+                        exploreState.selectedCategory == "heroes",
+                    onClick = { openDrawerCategory("heroes") }
+                )
+
+                NavigationDrawerItem(
+                    label = { Text("Abilities") },
+                    selected = currentDestination?.route == "explore" &&
+                        exploreState.selectedCategory == "abilities",
+                    onClick = { openDrawerCategory("abilities") }
+                )
+
+                NavigationDrawerItem(
+                    label = { Text("Items") },
+                    selected = currentDestination?.route == "explore" &&
+                        exploreState.selectedCategory == "items",
+                    onClick = { openDrawerCategory("items") }
+                )
+
+                NavigationDrawerItem(
+                    label = { Text("Guides") },
+                    selected = currentDestination?.route == "explore" &&
+                        exploreState.selectedCategory == "guides",
+                    onClick = { openDrawerCategory("guides") }
+                )
+
+                NavigationDrawerItem(
+                    label = { Text("Favorites") },
+                    selected = currentDestination?.route == "favorites",
+                    onClick = {
+                        exploreViewModel.clearSelection()
+                        navigateToDrawerRoute("favorites")
+                    }
+                )
+
+                NavigationDrawerItem(
+                    label = { Text("Settings") },
+                    selected = currentDestination?.route == "settings",
+                    onClick = { navigateToDrawerRoute("settings") }
+                )
+            }
+        }
+    ) {
+        Scaffold(
+            containerColor = MaterialTheme.colorScheme.background,
+            topBar = {
+                TopAppBar(
+                    title = { Text("ZouviroWiki") },
+                    navigationIcon = {
+                        IconButton(
+                            onClick = {
+                                coroutineScope.launch { drawerState.open() }
+                            }
+                        ) {
+                            Icon(
+                                Icons.Filled.Menu,
+                                contentDescription = "Open menu"
+                            )
+                        }
+                    }
+                )
+            },
         bottomBar = {
             DotaBottomNavigation(
                 selectedIndex = selectedIndex,
@@ -234,6 +355,7 @@ fun Dota2Navigation() {
             composable("settings") {
                 DotaPlaceholderScreen("Settings")
             }
+        }
         }
     }
 }
@@ -332,4 +454,6 @@ private fun DotaPlaceholderScreen(title: String) {
         Text(text = title)
     }
 }
+
+
 

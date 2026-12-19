@@ -59,7 +59,7 @@ fun FavoritesScreen(
                     "Favorites"
                 },
                 subtitle = if (language == "fa") {
-                    "\u0645\u062d\u062a\u0648\u0627\u06cc \u0630\u062e\u06cc\u0631\u0647\u200c\u0634\u062f\u0647 Dota 2"
+                    "محتوای ذخیره‌شده دوتا ۲"
                 } else {
                     "Your saved Dota 2 content"
                 }
@@ -153,7 +153,7 @@ private fun EmptyFavorites(language: String) {
             )
             Text(
                 text = if (language == "fa") {
-                    "\u0642\u0647\u0631\u0645\u0627\u0646\u0627\u0646\u060c \u0622\u06cc\u062a\u0645\u200c\u0647\u0627 \u0648 \u0631\u0627\u0647\u0646\u0645\u0627\u0647\u0627 \u0631\u0627 \u0627\u0632 \u0628\u062e\u0634 Explore \u0630\u062e\u06cc\u0631\u0647 \u06a9\u0646."
+                    "موارد دلخواهت را از بخش کاوش ذخیره کن تا اینجا ببینی."
                 } else {
                     "Save heroes, items, abilities and guides from Explore to find them here later."
                 },

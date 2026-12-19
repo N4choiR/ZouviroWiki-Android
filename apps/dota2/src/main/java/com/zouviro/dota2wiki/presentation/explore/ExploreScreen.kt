@@ -127,7 +127,7 @@ private fun CategoryList(
             AppPageTitle(
                 title = if (language == "fa") "\u06a9\u0627\u0648\u0634" else "Explore",
                 subtitle = if (language == "fa") {
-                    "\u062f\u0627\u0646\u0634\u0646\u0627\u0645\u0647 Dota 2 \u0631\u0627 \u0645\u0631\u0648\u0631 \u06a9\u0646\u06cc\u062f"
+                    "دانشنامه دوتا ۲ را مرور کنید"
                 } else {
                     "Browse the Dota 2 encyclopedia"
                 }
@@ -496,13 +496,13 @@ private fun ContentDetail(
                         horizontalArrangement = Arrangement.SpaceBetween
                     ) {
                         Text(
-                            text = field.key.replaceFirstChar { it.uppercase() },
+                            text = localizeDotaFieldLabel(field.key, language),
                             color = MaterialTheme.colorScheme.onSurfaceVariant,
                             fontSize = 13.sp
                         )
 
                         Text(
-                            text = field.value,
+                            text = localizeDotaFieldValue(field.value, language),
                             color = MaterialTheme.colorScheme.onBackground,
                             fontSize = 13.sp,
                             fontWeight = FontWeight.SemiBold
@@ -529,7 +529,7 @@ private fun ContentDetail(
                     )
 
                     Text(
-                        text = item.tags.joinToString("  \u2022  "),
+                        text = item.tags.joinToString("  \u2022  ") { localizeDotaTag(it, language) },
                         color = MaterialTheme.colorScheme.primary,
                         fontSize = 13.sp
                     )
@@ -654,3 +654,67 @@ private fun com.zouviro.core.common.model.LocalizedText.localized(
 
 
 
+
+
+private fun localizeDotaFieldLabel(value: String, language: String): String {
+    if (language != "fa") return value.replaceFirstChar { it.uppercase() }
+    return when (value.lowercase()) {
+        "type" -> "نوع"
+        "category" -> "دسته‌بندی"
+        "damage" -> "میزان آسیب"
+        "range" -> "برد"
+        "cooldown" -> "زمان بازیابی"
+        "mana" -> "مانا"
+        "cost" -> "هزینه"
+        "duration" -> "مدت زمان"
+        "components" -> "اجزای سازنده"
+        "recipe" -> "دستور ساخت"
+        "attack" -> "حمله"
+        "defense" -> "دفاع"
+        "attributes" -> "ویژگی‌ها"
+        "movement" -> "حرکت"
+        else -> value.replaceFirstChar { it.uppercase() }
+    }
+}
+
+private fun localizeDotaFieldValue(value: String, language: String): String {
+    if (language != "fa") return value
+    return when (value.lowercase()) {
+        "active" -> "فعال"
+        "passive" -> "غیرفعال"
+        "mobility" -> "تحرک"
+        "survivability" -> "بقا"
+        "defense" -> "دفاع"
+        "offense" -> "تهاجمی"
+        "movement" -> "حرکت"
+        "support" -> "پشتیبانی"
+        "utility" -> "کاربردی"
+        "neutral" -> "خنثی"
+        "consumable" -> "مصرفی"
+        "basic" -> "پایه"
+        "upgraded" -> "ارتقایافته"
+        else -> value
+    }
+}
+
+private fun localizeDotaTag(value: String, language: String): String {
+    if (language != "fa") return value
+    return when (value.lowercase()) {
+        "mobility" -> "تحرک"
+        "active" -> "فعال"
+        "passive" -> "غیرفعال"
+        "core-item" -> "آیتم اصلی"
+        "defense" -> "دفاع"
+        "boots" -> "چکمه"
+        "movement" -> "حرکت"
+        "attributes" -> "ویژگی‌ها"
+        "damage" -> "آسیب"
+        "support" -> "پشتیبانی"
+        "carry" -> "کری"
+        "mid" -> "مید"
+        "offlane" -> "آفلین"
+        "jungle" -> "جنگل"
+        "utility" -> "کاربردی"
+        else -> value
+    }
+}

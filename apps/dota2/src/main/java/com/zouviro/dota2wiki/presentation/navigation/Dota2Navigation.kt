@@ -1,4 +1,4 @@
-﻿package com.zouviro.dota2wiki.presentation.navigation
+package com.zouviro.dota2wiki.presentation.navigation
 
 import androidx.activity.compose.BackHandler
 
@@ -62,6 +62,7 @@ import com.zouviro.dota2wiki.presentation.favorites.Dota2FavoritesViewModel
 import com.zouviro.dota2wiki.presentation.favorites.FavoritesScreen
 import com.zouviro.dota2wiki.presentation.home.Dota2ViewModel
 import com.zouviro.dota2wiki.presentation.home.HomeScreen
+import com.zouviro.dota2wiki.presentation.settings.SettingsScreen
 import com.zouviro.games.dota2.content.Dota2ContentRepository
 import kotlinx.coroutines.launch
 
@@ -80,7 +81,14 @@ private val destinations = listOf(
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun Dota2Navigation() {
+fun Dota2Navigation(
+    themeMode: String,
+    accentColor: Int,
+    onThemeModeChange: (String) -> Unit,
+    onAccentColorChange: (Int) -> Unit,
+    language: String,
+    onLanguageChange: (String) -> Unit
+) {
     val navController = rememberNavController()
     val context = LocalContext.current
     val coroutineScope = rememberCoroutineScope()
@@ -185,24 +193,24 @@ fun Dota2Navigation() {
             ModalDrawerSheet {
                 Column(modifier = Modifier.padding(16.dp)) {
                     Text(
-                        "ZouviroWiki",
+                        if (language == "fa") "زوویرو ویکی" else "ZouviroWiki",
                         style = MaterialTheme.typography.titleLarge
                     )
                     Text(
-                        "DOTA 2",
+                        if (language == "fa") "دوتا ۲" else "DOTA 2",
                         style = MaterialTheme.typography.labelMedium,
                         color = MaterialTheme.colorScheme.primary
                     )
                 }
 
                 NavigationDrawerItem(
-                    label = { Text("Home") },
+                    label = { Text(if (language == "fa") "خانه" else "Home") },
                     selected = currentDestination?.route == "home",
                     onClick = { navigateToDrawerRoute("home") }
                 )
 
                 NavigationDrawerItem(
-                    label = { Text("Explore") },
+                    label = { Text(if (language == "fa") "کاوش" else "Explore") },
                     selected = currentDestination?.route == "explore" &&
                         exploreState.selectedCategory == null,
                     onClick = {
@@ -212,35 +220,35 @@ fun Dota2Navigation() {
                 )
 
                 NavigationDrawerItem(
-                    label = { Text("Heroes") },
+                    label = { Text(if (language == "fa") "قهرمانان" else "Heroes") },
                     selected = currentDestination?.route == "explore" &&
                         exploreState.selectedCategory == "heroes",
                     onClick = { openDrawerCategory("heroes") }
                 )
 
                 NavigationDrawerItem(
-                    label = { Text("Abilities") },
+                    label = { Text(if (language == "fa") "توانایی‌ها" else "Abilities") },
                     selected = currentDestination?.route == "explore" &&
                         exploreState.selectedCategory == "abilities",
                     onClick = { openDrawerCategory("abilities") }
                 )
 
                 NavigationDrawerItem(
-                    label = { Text("Items") },
+                    label = { Text(if (language == "fa") "آیتم‌ها" else "Items") },
                     selected = currentDestination?.route == "explore" &&
                         exploreState.selectedCategory == "items",
                     onClick = { openDrawerCategory("items") }
                 )
 
                 NavigationDrawerItem(
-                    label = { Text("Guides") },
+                    label = { Text(if (language == "fa") "راهنماها" else "Guides") },
                     selected = currentDestination?.route == "explore" &&
                         exploreState.selectedCategory == "guides",
                     onClick = { openDrawerCategory("guides") }
                 )
 
                 NavigationDrawerItem(
-                    label = { Text("Favorites") },
+                    label = { Text(if (language == "fa") "علاقه‌مندی‌ها" else "Favorites") },
                     selected = currentDestination?.route == "favorites",
                     onClick = {
                         exploreViewModel.clearSelection()
@@ -249,7 +257,7 @@ fun Dota2Navigation() {
                 )
 
                 NavigationDrawerItem(
-                    label = { Text("Settings") },
+                    label = { Text(if (language == "fa") "تنظیمات" else "Settings") },
                     selected = currentDestination?.route == "settings",
                     onClick = { navigateToDrawerRoute("settings") }
                 )
@@ -260,7 +268,7 @@ fun Dota2Navigation() {
             containerColor = MaterialTheme.colorScheme.background,
             topBar = {
                 TopAppBar(
-                    title = { Text("ZouviroWiki") },
+                    title = { Text(if (language == "fa") "زوویرو ویکی" else "ZouviroWiki") },
                     navigationIcon = {
                         IconButton(
                             onClick = {
@@ -269,7 +277,7 @@ fun Dota2Navigation() {
                         ) {
                             Icon(
                                 Icons.Filled.Menu,
-                                contentDescription = "Open menu"
+                                contentDescription = if (language == "fa") "باز کردن منو" else "Open menu"
                             )
                         }
                     }
@@ -278,6 +286,7 @@ fun Dota2Navigation() {
         bottomBar = {
             DotaBottomNavigation(
                 selectedIndex = selectedIndex,
+                language = language,
                 onItemSelected = { destination ->
                     navController.navigate(destination.route) {
                         popUpTo(navController.graph.startDestinationId) {
@@ -300,7 +309,7 @@ fun Dota2Navigation() {
             composable("home") {
                 HomeScreen(
                     viewModel = homeViewModel,
-                    language = "en",
+                    language = language,
                     onCategoryClick = { category ->
                         homeViewModel.selectCategory(category)
                     },
@@ -314,7 +323,7 @@ fun Dota2Navigation() {
             composable("explore") {
                 ExploreScreen(
                     viewModel = exploreViewModel,
-                    language = "en",
+                    language = language,
                     favoriteIds = favoriteIds,
                     onDetailBack = onExploreDetailBack,
 
@@ -344,7 +353,7 @@ fun Dota2Navigation() {
             composable("favorites") {
                 FavoritesScreen(
                     viewModel = favoritesViewModel,
-                    language = "en",
+                    language = language,
                     onItemClick = { item ->
                         exploreViewModel.openItem(item, fromFavorites = true)
                         navController.navigate("explore")
@@ -353,7 +362,14 @@ fun Dota2Navigation() {
             }
 
             composable("settings") {
-                DotaPlaceholderScreen("Settings")
+                SettingsScreen(
+                    themeMode = themeMode,
+                    accentColor = accentColor,
+                    onThemeModeChange = onThemeModeChange,
+                    onAccentColorChange = onAccentColorChange,
+                    language = language,
+                    onLanguageChange = onLanguageChange
+                )
             }
         }
         }
@@ -363,6 +379,7 @@ fun Dota2Navigation() {
 @Composable
 private fun DotaBottomNavigation(
     selectedIndex: Int,
+    language: String,
     onItemSelected: (DotaDestination) -> Unit
 ) {
     BoxWithConstraints(
@@ -428,7 +445,13 @@ private fun DotaBottomNavigation(
                         )
 
                         Text(
-                            text = destination.label,
+                            text = if (language == "fa") when (destination.route) {
+                                "home" -> "خانه"
+                                "explore" -> "کاوش"
+                                "favorites" -> "علاقه‌مندی‌ها"
+                                "settings" -> "تنظیمات"
+                                else -> destination.label
+                            } else destination.label,
                             fontSize = 10.sp,
                             color = iconTint,
                             fontWeight = if (selected) {
@@ -454,6 +477,7 @@ private fun DotaPlaceholderScreen(title: String) {
         Text(text = title)
     }
 }
+
 
 
 

@@ -21,7 +21,8 @@ data class ThemePreferences(
 )
 
 class ThemePreferencesRepository(
-    private val context: Context
+    private val context: Context,
+    private val defaultAccentColor: Int = 0xFFE5AD45.toInt()
 ) {
     private object Keys {
         val THEME_MODE = stringPreferencesKey("theme_mode")
@@ -41,7 +42,7 @@ class ThemePreferencesRepository(
             .map { preferences ->
                 ThemePreferences(
                     themeMode = preferences[Keys.THEME_MODE] ?: "dark",
-                    accentColor = preferences[Keys.ACCENT_COLOR] ?: 0xFFE5AD45.toInt(),
+                    accentColor = preferences[Keys.ACCENT_COLOR] ?: defaultAccentColor,
                     language = preferences[Keys.LANGUAGE] ?: "en"
                 )
             }

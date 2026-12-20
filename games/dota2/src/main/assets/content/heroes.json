@@ -1,56 +1,3314 @@
 ﻿[
-  {
-    "id": "axe",
-    "category": "heroes",
-    "title": {
-      "en": "Axe",
-      "fa": "آکس"
+    {
+        "id":  "antimage",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Anti-Mage",
+                      "fa":  "آنتی‌میج"
+                  },
+        "description":  {
+                            "en":  "Anti-Mage is an agility-based hero with a focus on Carry, Escape, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "آنتی‌میج قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/antimage.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape, Nuker"
+                   }
     },
-    "description": {
-      "en": "A durable strength hero who excels at initiating fights and disrupting enemy formations.",
-      "fa": "قهرمانی قدرتمند و مقاوم که در شروع نبردها و برهم زدن آرایش دشمنان مهارت دارد."
+    {
+        "id":  "axe",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Axe",
+                      "fa":  "آکس"
+                  },
+        "description":  {
+                            "en":  "A durable strength hero who excels at initiating fights and disrupting enemy formations.",
+                            "fa":  "قهرمانی قدرتمند و مقاوم که در شروع نبردها و برهم زدن آرایش دشمنان مهارت دارد."
+                        },
+        "image":  "images/heroes/axe.webp",
+        "tags":  [
+                     "str",
+                     "initiator",
+                     "durable",
+                     "disabler",
+                     "carry",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Durable, Disabler, Carry"
+                   }
     },
-    "tags": ["strength", "initiator", "durable", "melee"],
-    "fields": {
-      "attribute": "Strength",
-      "attack_type": "Melee",
-      "roles": "Initiator, Durable, Disabler"
+    {
+        "id":  "bane",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Bane",
+                      "fa":  "بین"
+                  },
+        "description":  {
+                            "en":  "Bane is a universal hero with a focus on Support, Disabler, Nuker, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "بین قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های پشتیبان, ازکارانداز, آسیب‌زن جادویی, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/bane.webp",
+        "tags":  [
+                     "all",
+                     "support",
+                     "disabler",
+                     "nuker",
+                     "durable",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Disabler, Nuker, Durable"
+                   }
+    },
+    {
+        "id":  "bloodseeker",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Bloodseeker",
+                      "fa":  "بلادسیکر"
+                  },
+        "description":  {
+                            "en":  "Bloodseeker is an agility-based hero with a focus on Carry, Disabler, Nuker, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "بلادسیکر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, ازکارانداز, آسیب‌زن جادویی, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/bloodseeker.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "disabler",
+                     "nuker",
+                     "initiator",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Disabler, Nuker, Initiator"
+                   }
+    },
+    {
+        "id":  "crystal_maiden",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Crystal Maiden",
+                      "fa":  "کریستال میدن"
+                  },
+        "description":  {
+                            "en":  "Crystal Maiden is an intelligence-based hero with a focus on Support, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "کریستال میدن قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/crystal_maiden.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "disabler",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "drow_ranger",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Drow Ranger",
+                      "fa":  "درو رنجر"
+                  },
+        "description":  {
+                            "en":  "Drow Ranger is an agility-based hero with a focus on Carry, Disabler, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "درو رنجر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, ازکارانداز, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/drow_ranger.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "disabler",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Disabler, Pusher"
+                   }
+    },
+    {
+        "id":  "earthshaker",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Earthshaker",
+                      "fa":  "ارث‌شیکر"
+                  },
+        "description":  {
+                            "en":  "Earthshaker is a strength-based hero with a focus on Support, Initiator, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ارث‌شیکر قهرمانی با ویژگی اصلی قدرت است که در نقش‌های پشتیبان, آغازگر, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/earthshaker.webp",
+        "tags":  [
+                     "str",
+                     "support",
+                     "initiator",
+                     "disabler",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Support, Initiator, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "juggernaut",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Juggernaut",
+                      "fa":  "جاگرنات"
+                  },
+        "description":  {
+                            "en":  "Juggernaut is an agility-based hero with a focus on Carry, Pusher, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "جاگرنات قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, پیش‌برنده, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/juggernaut.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "pusher",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Pusher, Escape"
+                   }
+    },
+    {
+        "id":  "mirana",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Mirana",
+                      "fa":  "میرانا"
+                  },
+        "description":  {
+                            "en":  "Mirana is an agility-based hero with a focus on Carry, Support, Escape, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "میرانا قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, پشتیبان, فرار, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/mirana.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "support",
+                     "escape",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Support, Escape, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "morphling",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Morphling",
+                      "fa":  "مورفلینگ"
+                  },
+        "description":  {
+                            "en":  "Morphling is an agility-based hero with a focus on Carry, Escape, Durable, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "مورفلینگ قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار, مقاوم, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/morphling.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "durable",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Escape, Durable, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "nevermore",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Shadow Fiend",
+                      "fa":  "شدو فایند"
+                  },
+        "description":  {
+                            "en":  "Shadow Fiend is an agility-based hero with a focus on Carry, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "شدو فایند قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/nevermore.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker"
+                   }
+    },
+    {
+        "id":  "phantom_lancer",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Phantom Lancer",
+                      "fa":  "فانتوم لنسر"
+                  },
+        "description":  {
+                            "en":  "Phantom Lancer is an agility-based hero with a focus on Carry, Escape, Pusher, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "فانتوم لنسر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار, پیش‌برنده, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/phantom_lancer.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "pusher",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape, Pusher, Nuker"
+                   }
+    },
+    {
+        "id":  "puck",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Puck",
+                      "fa":  "پاک"
+                  },
+        "description":  {
+                            "en":  "Puck is an intelligence-based hero with a focus on Initiator, Disabler, Escape, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "پاک قهرمانی با ویژگی اصلی هوش است که در نقش‌های آغازگر, ازکارانداز, فرار, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/puck.webp",
+        "tags":  [
+                     "int",
+                     "initiator",
+                     "disabler",
+                     "escape",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Initiator, Disabler, Escape, Nuker"
+                   }
+    },
+    {
+        "id":  "pudge",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Pudge",
+                      "fa":  "پاج"
+                  },
+        "description":  {
+                            "en":  "A strength hero known for hooking enemies and controlling fights with powerful disables.",
+                            "fa":  "قهرمانی قدرتمند که با قلاب خود دشمنان را شکار می‌کند و با توانایی‌های کنترلی نبرد را تحت تأثیر قرار می‌دهد."
+                        },
+        "image":  "images/heroes/pudge.webp",
+        "tags":  [
+                     "str",
+                     "disabler",
+                     "initiator",
+                     "durable",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Disabler, Initiator, Durable, Nuker"
+                   }
+    },
+    {
+        "id":  "razor",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Razor",
+                      "fa":  "ریزر"
+                  },
+        "description":  {
+                            "en":  "Razor is an agility-based hero with a focus on Carry, Durable, Nuker, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ریزر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, مقاوم, آسیب‌زن جادویی, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/razor.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "durable",
+                     "nuker",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Durable, Nuker, Pusher"
+                   }
+    },
+    {
+        "id":  "sand_king",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Sand King",
+                      "fa":  "سند کینگ"
+                  },
+        "description":  {
+                            "en":  "Sand King is a universal hero with a focus on Initiator, Disabler, Support, Nuker, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "سند کینگ قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های آغازگر, ازکارانداز, پشتیبان, آسیب‌زن جادویی, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/sand_king.webp",
+        "tags":  [
+                     "all",
+                     "initiator",
+                     "disabler",
+                     "support",
+                     "nuker",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Disabler, Support, Nuker, Escape"
+                   }
+    },
+    {
+        "id":  "storm_spirit",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Storm Spirit",
+                      "fa":  "استورم اسپیریت"
+                  },
+        "description":  {
+                            "en":  "Storm Spirit is an intelligence-based hero with a focus on Carry, Escape, Nuker, Initiator, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "استورم اسپیریت قهرمانی با ویژگی اصلی هوش است که در نقش‌های کری, فرار, آسیب‌زن جادویی, آغازگر, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/storm_spirit.webp",
+        "tags":  [
+                     "int",
+                     "carry",
+                     "escape",
+                     "nuker",
+                     "initiator",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Escape, Nuker, Initiator, Disabler"
+                   }
+    },
+    {
+        "id":  "sven",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Sven",
+                      "fa":  "سوِن"
+                  },
+        "description":  {
+                            "en":  "Sven is a strength-based hero with a focus on Carry, Disabler, Initiator, Durable, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "سوِن قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, ازکارانداز, آغازگر, مقاوم, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/sven.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "disabler",
+                     "initiator",
+                     "durable",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Disabler, Initiator, Durable, Nuker"
+                   }
+    },
+    {
+        "id":  "tiny",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Tiny",
+                      "fa":  "تاینی"
+                  },
+        "description":  {
+                            "en":  "Tiny is a strength-based hero with a focus on Carry, Nuker, Pusher, Initiator, Durable, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "تاینی قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, آسیب‌زن جادویی, پیش‌برنده, آغازگر, مقاوم, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/tiny.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "nuker",
+                     "pusher",
+                     "initiator",
+                     "durable",
+                     "disabler",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Nuker, Pusher, Initiator, Durable, Disabler"
+                   }
+    },
+    {
+        "id":  "vengefulspirit",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Vengeful Spirit",
+                      "fa":  "ونجفول اسپیریت"
+                  },
+        "description":  {
+                            "en":  "Vengeful Spirit is an agility-based hero with a focus on Support, Initiator, Disabler, Nuker, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ونجفول اسپیریت قهرمانی با ویژگی اصلی چابکی است که در نقش‌های پشتیبان, آغازگر, ازکارانداز, آسیب‌زن جادویی, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/vengefulspirit.webp",
+        "tags":  [
+                     "agi",
+                     "support",
+                     "initiator",
+                     "disabler",
+                     "nuker",
+                     "escape",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Initiator, Disabler, Nuker, Escape"
+                   }
+    },
+    {
+        "id":  "windrunner",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Windranger",
+                      "fa":  "ویندرینجر"
+                  },
+        "description":  {
+                            "en":  "Windranger is a universal hero with a focus on Carry, Support, Disabler, Escape, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ویندرینجر قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های کری, پشتیبان, ازکارانداز, فرار, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/windrunner.webp",
+        "tags":  [
+                     "all",
+                     "carry",
+                     "support",
+                     "disabler",
+                     "escape",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Support, Disabler, Escape, Nuker"
+                   }
+    },
+    {
+        "id":  "zuus",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Zeus",
+                      "fa":  "زئوس"
+                  },
+        "description":  {
+                            "en":  "Zeus is an intelligence-based hero with a focus on Nuker, Carry. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "زئوس قهرمانی با ویژگی اصلی هوش است که در نقش‌های آسیب‌زن جادویی, کری فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/zuus.webp",
+        "tags":  [
+                     "int",
+                     "nuker",
+                     "carry",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Nuker, Carry"
+                   }
+    },
+    {
+        "id":  "kunkka",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Kunkka",
+                      "fa":  "کانکا"
+                  },
+        "description":  {
+                            "en":  "Kunkka is a strength-based hero with a focus on Carry, Support, Disabler, Initiator, Durable, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "کانکا قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, پشتیبان, ازکارانداز, آغازگر, مقاوم, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/kunkka.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "support",
+                     "disabler",
+                     "initiator",
+                     "durable",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Support, Disabler, Initiator, Durable, Nuker"
+                   }
+    },
+    {
+        "id":  "lina",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Lina",
+                      "fa":  "لینا"
+                  },
+        "description":  {
+                            "en":  "Lina is an intelligence-based hero with a focus on Support, Carry, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لینا قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, کری, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/lina.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "carry",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Carry, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "lion",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Lion",
+                      "fa":  "لاین"
+                  },
+        "description":  {
+                            "en":  "Lion is an intelligence-based hero with a focus on Support, Disabler, Nuker, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لاین قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, ازکارانداز, آسیب‌زن جادویی, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/lion.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "disabler",
+                     "nuker",
+                     "initiator",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Disabler, Nuker, Initiator"
+                   }
+    },
+    {
+        "id":  "shadow_shaman",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Shadow Shaman",
+                      "fa":  "شدو شمن"
+                  },
+        "description":  {
+                            "en":  "Shadow Shaman is an intelligence-based hero with a focus on Support, Pusher, Disabler, Nuker, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "شدو شمن قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, پیش‌برنده, ازکارانداز, آسیب‌زن جادویی, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/shadow_shaman.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "pusher",
+                     "disabler",
+                     "nuker",
+                     "initiator",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Pusher, Disabler, Nuker, Initiator"
+                   }
+    },
+    {
+        "id":  "slardar",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Slardar",
+                      "fa":  "اسلاردار"
+                  },
+        "description":  {
+                            "en":  "Slardar is a strength-based hero with a focus on Carry, Durable, Initiator, Disabler, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اسلاردار قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, مقاوم, آغازگر, ازکارانداز, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/slardar.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "durable",
+                     "initiator",
+                     "disabler",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Durable, Initiator, Disabler, Escape"
+                   }
+    },
+    {
+        "id":  "tidehunter",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Tidehunter",
+                      "fa":  "تاید هانتر"
+                  },
+        "description":  {
+                            "en":  "Tidehunter is a strength-based hero with a focus on Initiator, Durable, Disabler, Nuker, Carry. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "تاید هانتر قهرمانی با ویژگی اصلی قدرت است که در نقش‌های آغازگر, مقاوم, ازکارانداز, آسیب‌زن جادویی, کری فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/tidehunter.webp",
+        "tags":  [
+                     "str",
+                     "initiator",
+                     "durable",
+                     "disabler",
+                     "nuker",
+                     "carry",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Durable, Disabler, Nuker, Carry"
+                   }
+    },
+    {
+        "id":  "witch_doctor",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Witch Doctor",
+                      "fa":  "ویچ داکتر"
+                  },
+        "description":  {
+                            "en":  "Witch Doctor is an intelligence-based hero with a focus on Support, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ویچ داکتر قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/witch_doctor.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "lich",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Lich",
+                      "fa":  "لیچ"
+                  },
+        "description":  {
+                            "en":  "Lich is an intelligence-based hero with a focus on Support, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لیچ قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/lich.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker"
+                   }
+    },
+    {
+        "id":  "riki",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Riki",
+                      "fa":  "ریکی"
+                  },
+        "description":  {
+                            "en":  "Riki is an agility-based hero with a focus on Carry, Escape, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ریکی قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/riki.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "disabler",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape, Disabler"
+                   }
+    },
+    {
+        "id":  "enigma",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Enigma",
+                      "fa":  "انیگما"
+                  },
+        "description":  {
+                            "en":  "Enigma is a universal hero with a focus on Disabler, Initiator, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "انیگما قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های ازکارانداز, آغازگر, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/enigma.webp",
+        "tags":  [
+                     "all",
+                     "disabler",
+                     "initiator",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Disabler, Initiator, Pusher"
+                   }
+    },
+    {
+        "id":  "tinker",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Tinker",
+                      "fa":  "تینکر"
+                  },
+        "description":  {
+                            "en":  "Tinker is an intelligence-based hero with a focus on Carry, Nuker, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "تینکر قهرمانی با ویژگی اصلی هوش است که در نقش‌های کری, آسیب‌زن جادویی, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/tinker.webp",
+        "tags":  [
+                     "int",
+                     "carry",
+                     "nuker",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker, Pusher"
+                   }
+    },
+    {
+        "id":  "sniper",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Sniper",
+                      "fa":  "اسنایپر"
+                  },
+        "description":  {
+                            "en":  "Sniper is an agility-based hero with a focus on Carry, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اسنایپر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/sniper.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker"
+                   }
+    },
+    {
+        "id":  "necrolyte",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Necrophos",
+                      "fa":  "نکروفوس"
+                  },
+        "description":  {
+                            "en":  "Necrophos is an intelligence-based hero with a focus on Carry, Nuker, Durable, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "نکروفوس قهرمانی با ویژگی اصلی هوش است که در نقش‌های کری, آسیب‌زن جادویی, مقاوم, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/necrolyte.webp",
+        "tags":  [
+                     "int",
+                     "carry",
+                     "nuker",
+                     "durable",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker, Durable, Disabler"
+                   }
+    },
+    {
+        "id":  "warlock",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Warlock",
+                      "fa":  "وارلاک"
+                  },
+        "description":  {
+                            "en":  "Warlock is an intelligence-based hero with a focus on Support, Initiator, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "وارلاک قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آغازگر, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/warlock.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "initiator",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Initiator, Disabler"
+                   }
+    },
+    {
+        "id":  "beastmaster",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Beastmaster",
+                      "fa":  "بیست مستر"
+                  },
+        "description":  {
+                            "en":  "Beastmaster is a universal hero with a focus on Initiator, Disabler, Durable, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "بیست مستر قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های آغازگر, ازکارانداز, مقاوم, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/beastmaster.webp",
+        "tags":  [
+                     "all",
+                     "initiator",
+                     "disabler",
+                     "durable",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Disabler, Durable, Nuker"
+                   }
+    },
+    {
+        "id":  "queenofpain",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Queen of Pain",
+                      "fa":  "کویین آو پین"
+                  },
+        "description":  {
+                            "en":  "Queen of Pain is an intelligence-based hero with a focus on Carry, Nuker, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "کویین آو پین قهرمانی با ویژگی اصلی هوش است که در نقش‌های کری, آسیب‌زن جادویی, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/queenofpain.webp",
+        "tags":  [
+                     "int",
+                     "carry",
+                     "nuker",
+                     "escape",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker, Escape"
+                   }
+    },
+    {
+        "id":  "venomancer",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Venomancer",
+                      "fa":  "ونومنسر"
+                  },
+        "description":  {
+                            "en":  "Venomancer is a universal hero with a focus on Support, Nuker, Initiator, Pusher, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ونومنسر قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های پشتیبان, آسیب‌زن جادویی, آغازگر, پیش‌برنده, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/venomancer.webp",
+        "tags":  [
+                     "all",
+                     "support",
+                     "nuker",
+                     "initiator",
+                     "pusher",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Initiator, Pusher, Disabler"
+                   }
+    },
+    {
+        "id":  "faceless_void",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Faceless Void",
+                      "fa":  "فیسلس وید"
+                  },
+        "description":  {
+                            "en":  "Faceless Void is an agility-based hero with a focus on Carry, Initiator, Disabler, Escape, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "فیسلس وید قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, آغازگر, ازکارانداز, فرار, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/faceless_void.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "initiator",
+                     "disabler",
+                     "escape",
+                     "durable",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Initiator, Disabler, Escape, Durable"
+                   }
+    },
+    {
+        "id":  "skeleton_king",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Wraith King",
+                      "fa":  "ریث کینگ"
+                  },
+        "description":  {
+                            "en":  "Wraith King is a strength-based hero with a focus on Carry, Support, Durable, Disabler, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ریث کینگ قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, پشتیبان, مقاوم, ازکارانداز, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/skeleton_king.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "support",
+                     "durable",
+                     "disabler",
+                     "initiator",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Support, Durable, Disabler, Initiator"
+                   }
+    },
+    {
+        "id":  "death_prophet",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Death Prophet",
+                      "fa":  "دث پرافت"
+                  },
+        "description":  {
+                            "en":  "Death Prophet is a universal hero with a focus on Carry, Pusher, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "دث پرافت قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های کری, پیش‌برنده, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/death_prophet.webp",
+        "tags":  [
+                     "all",
+                     "carry",
+                     "pusher",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Pusher, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "phantom_assassin",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Phantom Assassin",
+                      "fa":  "فانتوم اساسین"
+                  },
+        "description":  {
+                            "en":  "Phantom Assassin is an agility-based hero with a focus on Carry, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "فانتوم اساسین قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/phantom_assassin.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape"
+                   }
+    },
+    {
+        "id":  "pugna",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Pugna",
+                      "fa":  "پاگنا"
+                  },
+        "description":  {
+                            "en":  "Pugna is an intelligence-based hero with a focus on Nuker, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "پاگنا قهرمانی با ویژگی اصلی هوش است که در نقش‌های آسیب‌زن جادویی, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/pugna.webp",
+        "tags":  [
+                     "int",
+                     "nuker",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Nuker, Pusher"
+                   }
+    },
+    {
+        "id":  "templar_assassin",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Templar Assassin",
+                      "fa":  "تمپلر اساسین"
+                  },
+        "description":  {
+                            "en":  "Templar Assassin is an agility-based hero with a focus on Carry, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "تمپلر اساسین قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/templar_assassin.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Escape"
+                   }
+    },
+    {
+        "id":  "viper",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Viper",
+                      "fa":  "وایپر"
+                  },
+        "description":  {
+                            "en":  "Viper is an agility-based hero with a focus on Carry, Durable, Initiator, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "وایپر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, مقاوم, آغازگر, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/viper.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "durable",
+                     "initiator",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Durable, Initiator, Disabler"
+                   }
+    },
+    {
+        "id":  "luna",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Luna",
+                      "fa":  "لونا"
+                  },
+        "description":  {
+                            "en":  "Luna is an agility-based hero with a focus on Carry, Nuker, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لونا قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, آسیب‌زن جادویی, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/luna.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "nuker",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker, Pusher"
+                   }
+    },
+    {
+        "id":  "dragon_knight",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Dragon Knight",
+                      "fa":  "دراگون نایت"
+                  },
+        "description":  {
+                            "en":  "Dragon Knight is a strength-based hero with a focus on Carry, Pusher, Durable, Disabler, Initiator, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "دراگون نایت قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, پیش‌برنده, مقاوم, ازکارانداز, آغازگر, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/dragon_knight.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "pusher",
+                     "durable",
+                     "disabler",
+                     "initiator",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Pusher, Durable, Disabler, Initiator, Nuker"
+                   }
+    },
+    {
+        "id":  "dazzle",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Dazzle",
+                      "fa":  "دزل"
+                  },
+        "description":  {
+                            "en":  "Dazzle is a universal hero with a focus on Support, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "دزل قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/dazzle.webp",
+        "tags":  [
+                     "all",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "rattletrap",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Clockwerk",
+                      "fa":  "کلاک‌ورک"
+                  },
+        "description":  {
+                            "en":  "Clockwerk is a strength-based hero with a focus on Initiator, Disabler, Durable, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "کلاک‌ورک قهرمانی با ویژگی اصلی قدرت است که در نقش‌های آغازگر, ازکارانداز, مقاوم, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/rattletrap.webp",
+        "tags":  [
+                     "str",
+                     "initiator",
+                     "disabler",
+                     "durable",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Disabler, Durable, Nuker"
+                   }
+    },
+    {
+        "id":  "leshrac",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Leshrac",
+                      "fa":  "لشراک"
+                  },
+        "description":  {
+                            "en":  "Leshrac is an intelligence-based hero with a focus on Carry, Support, Nuker, Pusher, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لشراک قهرمانی با ویژگی اصلی هوش است که در نقش‌های کری, پشتیبان, آسیب‌زن جادویی, پیش‌برنده, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/leshrac.webp",
+        "tags":  [
+                     "int",
+                     "carry",
+                     "support",
+                     "nuker",
+                     "pusher",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Support, Nuker, Pusher, Disabler"
+                   }
+    },
+    {
+        "id":  "furion",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Nature\u0027s Prophet",
+                      "fa":  "نیچرز پرافت"
+                  },
+        "description":  {
+                            "en":  "Nature\u0027s Prophet is a universal hero with a focus on Carry, Pusher, Escape, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "نیچرز پرافت قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های کری, پیش‌برنده, فرار, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/furion.webp",
+        "tags":  [
+                     "all",
+                     "carry",
+                     "pusher",
+                     "escape",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Pusher, Escape, Nuker"
+                   }
+    },
+    {
+        "id":  "life_stealer",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Lifestealer",
+                      "fa":  "لایف استیلر"
+                  },
+        "description":  {
+                            "en":  "Lifestealer is a strength-based hero with a focus on Carry, Durable, Escape, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لایف استیلر قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, مقاوم, فرار, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/life_stealer.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "durable",
+                     "escape",
+                     "disabler",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Durable, Escape, Disabler"
+                   }
+    },
+    {
+        "id":  "dark_seer",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Dark Seer",
+                      "fa":  "دارک سیر"
+                  },
+        "description":  {
+                            "en":  "Dark Seer is an intelligence-based hero with a focus on Initiator, Escape, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "دارک سیر قهرمانی با ویژگی اصلی هوش است که در نقش‌های آغازگر, فرار, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/dark_seer.webp",
+        "tags":  [
+                     "int",
+                     "initiator",
+                     "escape",
+                     "disabler",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Escape, Disabler"
+                   }
+    },
+    {
+        "id":  "clinkz",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Clinkz",
+                      "fa":  "کلینکز"
+                  },
+        "description":  {
+                            "en":  "Clinkz is an agility-based hero with a focus on Carry, Escape, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "کلینکز قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/clinkz.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Escape, Pusher"
+                   }
+    },
+    {
+        "id":  "omniknight",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Omniknight",
+                      "fa":  "امنی نایت"
+                  },
+        "description":  {
+                            "en":  "Omniknight is a strength-based hero with a focus on Support, Durable, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "امنی نایت قهرمانی با ویژگی اصلی قدرت است که در نقش‌های پشتیبان, مقاوم, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/omniknight.webp",
+        "tags":  [
+                     "str",
+                     "support",
+                     "durable",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Support, Durable, Nuker"
+                   }
+    },
+    {
+        "id":  "enchantress",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Enchantress",
+                      "fa":  "انچنتریس"
+                  },
+        "description":  {
+                            "en":  "Enchantress is an intelligence-based hero with a focus on Support, Pusher, Durable, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "انچنتریس قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, پیش‌برنده, مقاوم, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/enchantress.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "pusher",
+                     "durable",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Pusher, Durable, Disabler"
+                   }
+    },
+    {
+        "id":  "huskar",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Huskar",
+                      "fa":  "هاسکار"
+                  },
+        "description":  {
+                            "en":  "Huskar is a strength-based hero with a focus on Carry, Durable, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "هاسکار قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, مقاوم, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/huskar.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "durable",
+                     "initiator",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Durable, Initiator"
+                   }
+    },
+    {
+        "id":  "night_stalker",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Night Stalker",
+                      "fa":  "نایت استاکر"
+                  },
+        "description":  {
+                            "en":  "Night Stalker is a strength-based hero with a focus on Carry, Initiator, Durable, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "نایت استاکر قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, آغازگر, مقاوم, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/night_stalker.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "initiator",
+                     "durable",
+                     "disabler",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Initiator, Durable, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "broodmother",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Broodmother",
+                      "fa":  "برودمادر"
+                  },
+        "description":  {
+                            "en":  "Broodmother is an agility-based hero with a focus on Carry, Pusher, Escape, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "برودمادر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, پیش‌برنده, فرار, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/broodmother.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "pusher",
+                     "escape",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Pusher, Escape, Nuker"
+                   }
+    },
+    {
+        "id":  "bounty_hunter",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Bounty Hunter",
+                      "fa":  "بانتی هانتر"
+                  },
+        "description":  {
+                            "en":  "Bounty Hunter is an agility-based hero with a focus on Escape, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "بانتی هانتر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های فرار, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/bounty_hunter.webp",
+        "tags":  [
+                     "agi",
+                     "escape",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Escape, Nuker"
+                   }
+    },
+    {
+        "id":  "weaver",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Weaver",
+                      "fa":  "ویور"
+                  },
+        "description":  {
+                            "en":  "Weaver is an agility-based hero with a focus on Carry, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ویور قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/weaver.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Escape"
+                   }
+    },
+    {
+        "id":  "jakiro",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Jakiro",
+                      "fa":  "جاکیرو"
+                  },
+        "description":  {
+                            "en":  "Jakiro is an intelligence-based hero with a focus on Support, Nuker, Pusher, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "جاکیرو قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آسیب‌زن جادویی, پیش‌برنده, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/jakiro.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "nuker",
+                     "pusher",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Pusher, Disabler"
+                   }
+    },
+    {
+        "id":  "batrider",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Batrider",
+                      "fa":  "بت رایدر"
+                  },
+        "description":  {
+                            "en":  "Batrider is a universal hero with a focus on Initiator, Disabler, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "بت رایدر قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های آغازگر, ازکارانداز, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/batrider.webp",
+        "tags":  [
+                     "all",
+                     "initiator",
+                     "disabler",
+                     "escape",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Initiator, Disabler, Escape"
+                   }
+    },
+    {
+        "id":  "chen",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Chen",
+                      "fa":  "چن"
+                  },
+        "description":  {
+                            "en":  "Chen is an intelligence-based hero with a focus on Support, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "چن قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/chen.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Pusher"
+                   }
+    },
+    {
+        "id":  "spectre",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Spectre",
+                      "fa":  "اسپکتر"
+                  },
+        "description":  {
+                            "en":  "Spectre is an agility-based hero with a focus on Carry, Durable, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اسپکتر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, مقاوم, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/spectre.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "durable",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Durable, Escape"
+                   }
+    },
+    {
+        "id":  "ancient_apparition",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Ancient Apparition",
+                      "fa":  "اینجنت اپریشن"
+                  },
+        "description":  {
+                            "en":  "Ancient Apparition is an intelligence-based hero with a focus on Support, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اینجنت اپریشن قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/ancient_apparition.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "disabler",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "doom_bringer",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Doom",
+                      "fa":  "دوم"
+                  },
+        "description":  {
+                            "en":  "Doom is a strength-based hero with a focus on Carry, Disabler, Initiator, Durable, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "دوم قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, ازکارانداز, آغازگر, مقاوم, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/doom_bringer.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "disabler",
+                     "initiator",
+                     "durable",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Disabler, Initiator, Durable, Nuker"
+                   }
+    },
+    {
+        "id":  "ursa",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Ursa",
+                      "fa":  "اورسا"
+                  },
+        "description":  {
+                            "en":  "Ursa is an agility-based hero with a focus on Carry, Durable, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اورسا قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, مقاوم, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/ursa.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "durable",
+                     "disabler",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Durable, Disabler"
+                   }
+    },
+    {
+        "id":  "spirit_breaker",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Spirit Breaker",
+                      "fa":  "اسپیریت بریکر"
+                  },
+        "description":  {
+                            "en":  "Spirit Breaker is a strength-based hero with a focus on Carry, Initiator, Disabler, Durable, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اسپیریت بریکر قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, آغازگر, ازکارانداز, مقاوم, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/spirit_breaker.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "initiator",
+                     "disabler",
+                     "durable",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Initiator, Disabler, Durable, Escape"
+                   }
+    },
+    {
+        "id":  "gyrocopter",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Gyrocopter",
+                      "fa":  "جایروکوپتر"
+                  },
+        "description":  {
+                            "en":  "Gyrocopter is an agility-based hero with a focus on Carry, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "جایروکوپتر قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/gyrocopter.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "alchemist",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Alchemist",
+                      "fa":  "الکمیست"
+                  },
+        "description":  {
+                            "en":  "Alchemist is a strength-based hero with a focus on Carry, Support, Durable, Disabler, Initiator, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "الکمیست قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, پشتیبان, مقاوم, ازکارانداز, آغازگر, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/alchemist.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "support",
+                     "durable",
+                     "disabler",
+                     "initiator",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Support, Durable, Disabler, Initiator, Nuker"
+                   }
+    },
+    {
+        "id":  "invoker",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Invoker",
+                      "fa":  "اینووکر"
+                  },
+        "description":  {
+                            "en":  "An intelligence hero with a complex spell system and a wide range of abilities.",
+                            "fa":  "قهرمانی باهوش با سیستم جادویی پیچیده و مجموعه گسترده‌ای از توانایی‌ها."
+                        },
+        "image":  "images/heroes/invoker.webp",
+        "tags":  [
+                     "int",
+                     "carry",
+                     "nuker",
+                     "disabler",
+                     "escape",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker, Disabler, Escape, Pusher"
+                   }
+    },
+    {
+        "id":  "silencer",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Silencer",
+                      "fa":  "سایلنسر"
+                  },
+        "description":  {
+                            "en":  "Silencer is an intelligence-based hero with a focus on Carry, Support, Disabler, Initiator, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "سایلنسر قهرمانی با ویژگی اصلی هوش است که در نقش‌های کری, پشتیبان, ازکارانداز, آغازگر, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/silencer.webp",
+        "tags":  [
+                     "int",
+                     "carry",
+                     "support",
+                     "disabler",
+                     "initiator",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Support, Disabler, Initiator, Nuker"
+                   }
+    },
+    {
+        "id":  "obsidian_destroyer",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Outworld Devourer",
+                      "fa":  "آوت‌ورلد دیستورتر"
+                  },
+        "description":  {
+                            "en":  "Outworld Devourer is an intelligence-based hero with a focus on Carry, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "آوت‌ورلد دیستورتر قهرمانی با ویژگی اصلی هوش است که در نقش‌های کری, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/obsidian_destroyer.webp",
+        "tags":  [
+                     "int",
+                     "carry",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "lycan",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Lycan",
+                      "fa":  "لایکن"
+                  },
+        "description":  {
+                            "en":  "Lycan is a strength-based hero with a focus on Carry, Pusher, Durable, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لایکن قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, پیش‌برنده, مقاوم, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/lycan.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "pusher",
+                     "durable",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Pusher, Durable, Escape"
+                   }
+    },
+    {
+        "id":  "brewmaster",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Brewmaster",
+                      "fa":  "برو مستر"
+                  },
+        "description":  {
+                            "en":  "Brewmaster is a universal hero with a focus on Carry, Initiator, Durable, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "برو مستر قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های کری, آغازگر, مقاوم, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/brewmaster.webp",
+        "tags":  [
+                     "all",
+                     "carry",
+                     "initiator",
+                     "durable",
+                     "disabler",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Initiator, Durable, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "shadow_demon",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Shadow Demon",
+                      "fa":  "شدو دیمون"
+                  },
+        "description":  {
+                            "en":  "Shadow Demon is an intelligence-based hero with a focus on Support, Disabler, Initiator, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "شدو دیمون قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, ازکارانداز, آغازگر, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/shadow_demon.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "disabler",
+                     "initiator",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Disabler, Initiator, Nuker"
+                   }
+    },
+    {
+        "id":  "lone_druid",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Lone Druid",
+                      "fa":  "لون دروید"
+                  },
+        "description":  {
+                            "en":  "Lone Druid is an agility-based hero with a focus on Carry, Pusher, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لون دروید قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, پیش‌برنده, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/lone_druid.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "pusher",
+                     "durable",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Pusher, Durable"
+                   }
+    },
+    {
+        "id":  "chaos_knight",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Chaos Knight",
+                      "fa":  "کیاس نایت"
+                  },
+        "description":  {
+                            "en":  "Chaos Knight is a strength-based hero with a focus on Carry, Disabler, Durable, Pusher, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "کیاس نایت قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, ازکارانداز, مقاوم, پیش‌برنده, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/chaos_knight.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "disabler",
+                     "durable",
+                     "pusher",
+                     "initiator",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Disabler, Durable, Pusher, Initiator"
+                   }
+    },
+    {
+        "id":  "meepo",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Meepo",
+                      "fa":  "میپو"
+                  },
+        "description":  {
+                            "en":  "Meepo is a universal hero with a focus on Carry, Escape, Nuker, Disabler, Initiator, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "میپو قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های کری, فرار, آسیب‌زن جادویی, ازکارانداز, آغازگر, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/meepo.webp",
+        "tags":  [
+                     "all",
+                     "carry",
+                     "escape",
+                     "nuker",
+                     "disabler",
+                     "initiator",
+                     "pusher",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape, Nuker, Disabler, Initiator, Pusher"
+                   }
+    },
+    {
+        "id":  "treant",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Treant Protector",
+                      "fa":  "ترنت پروتکتور"
+                  },
+        "description":  {
+                            "en":  "Treant Protector is a strength-based hero with a focus on Support, Initiator, Durable, Disabler, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ترنت پروتکتور قهرمانی با ویژگی اصلی قدرت است که در نقش‌های پشتیبان, آغازگر, مقاوم, ازکارانداز, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/treant.webp",
+        "tags":  [
+                     "str",
+                     "support",
+                     "initiator",
+                     "durable",
+                     "disabler",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Support, Initiator, Durable, Disabler, Escape"
+                   }
+    },
+    {
+        "id":  "ogre_magi",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Ogre Magi",
+                      "fa":  "اوگر مجای"
+                  },
+        "description":  {
+                            "en":  "Ogre Magi is a strength-based hero with a focus on Support, Nuker, Disabler, Durable, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اوگر مجای قهرمانی با ویژگی اصلی قدرت است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز, مقاوم, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/ogre_magi.webp",
+        "tags":  [
+                     "str",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "durable",
+                     "initiator",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Support, Nuker, Disabler, Durable, Initiator"
+                   }
+    },
+    {
+        "id":  "undying",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Undying",
+                      "fa":  "آندایینگ"
+                  },
+        "description":  {
+                            "en":  "Undying is a strength-based hero with a focus on Support, Durable, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "آندایینگ قهرمانی با ویژگی اصلی قدرت است که در نقش‌های پشتیبان, مقاوم, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/undying.webp",
+        "tags":  [
+                     "str",
+                     "support",
+                     "durable",
+                     "disabler",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Support, Durable, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "rubick",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Rubick",
+                      "fa":  "روبیک"
+                  },
+        "description":  {
+                            "en":  "Rubick is an intelligence-based hero with a focus on Support, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "روبیک قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/rubick.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "disabler",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "disruptor",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Disruptor",
+                      "fa":  "دیسرآپتور"
+                  },
+        "description":  {
+                            "en":  "Disruptor is an intelligence-based hero with a focus on Support, Disabler, Nuker, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "دیسرآپتور قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, ازکارانداز, آسیب‌زن جادویی, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/disruptor.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "disabler",
+                     "nuker",
+                     "initiator",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Disabler, Nuker, Initiator"
+                   }
+    },
+    {
+        "id":  "nyx_assassin",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Nyx Assassin",
+                      "fa":  "نیکس اساسین"
+                  },
+        "description":  {
+                            "en":  "Nyx Assassin is a universal hero with a focus on Disabler, Nuker, Initiator, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "نیکس اساسین قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های ازکارانداز, آسیب‌زن جادویی, آغازگر, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/nyx_assassin.webp",
+        "tags":  [
+                     "all",
+                     "disabler",
+                     "nuker",
+                     "initiator",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Disabler, Nuker, Initiator, Escape"
+                   }
+    },
+    {
+        "id":  "naga_siren",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Naga Siren",
+                      "fa":  "ناگا سیرن"
+                  },
+        "description":  {
+                            "en":  "Naga Siren is an agility-based hero with a focus on Carry, Support, Pusher, Disabler, Initiator, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ناگا سیرن قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, پشتیبان, پیش‌برنده, ازکارانداز, آغازگر, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/naga_siren.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "support",
+                     "pusher",
+                     "disabler",
+                     "initiator",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Support, Pusher, Disabler, Initiator, Escape"
+                   }
+    },
+    {
+        "id":  "keeper_of_the_light",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Keeper of the Light",
+                      "fa":  "کیپر آو د لایت"
+                  },
+        "description":  {
+                            "en":  "Keeper of the Light is an intelligence-based hero with a focus on Support, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "کیپر آو د لایت قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/keeper_of_the_light.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "wisp",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Io",
+                      "fa":  "آی‌او"
+                  },
+        "description":  {
+                            "en":  "Io is a universal hero with a focus on Support, Escape, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "آی‌او قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های پشتیبان, فرار, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/wisp.webp",
+        "tags":  [
+                     "all",
+                     "support",
+                     "escape",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Escape, Nuker"
+                   }
+    },
+    {
+        "id":  "visage",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Visage",
+                      "fa":  "ویساژ"
+                  },
+        "description":  {
+                            "en":  "Visage is a universal hero with a focus on Support, Nuker, Durable, Disabler, Pusher. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ویساژ قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های پشتیبان, آسیب‌زن جادویی, مقاوم, ازکارانداز, پیش‌برنده فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/visage.webp",
+        "tags":  [
+                     "all",
+                     "support",
+                     "nuker",
+                     "durable",
+                     "disabler",
+                     "pusher",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Durable, Disabler, Pusher"
+                   }
+    },
+    {
+        "id":  "slark",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Slark",
+                      "fa":  "اسلارک"
+                  },
+        "description":  {
+                            "en":  "Slark is an agility-based hero with a focus on Carry, Escape, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اسلارک قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/slark.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "disabler",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "medusa",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Medusa",
+                      "fa":  "مدوسا"
+                  },
+        "description":  {
+                            "en":  "Medusa is an agility-based hero with a focus on Carry, Disabler, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "مدوسا قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, ازکارانداز, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/medusa.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "disabler",
+                     "durable",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Disabler, Durable"
+                   }
+    },
+    {
+        "id":  "troll_warlord",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Troll Warlord",
+                      "fa":  "ترول وارلرد"
+                  },
+        "description":  {
+                            "en":  "Troll Warlord is an agility-based hero with a focus on Carry, Pusher, Disabler, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ترول وارلرد قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, پیش‌برنده, ازکارانداز, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/troll_warlord.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "pusher",
+                     "disabler",
+                     "durable",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Pusher, Disabler, Durable"
+                   }
+    },
+    {
+        "id":  "centaur",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Centaur Warrunner",
+                      "fa":  "سنتور"
+                  },
+        "description":  {
+                            "en":  "Centaur Warrunner is a strength-based hero with a focus on Durable, Initiator, Disabler, Nuker, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "سنتور قهرمانی با ویژگی اصلی قدرت است که در نقش‌های مقاوم, آغازگر, ازکارانداز, آسیب‌زن جادویی, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/centaur.webp",
+        "tags":  [
+                     "str",
+                     "durable",
+                     "initiator",
+                     "disabler",
+                     "nuker",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Durable, Initiator, Disabler, Nuker, Escape"
+                   }
+    },
+    {
+        "id":  "magnataur",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Magnus",
+                      "fa":  "مگنوس"
+                  },
+        "description":  {
+                            "en":  "Magnus is a universal hero with a focus on Initiator, Disabler, Nuker, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "مگنوس قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های آغازگر, ازکارانداز, آسیب‌زن جادویی, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/magnataur.webp",
+        "tags":  [
+                     "all",
+                     "initiator",
+                     "disabler",
+                     "nuker",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Disabler, Nuker, Escape"
+                   }
+    },
+    {
+        "id":  "shredder",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Timbersaw",
+                      "fa":  "تیمبرساو"
+                  },
+        "description":  {
+                            "en":  "Timbersaw is a strength-based hero with a focus on Nuker, Durable, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "تیمبرساو قهرمانی با ویژگی اصلی قدرت است که در نقش‌های آسیب‌زن جادویی, مقاوم, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/shredder.webp",
+        "tags":  [
+                     "str",
+                     "nuker",
+                     "durable",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Nuker, Durable, Escape"
+                   }
+    },
+    {
+        "id":  "bristleback",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Bristleback",
+                      "fa":  "بریستل بک"
+                  },
+        "description":  {
+                            "en":  "Bristleback is a strength-based hero with a focus on Carry, Durable, Initiator, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "بریستل بک قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, مقاوم, آغازگر, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/bristleback.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "durable",
+                     "initiator",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Durable, Initiator, Nuker"
+                   }
+    },
+    {
+        "id":  "tusk",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Tusk",
+                      "fa":  "تاسک"
+                  },
+        "description":  {
+                            "en":  "Tusk is a strength-based hero with a focus on Initiator, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "تاسک قهرمانی با ویژگی اصلی قدرت است که در نقش‌های آغازگر, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/tusk.webp",
+        "tags":  [
+                     "str",
+                     "initiator",
+                     "disabler",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "skywrath_mage",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Skywrath Mage",
+                      "fa":  "اسکای‌رث میج"
+                  },
+        "description":  {
+                            "en":  "Skywrath Mage is an intelligence-based hero with a focus on Support, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اسکای‌رث میج قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/skywrath_mage.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "abaddon",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Abaddon",
+                      "fa":  "آبادون"
+                  },
+        "description":  {
+                            "en":  "Abaddon is a universal hero with a focus on Support, Carry, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "آبادون قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های پشتیبان, کری, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/abaddon.webp",
+        "tags":  [
+                     "all",
+                     "support",
+                     "carry",
+                     "durable",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Support, Carry, Durable"
+                   }
+    },
+    {
+        "id":  "elder_titan",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Elder Titan",
+                      "fa":  "الدر تایتن"
+                  },
+        "description":  {
+                            "en":  "Elder Titan is a strength-based hero with a focus on Initiator, Disabler, Nuker, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "الدر تایتن قهرمانی با ویژگی اصلی قدرت است که در نقش‌های آغازگر, ازکارانداز, آسیب‌زن جادویی, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/elder_titan.webp",
+        "tags":  [
+                     "str",
+                     "initiator",
+                     "disabler",
+                     "nuker",
+                     "durable",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Disabler, Nuker, Durable"
+                   }
+    },
+    {
+        "id":  "legion_commander",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Legion Commander",
+                      "fa":  "لژیون کامندر"
+                  },
+        "description":  {
+                            "en":  "Legion Commander is a strength-based hero with a focus on Carry, Disabler, Initiator, Durable, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لژیون کامندر قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, ازکارانداز, آغازگر, مقاوم, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/legion_commander.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "disabler",
+                     "initiator",
+                     "durable",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Disabler, Initiator, Durable, Nuker"
+                   }
+    },
+    {
+        "id":  "techies",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Techies",
+                      "fa":  "تکیز"
+                  },
+        "description":  {
+                            "en":  "Techies is a universal hero with a focus on Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "تکیز قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/techies.webp",
+        "tags":  [
+                     "all",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "ember_spirit",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Ember Spirit",
+                      "fa":  "امبر اسپیریت"
+                  },
+        "description":  {
+                            "en":  "Ember Spirit is an agility-based hero with a focus on Carry, Escape, Nuker, Disabler, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "امبر اسپیریت قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار, آسیب‌زن جادویی, ازکارانداز, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/ember_spirit.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "nuker",
+                     "disabler",
+                     "initiator",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape, Nuker, Disabler, Initiator"
+                   }
+    },
+    {
+        "id":  "earth_spirit",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Earth Spirit",
+                      "fa":  "ارث اسپیریت"
+                  },
+        "description":  {
+                            "en":  "Earth Spirit is a strength-based hero with a focus on Nuker, Escape, Disabler, Initiator, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ارث اسپیریت قهرمانی با ویژگی اصلی قدرت است که در نقش‌های آسیب‌زن جادویی, فرار, ازکارانداز, آغازگر, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/earth_spirit.webp",
+        "tags":  [
+                     "str",
+                     "nuker",
+                     "escape",
+                     "disabler",
+                     "initiator",
+                     "durable",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Nuker, Escape, Disabler, Initiator, Durable"
+                   }
+    },
+    {
+        "id":  "abyssal_underlord",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Underlord",
+                      "fa":  "ابیـسال آندرلرد"
+                  },
+        "description":  {
+                            "en":  "Underlord is a strength-based hero with a focus on Support, Nuker, Disabler, Durable, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "ابیـسال آندرلرد قهرمانی با ویژگی اصلی قدرت است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز, مقاوم, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/abyssal_underlord.webp",
+        "tags":  [
+                     "str",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "durable",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Support, Nuker, Disabler, Durable, Escape"
+                   }
+    },
+    {
+        "id":  "terrorblade",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Terrorblade",
+                      "fa":  "تروربلید"
+                  },
+        "description":  {
+                            "en":  "Terrorblade is an agility-based hero with a focus on Carry, Pusher, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "تروربلید قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, پیش‌برنده, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/terrorblade.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "pusher",
+                     "nuker",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Pusher, Nuker"
+                   }
+    },
+    {
+        "id":  "phoenix",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Phoenix",
+                      "fa":  "فینیکس"
+                  },
+        "description":  {
+                            "en":  "Phoenix is a strength-based hero with a focus on Support, Nuker, Initiator, Escape, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "فینیکس قهرمانی با ویژگی اصلی قدرت است که در نقش‌های پشتیبان, آسیب‌زن جادویی, آغازگر, فرار, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/phoenix.webp",
+        "tags":  [
+                     "str",
+                     "support",
+                     "nuker",
+                     "initiator",
+                     "escape",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Initiator, Escape, Disabler"
+                   }
+    },
+    {
+        "id":  "oracle",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Oracle",
+                      "fa":  "اوراکل"
+                  },
+        "description":  {
+                            "en":  "Oracle is an intelligence-based hero with a focus on Support, Nuker, Disabler, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اوراکل قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/oracle.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "escape",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Disabler, Escape"
+                   }
+    },
+    {
+        "id":  "winter_wyvern",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Winter Wyvern",
+                      "fa":  "وینتر وایورن"
+                  },
+        "description":  {
+                            "en":  "Winter Wyvern is an intelligence-based hero with a focus on Support, Disabler, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "وینتر وایورن قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, ازکارانداز, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/winter_wyvern.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "disabler",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Disabler, Nuker"
+                   }
+    },
+    {
+        "id":  "arc_warden",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Arc Warden",
+                      "fa":  "آرک واردن"
+                  },
+        "description":  {
+                            "en":  "Arc Warden is a universal hero with a focus on Carry, Escape, Nuker. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "آرک واردن قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های کری, فرار, آسیب‌زن جادویی فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/arc_warden.webp",
+        "tags":  [
+                     "all",
+                     "carry",
+                     "escape",
+                     "nuker",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Escape, Nuker"
+                   }
+    },
+    {
+        "id":  "monkey_king",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Monkey King",
+                      "fa":  "مانکی کینگ"
+                  },
+        "description":  {
+                            "en":  "Monkey King is an agility-based hero with a focus on Carry, Escape, Disabler, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "مانکی کینگ قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار, ازکارانداز, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/monkey_king.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "disabler",
+                     "initiator",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape, Disabler, Initiator"
+                   }
+    },
+    {
+        "id":  "dark_willow",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Dark Willow",
+                      "fa":  "دارک ویلو"
+                  },
+        "description":  {
+                            "en":  "Dark Willow is an intelligence-based hero with a focus on Support, Nuker, Disabler, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "دارک ویلو قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/dark_willow.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "escape",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Disabler, Escape"
+                   }
+    },
+    {
+        "id":  "pangolier",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Pangolier",
+                      "fa":  "پانگولیر"
+                  },
+        "description":  {
+                            "en":  "Pangolier is a universal hero with a focus on Carry, Nuker, Disabler, Durable, Escape, Initiator. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "پانگولیر قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های کری, آسیب‌زن جادویی, ازکارانداز, مقاوم, فرار, آغازگر فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/pangolier.webp",
+        "tags":  [
+                     "all",
+                     "carry",
+                     "nuker",
+                     "disabler",
+                     "durable",
+                     "escape",
+                     "initiator",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Nuker, Disabler, Durable, Escape, Initiator"
+                   }
+    },
+    {
+        "id":  "grimstroke",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Grimstroke",
+                      "fa":  "گریم‌استروک"
+                  },
+        "description":  {
+                            "en":  "Grimstroke is an intelligence-based hero with a focus on Support, Nuker, Disabler, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "گریم‌استروک قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/grimstroke.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "escape",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Disabler, Escape"
+                   }
+    },
+    {
+        "id":  "hoodwink",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Hoodwink",
+                      "fa":  "هودوینک"
+                  },
+        "description":  {
+                            "en":  "Hoodwink is an agility-based hero with a focus on Support, Nuker, Escape, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "هودوینک قهرمانی با ویژگی اصلی چابکی است که در نقش‌های پشتیبان, آسیب‌زن جادویی, فرار, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/hoodwink.webp",
+        "tags":  [
+                     "agi",
+                     "support",
+                     "nuker",
+                     "escape",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Escape, Disabler"
+                   }
+    },
+    {
+        "id":  "void_spirit",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Void Spirit",
+                      "fa":  "وید اسپیریت"
+                  },
+        "description":  {
+                            "en":  "Void Spirit is a universal hero with a focus on Carry, Escape, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "وید اسپیریت قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های کری, فرار, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/void_spirit.webp",
+        "tags":  [
+                     "all",
+                     "carry",
+                     "escape",
+                     "nuker",
+                     "disabler",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "snapfire",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Snapfire",
+                      "fa":  "اسنپ‌فایر"
+                  },
+        "description":  {
+                            "en":  "Snapfire is a universal hero with a focus on Support, Nuker, Disabler, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "اسنپ‌فایر قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های پشتیبان, آسیب‌زن جادویی, ازکارانداز, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/snapfire.webp",
+        "tags":  [
+                     "all",
+                     "support",
+                     "nuker",
+                     "disabler",
+                     "escape",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Disabler, Escape"
+                   }
+    },
+    {
+        "id":  "mars",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Mars",
+                      "fa":  "مارس"
+                  },
+        "description":  {
+                            "en":  "Mars is a strength-based hero with a focus on Carry, Initiator, Disabler, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "مارس قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, آغازگر, ازکارانداز, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/mars.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "initiator",
+                     "disabler",
+                     "durable",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Initiator, Disabler, Durable"
+                   }
+    },
+    {
+        "id":  "ringmaster",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Ring Master",
+                      "fa":  "رینگ مستر"
+                  },
+        "description":  {
+                            "en":  "Ring Master is an intelligence-based hero with a focus on Support, Nuker, Escape, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "رینگ مستر قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, آسیب‌زن جادویی, فرار, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/ringmaster.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "nuker",
+                     "escape",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Nuker, Escape, Disabler"
+                   }
+    },
+    {
+        "id":  "dawnbreaker",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Dawnbreaker",
+                      "fa":  "دان‌بریکر"
+                  },
+        "description":  {
+                            "en":  "Dawnbreaker is a strength-based hero with a focus on Carry, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "دان‌بریکر قهرمانی با ویژگی اصلی قدرت است که در نقش‌های کری, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/dawnbreaker.webp",
+        "tags":  [
+                     "str",
+                     "carry",
+                     "durable",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Durable"
+                   }
+    },
+    {
+        "id":  "marci",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Marci",
+                      "fa":  "مارسی"
+                  },
+        "description":  {
+                            "en":  "Marci is a universal hero with a focus on Support, Carry, Initiator, Disabler, Escape. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "مارسی قهرمانی با ویژگی اصلی همه‌جانبه است که در نقش‌های پشتیبان, کری, آغازگر, ازکارانداز, فرار فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/marci.webp",
+        "tags":  [
+                     "all",
+                     "support",
+                     "carry",
+                     "initiator",
+                     "disabler",
+                     "escape",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Universal",
+                       "attack_type":  "Melee",
+                       "roles":  "Support, Carry, Initiator, Disabler, Escape"
+                   }
+    },
+    {
+        "id":  "primal_beast",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Primal Beast",
+                      "fa":  "پرایمال بیست"
+                  },
+        "description":  {
+                            "en":  "Primal Beast is a strength-based hero with a focus on Initiator, Durable, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "پرایمال بیست قهرمانی با ویژگی اصلی قدرت است که در نقش‌های آغازگر, مقاوم, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/primal_beast.webp",
+        "tags":  [
+                     "str",
+                     "initiator",
+                     "durable",
+                     "disabler",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Initiator, Durable, Disabler"
+                   }
+    },
+    {
+        "id":  "muerta",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Muerta",
+                      "fa":  "موئرتا"
+                  },
+        "description":  {
+                            "en":  "Muerta is an intelligence-based hero with a focus on Carry, Nuker, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "موئرتا قهرمانی با ویژگی اصلی هوش است که در نقش‌های کری, آسیب‌زن جادویی, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/muerta.webp",
+        "tags":  [
+                     "int",
+                     "carry",
+                     "nuker",
+                     "disabler",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Carry, Nuker, Disabler"
+                   }
+    },
+    {
+        "id":  "kez",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Kez",
+                      "fa":  "کز"
+                  },
+        "description":  {
+                            "en":  "Kez is an agility-based hero with a focus on Carry, Escape, Disabler. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "کز قهرمانی با ویژگی اصلی چابکی است که در نقش‌های کری, فرار, ازکارانداز فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/kez.webp",
+        "tags":  [
+                     "agi",
+                     "carry",
+                     "escape",
+                     "disabler",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Agility",
+                       "attack_type":  "Melee",
+                       "roles":  "Carry, Escape, Disabler"
+                   }
+    },
+    {
+        "id":  "bex",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Bex",
+                      "fa":  "بکس"
+                  },
+        "description":  {
+                            "en":  "Bex is an intelligence-based hero with a focus on Support, Disabler, Initiator, Pusher, Durable. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "بکس قهرمانی با ویژگی اصلی هوش است که در نقش‌های پشتیبان, ازکارانداز, آغازگر, پیش‌برنده, مقاوم فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/bex.webp",
+        "tags":  [
+                     "int",
+                     "support",
+                     "disabler",
+                     "initiator",
+                     "pusher",
+                     "durable",
+                     "ranged"
+                 ],
+        "fields":  {
+                       "attribute":  "Intelligence",
+                       "attack_type":  "Ranged",
+                       "roles":  "Support, Disabler, Initiator, Pusher, Durable"
+                   }
+    },
+    {
+        "id":  "largo",
+        "category":  "heroes",
+        "title":  {
+                      "en":  "Largo",
+                      "fa":  "لارگو"
+                  },
+        "description":  {
+                            "en":  "Largo is a strength-based hero with a focus on Durable, Disabler, Support. Its playstyle combines its primary attribute with its listed combat roles.",
+                            "fa":  "لارگو قهرمانی با ویژگی اصلی قدرت است که در نقش‌های مقاوم, ازکارانداز, پشتیبان فعالیت می‌کند. سبک بازی او بر اساس ویژگی اصلی و نقش‌های مختلفش شکل می‌گیرد."
+                        },
+        "image":  "images/heroes/largo.webp",
+        "tags":  [
+                     "str",
+                     "durable",
+                     "disabler",
+                     "support",
+                     "melee"
+                 ],
+        "fields":  {
+                       "attribute":  "Strength",
+                       "attack_type":  "Melee",
+                       "roles":  "Durable, Disabler, Support"
+                   }
     }
-  },
-  {
-    "id": "pudge",
-    "category": "heroes",
-    "title": {
-      "en": "Pudge",
-      "fa": "پاج"
-    },
-    "description": {
-      "en": "A strength hero known for hooking enemies and controlling fights with powerful disables.",
-      "fa": "قهرمانی قدرتمند که با قلاب خود دشمنان را شکار می‌کند و با توانایی‌های کنترلی نبرد را تحت تأثیر قرار می‌دهد."
-    },
-    "tags": ["strength", "disabler", "initiator", "melee"],
-    "fields": {
-      "attribute": "Strength",
-      "attack_type": "Melee",
-      "roles": "Disabler, Initiator, Durable"
-    }
-  },
-  {
-    "id": "invoker",
-    "category": "heroes",
-    "title": {
-      "en": "Invoker",
-      "fa": "اینووکر"
-    },
-    "description": {
-      "en": "An intelligence hero with a complex spell system and a wide range of abilities.",
-      "fa": "قهرمانی باهوش با سیستم جادویی پیچیده و مجموعه گسترده‌ای از توانایی‌ها."
-    },
-    "tags": ["intelligence", "ranged", "nuker", "disabler"],
-    "fields": {
-      "attribute": "Intelligence",
-      "attack_type": "Ranged",
-      "roles": "Carry, Nuker, Disabler, Escape"
-    }
-  }
 ]

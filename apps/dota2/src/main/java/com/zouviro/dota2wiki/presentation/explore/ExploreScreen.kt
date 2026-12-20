@@ -1,4 +1,4 @@
-package com.zouviro.dota2wiki.presentation.explore
+﻿package com.zouviro.dota2wiki.presentation.explore
 
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -658,7 +658,8 @@ private fun com.zouviro.core.common.model.LocalizedText.localized(
 
 private fun localizeDotaFieldLabel(value: String, language: String): String {
     if (language != "fa") return value.replaceFirstChar { it.uppercase() }
-    return when (value.lowercase()) {
+
+    return when (value.lowercase().trim()) {
         "type" -> "نوع"
         "category" -> "دسته‌بندی"
         "damage" -> "میزان آسیب"
@@ -673,33 +674,70 @@ private fun localizeDotaFieldLabel(value: String, language: String): String {
         "defense" -> "دفاع"
         "attributes" -> "ویژگی‌ها"
         "movement" -> "حرکت"
+        "attribute" -> "ویژگی اصلی"
+        "attack_type" -> "نوع حمله"
+        "roles" -> "نقش‌ها"
+        "primary_attribute" -> "ویژگی اصلی"
+        "attack range" -> "برد حمله"
+        "health" -> "سلامتی"
+        "mana cost" -> "هزینه مانا"
+        "health regeneration" -> "بازیابی سلامتی"
+        "mana regeneration" -> "بازیابی مانا"
+        "armor" -> "زره"
+        "attack speed" -> "سرعت حمله"
+        "movement speed" -> "سرعت حرکت"
         else -> value.replaceFirstChar { it.uppercase() }
     }
 }
 
 private fun localizeDotaFieldValue(value: String, language: String): String {
     if (language != "fa") return value
-    return when (value.lowercase()) {
-        "active" -> "فعال"
-        "passive" -> "غیرفعال"
-        "mobility" -> "تحرک"
-        "survivability" -> "بقا"
-        "defense" -> "دفاع"
-        "offense" -> "تهاجمی"
-        "movement" -> "حرکت"
-        "support" -> "پشتیبانی"
-        "utility" -> "کاربردی"
-        "neutral" -> "خنثی"
-        "consumable" -> "مصرفی"
-        "basic" -> "پایه"
-        "upgraded" -> "ارتقایافته"
-        else -> value
+
+    val translations = mapOf(
+        "active" to "فعال",
+        "passive" to "غیرفعال",
+        "mobility" to "تحرک",
+        "survivability" to "بقا",
+        "defense" to "دفاع",
+        "offense" to "تهاجمی",
+        "movement" to "حرکت",
+        "support" to "پشتیبانی",
+        "utility" to "کاربردی",
+        "neutral" to "خنثی",
+        "consumable" to "مصرفی",
+        "basic" to "پایه",
+        "upgraded" to "ارتقایافته",
+        "strength" to "قدرت",
+        "str" to "قدرت",
+        "agility" to "چابکی",
+        "agi" to "چابکی",
+        "intelligence" to "هوش",
+        "int" to "هوش",
+        "universal" to "همه‌جانبه",
+        "melee" to "نزدیک‌زن",
+        "ranged" to "دورزن",
+        "carry" to "کری",
+        "nuker" to "جادوگر آسیب‌زن",
+        "disabler" to "ازکارانداز",
+        "jungler" to "جنگل‌رو",
+        "durable" to "مقاوم",
+        "escape" to "فرار",
+        "pusher" to "پیش‌برنده",
+        "initiator" to "آغازگر",
+        "hard support" to "پشتیبان اصلی",
+        "soft support" to "پشتیبان فرعی"
+    )
+
+    return value.split(",").joinToString(", ") { part ->
+        val key = part.trim().lowercase()
+        translations[key] ?: part.trim()
     }
 }
 
 private fun localizeDotaTag(value: String, language: String): String {
     if (language != "fa") return value
-    return when (value.lowercase()) {
+
+    return when (value.lowercase().trim()) {
         "mobility" -> "تحرک"
         "active" -> "فعال"
         "passive" -> "غیرفعال"
@@ -715,6 +753,23 @@ private fun localizeDotaTag(value: String, language: String): String {
         "offlane" -> "آفلین"
         "jungle" -> "جنگل"
         "utility" -> "کاربردی"
+        "str", "strength" -> "قدرت"
+        "agi", "agility" -> "چابکی"
+        "int", "intelligence" -> "هوش"
+        "universal" -> "همه‌جانبه"
+        "all" -> "همه‌جانبه"
+        "melee" -> "نزدیک‌زن"
+        "ranged" -> "دورزن"
+        "nuker" -> "جادوگر آسیب‌زن"
+        "disabler" -> "ازکارانداز"
+        "jungler" -> "جنگل‌رو"
+        "durable" -> "مقاوم"
+        "escape" -> "فرار"
+        "pusher" -> "پیش‌برنده"
+        "initiator" -> "آغازگر"
+        "hard support" -> "پشتیبان اصلی"
+        "soft support" -> "پشتیبان فرعی"
         else -> value
     }
 }
+

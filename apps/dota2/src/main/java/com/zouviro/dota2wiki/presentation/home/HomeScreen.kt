@@ -94,8 +94,7 @@ fun HomeScreen(
     ) {
         state.allContent
             .filter { item ->
-                state.selectedCategory == null ||
-                    item.category.equals(state.selectedCategory, ignoreCase = true)
+                item.category.equals("heroes", ignoreCase = true)
             }
             .take(6)
             .map { item ->
@@ -190,8 +189,7 @@ fun HomeScreen(
                     items = filteredItems,
                     onItemClick = onItemClick,
                     onViewAll = {
-                        viewModel.clearCategory()
-                        viewModel.searchContent("")
+                        onCategoryClick("heroes")
                     }
                 )
             }
@@ -528,7 +526,7 @@ private fun FeaturedSection(
                     text = if (language == "fa") {
                         "\u0645\u062d\u062a\u0648\u0627\u06cc \u0645\u0646\u062a\u062e\u0628"
                     } else {
-                        "Featured Content"
+                        "Dota 2 Heroes"
                     },
                     color = MaterialTheme.colorScheme.onBackground,
                     fontSize = 17.sp,
@@ -539,7 +537,7 @@ private fun FeaturedSection(
                     text = if (language == "fa") {
                         "\u0645\u0648\u0636\u0648\u0639\u0627\u062a \u0645\u062d\u0628\u0648\u0628 \u0631\u0627 \u06a9\u0634\u0641 \u06a9\u0646\u06cc\u062f"
                     } else {
-                        "Discover popular topics"
+                        "Meet the heroes of the battlefield"
                     },
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     fontSize = 11.sp
@@ -820,6 +818,7 @@ private fun SectionHeader(
         )
     }
 }
+
 
 
 

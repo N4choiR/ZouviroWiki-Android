@@ -1,4 +1,4 @@
-package com.zouviro.core.common.model
+﻿package com.zouviro.core.common.model
 
 data class LocalizedText(
     val en: String,
@@ -12,5 +12,8 @@ data class GameContent(
     val description: LocalizedText,
     val image: String? = null,
     val tags: List<String> = emptyList(),
-    val fields: Map<String, String> = emptyMap()
+    val fields: Map<String, String> = emptyMap(),
+    val fieldLabels: Map<String, String> = emptyMap(),
+    val loreFa: String? = null
 )
+

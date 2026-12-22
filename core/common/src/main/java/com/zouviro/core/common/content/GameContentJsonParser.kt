@@ -1,4 +1,4 @@
-package com.zouviro.core.common.content
+﻿package com.zouviro.core.common.content
 
 import com.zouviro.core.common.model.GameContent
 import com.zouviro.core.common.model.LocalizedText
@@ -36,6 +36,20 @@ object GameContentJsonParser {
                     }
                 }
 
+                val fieldLabelsJson = item
+                    .optJSONObject("field_labels")
+                    ?.optJSONObject("fa")
+
+                val fieldLabels = buildMap {
+                    if (fieldLabelsJson != null) {
+                        val keys = fieldLabelsJson.keys()
+                        while (keys.hasNext()) {
+                            val key = keys.next()
+                            put(key, fieldLabelsJson.getString(key))
+                        }
+                    }
+                }
+
                 add(
                     GameContent(
                         id = item.getString("id"),
@@ -52,10 +66,14 @@ object GameContentJsonParser {
                             it.isNotBlank()
                         },
                         tags = tags,
-                        fields = fields
+                        fields = fields,
+                        fieldLabels = fieldLabels,
+                        loreFa = item.optString("lore_fa").takeIf { it.isNotBlank() }
                     )
                 )
             }
         }
     }
 }
+
+

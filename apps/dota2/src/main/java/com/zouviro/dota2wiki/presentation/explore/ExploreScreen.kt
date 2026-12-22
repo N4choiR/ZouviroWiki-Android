@@ -1,4 +1,4 @@
-package com.zouviro.dota2wiki.presentation.explore
+﻿package com.zouviro.dota2wiki.presentation.explore
 
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -469,6 +469,34 @@ private fun ContentDetail(
             }
         }
 
+        val loreText = if (language == "fa") {
+            item.loreFa?.takeIf { it.isNotBlank() } ?: item.fields["lore"]
+        } else {
+            item.fields["lore"]
+        }
+
+        if (!loreText.isNullOrBlank()) {
+            item {
+                Column(
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Text(
+                        text = if (language == "fa") "پیشینه آیتم" else "Lore",
+                        color = MaterialTheme.colorScheme.onBackground,
+                        fontSize = 18.sp,
+                        fontWeight = FontWeight.Bold
+                    )
+
+                    Text(
+                        text = loreText,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        fontSize = 14.sp,
+                        lineHeight = 23.sp
+                    )
+                }
+            }
+        }
+
         if (item.fields.isNotEmpty()) {
             item {
                 Text(
@@ -483,7 +511,7 @@ private fun ContentDetail(
                 )
             }
 
-            items(item.fields.entries.toList()) { field ->
+            items(item.fields.entries.filter { it.key != "lore" }) { field ->
                 val attributes = if (field.key == "attributes") {
                     parseDotaAbilityAttributes(field.value)
                 } else {
@@ -538,7 +566,7 @@ private fun ContentDetail(
                             horizontalArrangement = Arrangement.SpaceBetween
                         ) {
                             Text(
-                                text = localizeDotaFieldLabel(field.key, language),
+                                text = if (language == "fa") item.fieldLabels[field.key] ?: localizeDotaFieldLabel(field.key, language) else localizeDotaFieldLabel(field.key, language),
                                 color = MaterialTheme.colorScheme.onSurfaceVariant,
                                 fontSize = 13.sp
                             )
@@ -1067,3 +1095,6 @@ private fun parseDotaAbilityAttributes(json: String): List<Pair<String, String>>
         emptyList()
     }
 }
+
+
+

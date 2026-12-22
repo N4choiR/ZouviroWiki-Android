@@ -1,6 +1,7 @@
 ﻿package com.zouviro.core.common.content
 
 import com.zouviro.core.common.model.GameContent
+import com.zouviro.core.common.model.GuideSection
 import com.zouviro.core.common.model.LocalizedText
 import org.json.JSONArray
 
@@ -50,6 +51,30 @@ object GameContentJsonParser {
                     }
                 }
 
+                val guideSectionsJson = item.optJSONArray("guide_sections")
+                val guideSections = buildList {
+                    if (guideSectionsJson != null) {
+                        for (sectionIndex in 0 until guideSectionsJson.length()) {
+                            val section = guideSectionsJson.getJSONObject(sectionIndex)
+                            val sectionTitle = section.getJSONObject("title")
+                            val content = section.getJSONObject("content")
+
+                            add(
+                                GuideSection(
+                                    title = LocalizedText(
+                                        en = sectionTitle.getString("en"),
+                                        fa = sectionTitle.getString("fa")
+                                    ),
+                                    content = LocalizedText(
+                                        en = content.getString("en"),
+                                        fa = content.getString("fa")
+                                    )
+                                )
+                            )
+                        }
+                    }
+                }
+
                 add(
                     GameContent(
                         id = item.getString("id"),
@@ -68,12 +93,13 @@ object GameContentJsonParser {
                         tags = tags,
                         fields = fields,
                         fieldLabels = fieldLabels,
-                        loreFa = item.optString("lore_fa").takeIf { it.isNotBlank() }
+                        loreFa = item.optString("lore_fa").takeIf {
+                            it.isNotBlank()
+                        },
+                        guideSections = guideSections
                     )
                 )
             }
         }
     }
 }
-
-

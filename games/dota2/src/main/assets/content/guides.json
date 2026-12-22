@@ -1,53 +1,649 @@
 ﻿[
-  {
-    "id": "beginner-guide",
-    "category": "guides",
-    "title": {
-      "en": "Beginner's Guide",
-      "fa": "راهنمای شروع بازی"
+    {
+        "id":  "beginner-guide",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Beginner\u0027s Guide",
+                      "fa":  "راهنمای شروع بازی"
+                  },
+        "description":  {
+                            "en":  "Learn the fundamentals of Dota 2, from understanding the map to making better decisions throughout a match.",
+                            "fa":  "با اصول پایه دوتا ۲، شناخت نقشه و تصمیم‌گیری درست در طول مسابقه آشنا شوید."
+                        },
+        "tags":  [
+                     "beginner",
+                     "basics",
+                     "gameplay"
+                 ],
+        "fields":  {
+                       "difficulty":  "Beginner",
+                       "topic":  "Basics"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "Understanding the Game",
+                                                 "fa":  "آشنایی با بازی"
+                                             },
+                                   "content":  {
+                                                   "en":  "Dota 2 is a team-based strategy game in which two teams compete to destroy the opposing Ancient. Each team has five players who control unique heroes with different abilities and roles. Winning requires more than defeating enemy heroes: players must work together, collect resources, control the map and create opportunities to attack important structures.",
+                                                   "fa":  "دوتا ۲ یک بازی استراتژیک تیمی است که در آن دو تیم برای نابودی Ancient حریف رقابت می‌کنند. هر تیم پنج بازیکن دارد که هرکدام یک قهرمان با توانایی‌ها و نقش‌های متفاوت کنترل می‌کنند. پیروزی فقط به شکست دادن قهرمانان دشمن وابسته نیست؛ بازیکنان باید با همکاری یکدیگر منابع جمع‌آوری کنند، نقشه را کنترل کنند و فرصت حمله به سازه‌های مهم را به وجود آورند."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "The Map and Lanes",
+                                                 "fa":  "نقشه و مسیرهای بازی"
+                                             },
+                                   "content":  {
+                                                   "en":  "The map contains three main lanes: Top, Middle and Bottom. Each lane connects the bases and contains defensive towers. Between the lanes lies the jungle, where neutral creeps provide additional gold and experience. The river and surrounding areas are important locations for movement, vision and objectives. Learning the layout helps you understand where to farm, where enemies may appear and when to move with your team.",
+                                                   "fa":  "نقشه بازی سه مسیر اصلی دارد: بالا، میانه و پایین. هر مسیر پایگاه‌های دو تیم را به هم متصل می‌کند و برج‌های دفاعی در امتداد آن قرار دارند. بین مسیرها جنگل قرار گرفته که کریپ‌های خنثی آن منبع دیگری برای کسب طلا و تجربه هستند. رودخانه و مناطق اطراف آن نیز برای جابه‌جایی، دید و کنترل اهداف اهمیت زیادی دارند. شناخت نقشه به شما کمک می‌کند محل فارم، موقعیت احتمالی دشمنان و زمان مناسب حرکت با تیم را بهتر تشخیص دهید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Gold, Experience and Progress",
+                                                 "fa":  "طلا، تجربه و پیشرفت"
+                                             },
+                                   "content":  {
+                                                   "en":  "Gold is used to purchase items that improve your hero. Experience increases your hero level and unlocks or upgrades abilities. You gain resources through activities such as killing creeps, participating in fights and completing objectives. Avoid unnecessary deaths because they can cost time, gold and map control. Focus on collecting resources safely while remaining aware of your teammates and opponents.",
+                                                   "fa":  "طلا برای خرید آیتم‌هایی استفاده می‌شود که قدرت قهرمان شما را افزایش می‌دهند. تجربه باعث بالا رفتن سطح قهرمان و باز شدن یا ارتقای مهارت‌ها می‌شود. از طریق کشتن کریپ‌ها، شرکت در مبارزات و انجام اهداف مختلف منابع به دست می‌آورید. از مرگ‌های غیرضروری دوری کنید، زیرا می‌توانند زمان، طلا و کنترل نقشه را از شما بگیرند. در کنار جمع‌آوری امن منابع، همیشه وضعیت هم‌تیمی‌ها و حریفان را زیر نظر داشته باشید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Your First Matches",
+                                                 "fa":  "اولین مسابقه‌های شما"
+                                             },
+                                   "content":  {
+                                                   "en":  "Start by learning a small group of heroes instead of switching constantly. Read their abilities, understand their basic item builds and practice controlling your hero. Watch the minimap regularly and communicate with teammates. You do not need to win every fight. Learning when to retreat, when to farm and when to help your team is an important part of improving.",
+                                                   "fa":  "برای شروع، چند قهرمان محدود را انتخاب کنید و به‌جای تغییر مداوم قهرمان، آن‌ها را بهتر بشناسید. مهارت‌هایشان را بخوانید، آیتم‌های پایه را یاد بگیرید و کنترل قهرمان را تمرین کنید. مرتباً نقشه کوچک را بررسی کنید و با هم‌تیمی‌ها ارتباط داشته باشید. لازم نیست در هر مبارزه شرکت کنید یا پیروز شوید. تشخیص زمان عقب‌نشینی، فارم و کمک به تیم بخش مهمی از پیشرفت شماست."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/beginner-guide.webp"
     },
-    "description": {
-      "en": "Learn the basics of Dota 2, including lanes, roles, objectives and teamwork.",
-      "fa": "با اصول اولیه دوتا ۲ شامل مسیرها، نقش‌ها، اهداف بازی و کار تیمی آشنا شوید."
+    {
+        "id":  "hero-roles",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Understanding Hero Roles",
+                      "fa":  "آشنایی با نقش قهرمان‌ها"
+                  },
+        "description":  {
+                            "en":  "Understand the five positions, their responsibilities and how they contribute to a balanced team.",
+                            "fa":  "با پنج پوزیشن، مسئولیت‌های هرکدام و نقش آن‌ها در ساخت یک تیم متعادل آشنا شوید."
+                        },
+        "tags":  [
+                     "roles",
+                     "positions",
+                     "strategy"
+                 ],
+        "fields":  {
+                       "difficulty":  "Beginner",
+                       "topic":  "Roles"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "The Five Positions",
+                                                 "fa":  "پنج پوزیشن بازی"
+                                             },
+                                   "content":  {
+                                                   "en":  "Dota 2 commonly uses a position system from 1 to 5. Position 1 is the carry, usually receiving high farm priority. Position 2 is the midlaner, who often gains early levels and influences other lanes. Position 3 is the offlaner, commonly responsible for creating space and initiating fights. Position 4 is the soft support, who helps lanes and creates opportunities through movement. Position 5 is the hard support, who focuses on supporting the team and protecting important allies.",
+                                                   "fa":  "در دوتا ۲ معمولاً از سیستم پنج پوزیشن استفاده می‌شود. پوزیشن ۱ کری است و معمولاً اولویت بالایی برای فارم دارد. پوزیشن ۲ بازیکن میدلاین است که اغلب زودتر به سطوح بالاتر می‌رسد و روی مسیرهای دیگر تأثیر می‌گذارد. پوزیشن ۳ آفلینر است که معمولاً فضای بازی ایجاد می‌کند و آغازگر مبارزات است. پوزیشن ۴ ساپورت نرم است که با کمک به مسیرها و جابه‌جایی فرصت می‌سازد. پوزیشن ۵ ساپورت اصلی است که بیشتر روی پشتیبانی تیم و محافظت از هم‌تیمی‌های مهم تمرکز دارد."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Position 1: Carry",
+                                                 "fa":  "پوزیشن ۱: کری"
+                                             },
+                                   "content":  {
+                                                   "en":  "The carry is usually a hero who becomes stronger with levels and items. Early in the game, the carry should prioritize safe farming and avoid unnecessary fights. As the match progresses, the carry uses accumulated resources to become a major source of damage. Good carry players balance farming with joining important fights, especially when their team needs their presence.",
+                                                   "fa":  "کری معمولاً قهرمانی است که با گرفتن سطح و خرید آیتم قدرت بیشتری پیدا می‌کند. در ابتدای بازی باید فارم امن را در اولویت قرار دهد و از مبارزات غیرضروری دوری کند. با پیشرفت مسابقه، کری از منابع جمع‌آوری‌شده برای تبدیل شدن به یکی از منابع اصلی آسیب تیم استفاده می‌کند. بازیکن خوب کری بین فارم و حضور در مبارزات مهم تعادل برقرار می‌کند."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Positions 2 and 3",
+                                                 "fa":  "پوزیشن‌های ۲ و ۳"
+                                             },
+                                   "content":  {
+                                                   "en":  "The midlaner usually plays alone against an opposing hero in the middle lane. This position can gain early experience and use that advantage to influence other areas of the map. The offlaner usually plays in the more difficult side lane and tries to disrupt the enemy carry. Depending on the hero, an offlaner may initiate fights, absorb damage or control important areas.",
+                                                   "fa":  "میدلینر معمولاً در مسیر میانی به‌صورت انفرادی مقابل قهرمان حریف بازی می‌کند. این پوزیشن می‌تواند زودتر تجربه کسب کند و از این برتری برای تأثیرگذاری بر بخش‌های دیگر نقشه استفاده کند. آفلینر معمولاً در مسیر دشوارتر قرار می‌گیرد و تلاش می‌کند فارم کری دشمن را مختل کند. بسته به نوع قهرمان، آفلینر ممکن است مبارزه را آغاز کند، آسیب زیادی دریافت کند یا مناطق مهم نقشه را کنترل کند."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Positions 4 and 5",
+                                                 "fa":  "پوزیشن‌های ۴ و ۵"
+                                             },
+                                   "content":  {
+                                                   "en":  "Supports help the team function effectively without requiring the same amount of farm as core heroes. They provide vision, protect allies, secure resources and create opportunities for kills. Position 4 often moves around the map to help different lanes, while position 5 commonly prioritizes the safety and development of the carry. Both positions require strong awareness and teamwork.",
+                                                   "fa":  "ساپورت‌ها به تیم کمک می‌کنند بدون نیاز به فارم مشابه قهرمانان اصلی، عملکرد مؤثری داشته باشد. آن‌ها دید فراهم می‌کنند، از هم‌تیمی‌ها محافظت می‌کنند، منابع را ایمن می‌سازند و فرصت کشتن حریف را به وجود می‌آورند. پوزیشن ۴ معمولاً برای کمک به مسیرهای مختلف در نقشه جابه‌جا می‌شود، درحالی‌که پوزیشن ۵ بیشتر امنیت و پیشرفت کری را در اولویت قرار می‌دهد. هر دو پوزیشن به آگاهی محیطی و کار تیمی قوی نیاز دارند."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/hero-roles.jpg"
     },
-    "tags": ["beginner", "basics", "gameplay"],
-    "fields": {
-      "difficulty": "Beginner",
-      "topic": "Basics"
+    {
+        "id":  "itemization",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Itemization Basics",
+                      "fa":  "آموزش انتخاب آیتم"
+                  },
+        "description":  {
+                            "en":  "Learn how to choose items based on your hero, opponents and the current match situation.",
+                            "fa":  "یاد بگیرید با توجه به قهرمان خود، حریفان و شرایط مسابقه آیتم مناسب انتخاب کنید."
+                        },
+        "tags":  [
+                     "items",
+                     "strategy",
+                     "beginner"
+                 ],
+        "fields":  {
+                       "difficulty":  "Beginner",
+                       "topic":  "Items"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "Understand Your Hero",
+                                                 "fa":  "قهرمان خود را بشناسید"
+                                             },
+                                   "content":  {
+                                                   "en":  "Before buying an item, consider what your hero needs. Some heroes benefit from attack speed and damage, while others need health, mana, mobility or survivability. Read your abilities and identify how they interact with item effects. An item that is powerful on one hero may be inefficient on another.",
+                                                   "fa":  "قبل از خرید هر آیتم، بررسی کنید قهرمان شما به چه چیزی نیاز دارد. بعضی قهرمانان از سرعت حمله و آسیب بیشتر سود می‌برند، درحالی‌که برخی دیگر به سلامتی، مانا، تحرک یا قدرت زنده ماندن نیاز دارند. مهارت‌های قهرمان را بخوانید و ارتباط آن‌ها با اثر آیتم‌ها را بشناسید. آیتمی که برای یک قهرمان بسیار قدرتمند است ممکن است برای قهرمان دیگری انتخاب مناسبی نباشد."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "React to Enemy Heroes",
+                                                 "fa":  "متناسب با قهرمانان دشمن خرید کنید"
+                                             },
+                                   "content":  {
+                                                   "en":  "Your item choices should respond to the enemy lineup. If opponents rely heavily on magical damage, consider tools that improve magic resistance or provide protection. Against strong physical attackers, armor and defensive effects can be valuable. If enemies have powerful disables, an item that helps you escape or avoid control may be more useful than simply purchasing additional damage.",
+                                                   "fa":  "انتخاب آیتم باید با ترکیب تیم حریف هماهنگ باشد. اگر دشمنان به آسیب جادویی وابستگی زیادی دارند، آیتم‌هایی با مقاومت جادویی یا قابلیت محافظت را بررسی کنید. مقابل مهاجمان فیزیکی قدرتمند، زره و اثرات دفاعی می‌توانند ارزشمند باشند. اگر دشمنان مهارت‌های کنترلی قدرتمندی دارند، آیتمی که به فرار یا جلوگیری از کنترل کمک کند ممکن است از خرید آسیب بیشتر مفیدتر باشد."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Active and Passive Effects",
+                                                 "fa":  "اثرهای فعال و غیرفعال"
+                                             },
+                                   "content":  {
+                                                   "en":  "Some items provide passive bonuses automatically, while others require you to activate an ability. Active items can provide mobility, protection, healing, detection or crowd control. Learn the activation conditions, cooldowns and limitations of your items. Owning a powerful active item is not enough if you forget to use it at the right moment.",
+                                                   "fa":  "بعضی آیتم‌ها به‌صورت خودکار ویژگی‌های غیرفعال ارائه می‌کنند، اما برخی دیگر به فعال کردن یک قابلیت نیاز دارند. آیتم‌های فعال می‌توانند تحرک، محافظت، درمان، شناسایی یا کنترل جمعیت فراهم کنند. شرایط فعال‌سازی، زمان بازیابی و محدودیت‌های آیتم‌ها را یاد بگیرید. داشتن یک آیتم فعال قدرتمند کافی نیست؛ باید استفاده درست از آن در زمان مناسب را نیز تمرین کنید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Adapt Your Build",
+                                                 "fa":  "ساخت آیتم را با شرایط بازی تطبیق دهید"
+                                             },
+                                   "content":  {
+                                                   "en":  "A fixed item build is not always the best choice. Consider your current gold, the timing of important fights and the strengths of both teams. Sometimes a defensive item is necessary before completing your main damage item. Check whether an item solves a real problem in the match. Good itemization is about choosing the right tool at the right time, not following a build without thinking.",
+                                                   "fa":  "یک ترتیب ثابت برای خرید آیتم همیشه بهترین انتخاب نیست. مقدار طلای فعلی، زمان مبارزات مهم و نقاط قوت هر دو تیم را در نظر بگیرید. گاهی لازم است قبل از تکمیل آیتم اصلی آسیب، یک آیتم دفاعی بخرید. بررسی کنید که آیا آیتم انتخابی واقعاً مشکلی را در مسابقه حل می‌کند یا نه. آیتم‌سازی مناسب یعنی انتخاب ابزار درست در زمان مناسب، نه دنبال کردن یک ترتیب خرید بدون فکر."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/itemization.png"
+    },
+    {
+        "id":  "lanes-and-game-phases",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Lanes and Game Phases",
+                      "fa":  "لاین‌ها و مراحل بازی"
+                  },
+        "description":  {
+                            "en":  "Learn how the three lanes work and how your priorities change from the early game to the late game.",
+                            "fa":  "با عملکرد سه لاین و تغییر اولویت‌ها از ابتدای بازی تا مراحل پایانی آشنا شوید."
+                        },
+        "tags":  [
+                     "lanes",
+                     "early-game",
+                     "mid-game",
+                     "late-game"
+                 ],
+        "fields":  {
+                       "difficulty":  "Beginner",
+                       "topic":  "Gameplay"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "Top, Middle and Bottom",
+                                                 "fa":  "لاین بالا، میانه و پایین"
+                                             },
+                                   "content":  {
+                                                   "en":  "Each lane offers different strategic conditions depending on the side you play and the position of nearby towers and jungle entrances. The middle lane is shorter and usually played by one hero on each team. Side lanes commonly feature two heroes per team. Understanding lane matchups helps you decide when to trade attacks, protect creeps and ask teammates for assistance.",
+                                                   "fa":  "هر لاین با توجه به سمتی که در آن بازی می‌کنید و موقعیت برج‌ها و ورودی‌های جنگل شرایط استراتژیک متفاوتی دارد. مسیر میانی کوتاه‌تر است و معمولاً یک قهرمان از هر تیم در آن حضور دارد. در مسیرهای کناری اغلب دو قهرمان از هر تیم بازی می‌کنند. شناخت شرایط هر لاین به شما کمک می‌کند زمان مناسب تبادل ضربه، محافظت از کریپ‌ها و درخواست کمک از هم‌تیمی‌ها را تشخیص دهید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "The Laning Phase",
+                                                 "fa":  "مرحله لاینینگ"
+                                             },
+                                   "content":  {
+                                                   "en":  "During the early game, players focus on gaining experience, collecting gold and establishing lane control. Last-hitting enemy creeps, denying allied creeps and managing the creep wave are important skills. Avoid taking unnecessary damage and understand when your hero is strong enough to challenge the opponent. A successful lane can create an advantage for the next phase.",
+                                                   "fa":  "در ابتدای بازی، بازیکنان روی کسب تجربه، جمع‌آوری طلا و به دست آوردن کنترل لاین تمرکز می‌کنند. لست‌هیت کردن کریپ‌های دشمن، دِنای کردن کریپ‌های خودی و مدیریت موج کریپ‌ها مهارت‌های مهمی هستند. از دریافت آسیب غیرضروری خودداری کنید و زمان مناسب برای درگیر شدن با حریف را بشناسید. یک لاین موفق می‌تواند برای مرحله بعدی بازی برتری ایجاد کند."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "The Mid Game",
+                                                 "fa":  "مرحله میانی بازی"
+                                             },
+                                   "content":  {
+                                                   "en":  "As heroes gain levels and complete important items, the match becomes more focused on movement, team fights and objectives. Players begin rotating between lanes, contesting areas and attacking towers. Farming remains important, but staying alone in dangerous areas can be risky. Coordinate with teammates and use information from the minimap before moving.",
+                                                   "fa":  "با افزایش سطح قهرمانان و تکمیل آیتم‌های مهم، تمرکز بازی بیشتر به جابه‌جایی، مبارزات تیمی و اهداف نقشه منتقل می‌شود. بازیکنان بین لاین‌ها حرکت می‌کنند، برای کنترل مناطق رقابت می‌کنند و به برج‌ها حمله می‌کنند. فارم همچنان مهم است، اما تنها ماندن در مناطق خطرناک می‌تواند ریسک زیادی داشته باشد. پیش از حرکت با هم‌تیمی‌ها هماهنگ شوید و از اطلاعات نقشه کوچک استفاده کنید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "The Late Game",
+                                                 "fa":  "مرحله پایانی بازی"
+                                             },
+                                   "content":  {
+                                                   "en":  "In the late game, many heroes have completed several major items and a single team fight can decide the match. Deaths may create long periods in which a team cannot defend its base. Avoid unnecessary solo movements, track important enemy abilities and coordinate attacks around major objectives. Patience and positioning are often more valuable than starting a fight without a clear plan.",
+                                                   "fa":  "در مراحل پایانی، بسیاری از قهرمانان چند آیتم اصلی خود را تکمیل کرده‌اند و یک مبارزه تیمی ممکن است نتیجه مسابقه را مشخص کند. مرگ در این مرحله می‌تواند فرصت طولانی برای حمله به پایگاه تیم مقابل ایجاد کند. از جابه‌جایی انفرادی غیرضروری دوری کنید، مهارت‌های مهم دشمن را زیر نظر بگیرید و حملات را با اهداف اصلی نقشه هماهنگ کنید. صبر و موقعیت‌گیری اغلب از آغاز مبارزه بدون برنامه ارزشمندتر هستند."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/lanes-and-game-phases.jpg"
+    },
+    {
+        "id":  "farming-last-hits-denies",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Farming, Last Hits and Denies",
+                      "fa":  "فارم، لست‌هیت و دِنای"
+                  },
+        "description":  {
+                            "en":  "Improve your gold and experience income by learning creep control, efficient farming and safe resource collection.",
+                            "fa":  "با یادگیری کنترل کریپ‌ها و فارم مؤثر، درآمد طلا و تجربه خود را افزایش دهید."
+                        },
+        "tags":  [
+                     "farming",
+                     "last-hits",
+                     "denies",
+                     "creeps"
+                 ],
+        "fields":  {
+                       "difficulty":  "Beginner",
+                       "topic":  "Farming"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "What Is Last Hitting?",
+                                                 "fa":  "لست‌هیت چیست؟"
+                                             },
+                                   "content":  {
+                                                   "en":  "A last hit is the final attack that kills an enemy lane creep and awards gold to the player who performs it. Attacking too early may allow another unit to take the kill. Learn your hero\u0027s attack animation, projectile speed and damage to time your attacks accurately. Consistent last hitting is one of the most important foundations of efficient farming.",
+                                                   "fa":  "لست‌هیت ضربه نهایی است که یک کریپ دشمن را از بین می‌برد و به بازیکنی که آن را انجام داده طلا می‌دهد. اگر خیلی زود حمله کنید ممکن است واحد دیگری ضربه نهایی را وارد کند. انیمیشن حمله، سرعت پرتابه و میزان آسیب قهرمان خود را بشناسید تا زمان حمله را دقیق تنظیم کنید. لست‌هیت منظم یکی از مهم‌ترین پایه‌های فارم مؤثر است."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Understanding Denies",
+                                                 "fa":  "آشنایی با دِنای"
+                                             },
+                                   "content":  {
+                                                   "en":  "A deny is performed by killing an allied creep when it reaches the required low health threshold. Denying reduces the resources the enemy can gain from that creep and can help control the lane. The exact mechanics and rewards depend on the current game rules. Practice recognizing the correct health window instead of attacking allied creeps too early.",
+                                                   "fa":  "دِنای زمانی انجام می‌شود که یک کریپ خودی را پس از رسیدن به محدوده سلامتی مجاز از بین ببرید. این کار مقدار منابعی را که دشمن از آن کریپ به دست می‌آورد کاهش می‌دهد و می‌تواند به کنترل لاین کمک کند. جزئیات مکانیک و پاداش دِنای به قوانین نسخه فعلی بازی بستگی دارد. تشخیص زمان مناسب را تمرین کنید و کریپ‌های خودی را خیلی زود هدف قرار ندهید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Creep Wave Management",
+                                                 "fa":  "مدیریت موج کریپ‌ها"
+                                             },
+                                   "content":  {
+                                                   "en":  "The position of the creep wave affects how safe your lane is. If you push the wave too far toward the enemy tower, you may become vulnerable to ganks. Keeping the wave closer to your own tower can create a safer farming position, provided it does not put your hero in danger. Learn how attack patterns and denies influence the wave position.",
+                                                   "fa":  "موقعیت موج کریپ‌ها روی امنیت لاین تأثیر می‌گذارد. اگر موج را بیش از حد به سمت برج دشمن ببرید، ممکن است در معرض گنک قرار بگیرید. نگه داشتن موج در نزدیکی برج خودی می‌تواند موقعیت امن‌تری برای فارم ایجاد کند، البته به شرطی که خودتان را در معرض خطر قرار ندهید. یاد بگیرید الگوی حملات و دِنای‌ها چگونه موقعیت موج را تغییر می‌دهند."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Efficient and Safe Farming",
+                                                 "fa":  "فارم مؤثر و ایمن"
+                                             },
+                                   "content":  {
+                                                   "en":  "Good farming is not simply about killing as many creeps as possible. Choose farming areas based on enemy positions, available vision and escape routes. Avoid wasting time moving between camps without a purpose. When dangerous heroes disappear from the minimap, move to a safer location or stay near teammates. Efficient farming combines resource collection with good map awareness.",
+                                                   "fa":  "فارم خوب فقط به معنای کشتن بیشترین تعداد کریپ نیست. محل فارم را بر اساس موقعیت دشمنان، دید موجود و مسیرهای فرار انتخاب کنید. از رفت‌وآمد بی‌هدف بین کمپ‌ها خودداری کنید. وقتی قهرمانان خطرناک دشمن از نقشه کوچک ناپدید می‌شوند، به منطقه امن‌تری بروید یا نزدیک هم‌تیمی‌ها بمانید. فارم مؤثر ترکیبی از جمع‌آوری منابع و آگاهی مناسب از نقشه است."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/farming-last-hits-denies.jpg"
+    },
+    {
+        "id":  "abilities-and-talents",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Abilities and Talents",
+                      "fa":  "مهارت‌ها و تلنت‌ها"
+                  },
+        "description":  {
+                            "en":  "Understand ability types, skill leveling, cooldowns and talent choices to use your hero more effectively.",
+                            "fa":  "با انواع مهارت‌ها، ارتقای توانایی‌ها، زمان بازیابی و انتخاب تلنت‌ها آشنا شوید."
+                        },
+        "tags":  [
+                     "abilities",
+                     "talents",
+                     "skills",
+                     "heroes"
+                 ],
+        "fields":  {
+                       "difficulty":  "Beginner",
+                       "topic":  "Abilities"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "Ability Types",
+                                                 "fa":  "انواع مهارت‌ها"
+                                             },
+                                   "content":  {
+                                                   "en":  "Heroes have different abilities that define their playstyles. Some abilities deal damage, others disable enemies, protect allies, heal units or improve movement. Abilities may be targeted, point-targeted, area-based or passive. Read each ability description and understand its range, duration, cost and effect before using it in a fight.",
+                                                   "fa":  "قهرمانان مهارت‌های متفاوتی دارند که سبک بازی آن‌ها را مشخص می‌کند. برخی مهارت‌ها آسیب وارد می‌کنند، برخی دیگر دشمنان را کنترل می‌کنند، از هم‌تیمی‌ها محافظت می‌کنند، واحدها را درمان می‌کنند یا تحرک را افزایش می‌دهند. مهارت‌ها ممکن است هدف‌دار، نقطه‌هدف، محدوده‌ای یا غیرفعال باشند. پیش از استفاده در مبارزه، توضیحات هر مهارت، برد، مدت اثر، هزینه و عملکرد آن را بررسی کنید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Skill Leveling",
+                                                 "fa":  "ارتقای مهارت‌ها"
+                                             },
+                                   "content":  {
+                                                   "en":  "As your hero gains experience, you receive ability points that can be spent on available skills. The best skill order depends on your hero, lane matchup and team strategy. A damage ability may help you secure early kills, while a defensive or utility ability may be more valuable when facing aggressive opponents. Avoid following a fixed skill order without considering the match.",
+                                                   "fa":  "با کسب تجربه و بالا رفتن سطح قهرمان، امتیازهایی برای ارتقای مهارت‌های در دسترس دریافت می‌کنید. بهترین ترتیب ارتقا به قهرمان، شرایط لاین و استراتژی تیم بستگی دارد. یک مهارت آسیب‌زننده ممکن است برای گرفتن کیل‌های ابتدایی مفید باشد، درحالی‌که مهارت دفاعی یا کاربردی مقابل حریفان تهاجمی ارزش بیشتری داشته باشد. بدون توجه به شرایط مسابقه، از یک ترتیب ثابت پیروی نکنید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Ultimate Abilities",
+                                                 "fa":  "مهارت‌های آلتیمیت"
+                                             },
+                                   "content":  {
+                                                   "en":  "Ultimate abilities are often among the most influential tools in a hero\u0027s kit. They may deal substantial damage, disable multiple enemies, change a fight or provide powerful protection. Their cooldowns can be important for deciding when your team is ready to fight. Communicate with teammates before committing to a major engagement when an important ultimate is unavailable.",
+                                                   "fa":  "مهارت‌های آلتیمیت معمولاً از تأثیرگذارترین ابزارهای یک قهرمان هستند. این مهارت‌ها ممکن است آسیب زیادی وارد کنند، چند دشمن را کنترل کنند، نتیجه مبارزه را تغییر دهند یا محافظت قدرتمندی فراهم کنند. زمان بازیابی آن‌ها در تشخیص آمادگی تیم برای مبارزه اهمیت دارد. اگر یک آلتیمیت مهم در دسترس نیست، پیش از ورود به درگیری بزرگ با هم‌تیمی‌ها هماهنگ شوید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Talents and Skill Synergy",
+                                                 "fa":  "تلنت‌ها و هماهنگی مهارت‌ها"
+                                             },
+                                   "content":  {
+                                                   "en":  "Talents provide additional bonuses and can change how a hero performs. Compare available choices based on the enemy lineup and your role in the match. Some talents improve damage or farming, while others increase survivability, control or utility. Also consider how your abilities work together: using a disable before a powerful damage spell can make the combination more effective.",
+                                                   "fa":  "تلنت‌ها ویژگی‌های اضافه‌ای ارائه می‌کنند و می‌توانند عملکرد قهرمان را تغییر دهند. انتخاب‌های موجود را با توجه به ترکیب تیم حریف و نقش خود در مسابقه مقایسه کنید. برخی تلنت‌ها آسیب یا سرعت فارم را افزایش می‌دهند و برخی دیگر بقا، کنترل یا کاربرد مهارت‌ها را بهبود می‌بخشند. همچنین به هماهنگی مهارت‌ها توجه کنید؛ برای مثال استفاده از یک مهارت کنترلی پیش از مهارت آسیب‌زننده قدرتمند می‌تواند ترکیب مؤثرتری ایجاد کند."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/abilities-and-talents.jpg"
+    },
+    {
+        "id":  "map-awareness-vision",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Map Awareness and Vision",
+                      "fa":  "آگاهی از نقشه و سیستم دید"
+                  },
+        "description":  {
+                            "en":  "Learn to read the minimap, use wards effectively and recognize dangerous areas before enemies attack.",
+                            "fa":  "یاد بگیرید نقشه کوچک را تحلیل کنید، از واردها درست استفاده کنید و خطر را زودتر تشخیص دهید."
+                        },
+        "tags":  [
+                     "map",
+                     "vision",
+                     "wards",
+                     "awareness"
+                 ],
+        "fields":  {
+                       "difficulty":  "Intermediate",
+                       "topic":  "Map Control"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "Reading the Minimap",
+                                                 "fa":  "خواندن نقشه کوچک"
+                                             },
+                                   "content":  {
+                                                   "en":  "The minimap provides essential information about visible heroes, structures and important events. Check it regularly rather than focusing only on your own hero. If several enemies disappear at the same time, assume they may be moving together. Use this information to avoid dangerous areas, warn teammates and identify opportunities elsewhere on the map.",
+                                                   "fa":  "نقشه کوچک اطلاعات مهمی درباره قهرمانان قابل مشاهده، سازه‌ها و رویدادهای مهم ارائه می‌دهد. به‌جای تمرکز دائمی روی قهرمان خود، مرتباً آن را بررسی کنید. اگر چند دشمن هم‌زمان ناپدید شدند، احتمال حرکت گروهی آن‌ها را در نظر بگیرید. از این اطلاعات برای دوری از مناطق خطرناک، هشدار به هم‌تیمی‌ها و شناسایی فرصت‌ها در بخش‌های دیگر نقشه استفاده کنید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Observer and Sentry Wards",
+                                                 "fa":  "واردهای Observer و Sentry"
+                                             },
+                                   "content":  {
+                                                   "en":  "Observer Wards provide vision over an area for a limited duration. Sentry Wards reveal invisible units and wards within their detection area. Their value depends on placement and timing. Place vision around objectives, important entrances and areas your team wants to control. Avoid placing wards automatically in the same location every time because enemy players can predict and remove them.",
+                                                   "fa":  "Observer Ward برای مدت محدودی در یک منطقه دید ایجاد می‌کند. Sentry Ward واحدها و واردهای نامرئی را در محدوده شناسایی خود آشکار می‌کند. ارزش این ابزارها به محل و زمان استفاده وابسته است. در اطراف اهداف مهم، ورودی‌های اصلی و مناطقی که تیم قصد کنترل آن‌ها را دارد وارد بگذارید. همیشه واردها را در یک نقطه تکراری قرار ندهید، زیرا بازیکنان دشمن ممکن است محل آن‌ها را پیش‌بینی و نابود کنند."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "High Ground and Dangerous Areas",
+                                                 "fa":  "مناطق مرتفع و نقاط خطرناک"
+                                             },
+                                   "content":  {
+                                                   "en":  "The terrain affects vision and movement. High ground can provide a vision advantage, while trees and obstacles can hide heroes and create escape routes. Entering an area without vision can expose your team to an ambush. Move together when checking uncertain locations and use abilities or detection tools when appropriate.",
+                                                   "fa":  "زمین بازی روی دید و جابه‌جایی تأثیر می‌گذارد. مناطق مرتفع می‌توانند برتری دید ایجاد کنند، درحالی‌که درختان و موانع ممکن است قهرمانان را پنهان کنند و مسیر فرار فراهم آورند. ورود به منطقه‌ای بدون دید می‌تواند تیم شما را در معرض کمین قرار دهد. هنگام بررسی مناطق نامطمئن گروهی حرکت کنید و در صورت نیاز از مهارت‌ها یا ابزارهای شناسایی استفاده کنید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Vision as a Team Resource",
+                                                 "fa":  "دید به‌عنوان یک منبع تیمی"
+                                             },
+                                   "content":  {
+                                                   "en":  "Vision is useful only when the team acts on the information it provides. Share missing enemy positions, protect important wards and communicate when an area becomes unsafe. Supports often take responsibility for placing vision, but every player should contribute by checking the minimap and respecting information gaps. Good vision makes farming, fighting and taking objectives safer.",
+                                                   "fa":  "دید زمانی ارزشمند است که تیم بر اساس اطلاعات آن تصمیم بگیرد. موقعیت دشمنان ناپدیدشده را اطلاع دهید، از واردهای مهم محافظت کنید و هنگام ناامن شدن یک منطقه به تیم هشدار دهید. ساپورت‌ها معمولاً مسئولیت بیشتری برای قرار دادن وارد دارند، اما تمام بازیکنان باید با بررسی نقشه کوچک و توجه به نقاط فاقد دید همکاری کنند. دید مناسب فارم، مبارزه و گرفتن اهداف را ایمن‌تر می‌کند."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/map-awareness-vision.webp"
+    },
+    {
+        "id":  "teamfighting-teamwork",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Teamfighting and Teamwork",
+                      "fa":  "مبارزات تیمی و کار گروهی"
+                  },
+        "description":  {
+                            "en":  "Learn positioning, initiation, target selection and coordination to improve your team\u0027s performance in fights.",
+                            "fa":  "با موقعیت‌گیری، آغاز مبارزه، انتخاب هدف و هماهنگی برای بهبود عملکرد تیم آشنا شوید."
+                        },
+        "tags":  [
+                     "teamfight",
+                     "teamwork",
+                     "positioning",
+                     "combat"
+                 ],
+        "fields":  {
+                       "difficulty":  "Intermediate",
+                       "topic":  "Combat"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "Before the Fight",
+                                                 "fa":  "پیش از شروع مبارزه"
+                                             },
+                                   "content":  {
+                                                   "en":  "Before engaging, check your team\u0027s health, mana, important cooldowns and available items. Consider whether your teammates are close enough to help and whether the enemy has vision of your position. Fighting while key abilities are unavailable can place your team at a disadvantage. Choose a location that supports your lineup instead of entering every fight immediately.",
+                                                   "fa":  "پیش از درگیری، سلامتی، مانا، زمان بازیابی مهارت‌های مهم و آیتم‌های آماده تیم را بررسی کنید. مطمئن شوید هم‌تیمی‌ها به‌اندازه کافی نزدیک هستند و بررسی کنید آیا دشمن از موقعیت شما اطلاع دارد یا نه. مبارزه درحالی‌که مهارت‌های کلیدی در دسترس نیستند می‌تواند تیم را در موقعیت ضعیفی قرار دهد. محلی را انتخاب کنید که با ترکیب تیم شما سازگار باشد و فوراً وارد هر مبارزه‌ای نشوید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Initiation and Follow-up",
+                                                 "fa":  "آغاز مبارزه و ادامه حمله"
+                                             },
+                                   "content":  {
+                                                   "en":  "Initiation is the action that starts a team fight, often through a disable, surprise attack or strong area ability. A successful initiation creates an opportunity, but teammates must follow up at the right time. Starting a fight when allies are too far away may waste important abilities. Communicate your intention and make sure your team can contribute before committing.",
+                                                   "fa":  "آغاز مبارزه عملی است که درگیری تیمی را شروع می‌کند و معمولاً با یک مهارت کنترلی، حمله غافلگیرانه یا قابلیت محدوده‌ای قدرتمند انجام می‌شود. آغاز موفق فرصت ایجاد می‌کند، اما هم‌تیمی‌ها باید در زمان مناسب آن را ادامه دهند. شروع مبارزه زمانی که متحدان فاصله زیادی دارند ممکن است باعث هدر رفتن مهارت‌های مهم شود. قصد خود را اعلام کنید و پیش از ورود مطمئن شوید تیم می‌تواند همکاری کند."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Target Selection",
+                                                 "fa":  "انتخاب هدف مناسب"
+                                             },
+                                   "content":  {
+                                                   "en":  "Do not always attack the closest enemy without thinking. Consider which opponent poses the greatest threat, which hero can be disabled safely and which target your team can eliminate quickly. Supports may be vulnerable but difficult to reach, while a frontline hero may be easier to engage. Target selection depends on positioning, available abilities and the overall situation.",
+                                                   "fa":  "بدون فکر کردن، همیشه نزدیک‌ترین دشمن را هدف قرار ندهید. بررسی کنید کدام حریف بیشترین تهدید را ایجاد می‌کند، کنترل کدام قهرمان امن‌تر است و کدام هدف را می‌توان سریع‌تر از بین برد. ساپورت‌ها ممکن است آسیب‌پذیر باشند اما دسترسی به آن‌ها دشوار باشد، درحالی‌که یک قهرمان خط مقدم ممکن است هدف در دسترس‌تری باشد. انتخاب هدف به موقعیت، مهارت‌های آماده و شرایط کلی مبارزه بستگی دارد."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Positioning and Retreat",
+                                                 "fa":  "موقعیت‌گیری و عقب‌نشینی"
+                                             },
+                                   "content":  {
+                                                   "en":  "Each role should maintain a suitable position during fights. Carries generally want to deal damage without being controlled immediately. Supports should remain close enough to protect allies but avoid unnecessary exposure. Initiators need to find safe opportunities to enter. If your team loses its advantage, retreating together can prevent additional deaths and preserve resources for the next fight.",
+                                                   "fa":  "هر نقش باید در مبارزه موقعیت مناسبی حفظ کند. کری‌ها معمولاً می‌خواهند بدون گرفتار شدن فوری در کنترل دشمن آسیب وارد کنند. ساپورت‌ها باید به‌اندازه کافی نزدیک باشند تا از متحدان محافظت کنند، اما نباید بی‌دلیل در معرض خطر قرار بگیرند. آغازگران باید فرصت امنی برای ورود پیدا کنند. اگر برتری تیم از بین رفت، عقب‌نشینی هماهنگ می‌تواند از مرگ‌های بیشتر جلوگیری کند و منابع را برای مبارزه بعدی حفظ کند."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/teamfighting-teamwork.jpg"
+    },
+    {
+        "id":  "objectives-map-control",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Objectives and Map Control",
+                      "fa":  "اهداف بازی و کنترل نقشه"
+                  },
+        "description":  {
+                            "en":  "Understand towers, Roshan, map resources and how to convert successful fights into lasting advantages.",
+                            "fa":  "با برج‌ها، روشان، منابع نقشه و تبدیل پیروزی در مبارزات به برتری پایدار آشنا شوید."
+                        },
+        "tags":  [
+                     "objectives",
+                     "towers",
+                     "roshan",
+                     "map-control"
+                 ],
+        "fields":  {
+                       "difficulty":  "Intermediate",
+                       "topic":  "Objectives"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "Towers and Lane Pressure",
+                                                 "fa":  "برج‌ها و فشار روی لاین‌ها"
+                                             },
+                                   "content":  {
+                                                   "en":  "Towers defend important parts of the map and protect access to deeper areas. Destroying enemy towers opens movement routes, reduces their defensive control and creates opportunities for your team. Pushing a lane is more effective when teammates are nearby and enemy heroes are accounted for. Avoid attacking a tower without considering the possibility of a counterattack.",
+                                                   "fa":  "برج‌ها از بخش‌های مهم نقشه دفاع می‌کنند و دسترسی به مناطق عمیق‌تر را محدود می‌سازند. نابودی برج‌های دشمن مسیرهای جابه‌جایی را باز می‌کند، کنترل دفاعی آن‌ها را کاهش می‌دهد و فرصت‌های تازه‌ای برای تیم ایجاد می‌کند. فشار روی لاین زمانی مؤثرتر است که هم‌تیمی‌ها نزدیک باشند و موقعیت قهرمانان دشمن مشخص باشد. بدون در نظر گرفتن احتمال ضدحمله، به برج حمله نکنید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Roshan",
+                                                 "fa":  "روشان"
+                                             },
+                                   "content":  {
+                                                   "en":  "Roshan is a major neutral objective that can provide powerful rewards to the team that defeats him. The Aegis of the Immortal is especially valuable because it gives its holder an opportunity to return after being killed. Other rewards and mechanics may change between game updates. Consider your team\u0027s health, damage, enemy locations and vision before attempting Roshan.",
+                                                   "fa":  "روشان یک هدف خنثی بسیار مهم است که شکست دادن او می‌تواند پاداش قدرتمندی برای تیم فراهم کند. Aegis of the Immortal اهمیت ویژه‌ای دارد، زیرا به دارنده آن فرصت بازگشت پس از مرگ می‌دهد. سایر پاداش‌ها و جزئیات مکانیک روشان ممکن است با به‌روزرسانی‌های بازی تغییر کنند. پیش از شروع روشان، سلامتی و آسیب تیم، موقعیت دشمنان و وضعیت دید را بررسی کنید."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Converting Kills into Objectives",
+                                                 "fa":  "تبدیل کیل به اهداف مهم"
+                                             },
+                                   "content":  {
+                                                   "en":  "A successful team fight should create a meaningful advantage. Instead of returning to farming immediately after eliminating opponents, consider taking a nearby tower, securing Roshan, collecting resources or establishing vision. The best choice depends on the number of surviving enemies, your team\u0027s health and the time available. Objectives turn temporary combat success into progress toward winning the game.",
+                                                   "fa":  "یک مبارزه تیمی موفق باید به برتری واقعی تبدیل شود. پس از حذف حریفان، به‌جای بازگشت فوری به فارم، بررسی کنید آیا امکان گرفتن برج نزدیک، روشان، جمع‌آوری منابع یا ایجاد دید وجود دارد. بهترین انتخاب به تعداد دشمنان زنده، سلامتی تیم و زمان در دسترس بستگی دارد. اهداف مهم، موفقیت موقت در مبارزه را به پیشرفت واقعی برای پیروزی تبدیل می‌کنند."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Controlling Important Areas",
+                                                 "fa":  "کنترل مناطق مهم نقشه"
+                                             },
+                                   "content":  {
+                                                   "en":  "Map control means having the ability to move safely, collect resources and threaten objectives in important areas. Vision, tower positions and coordinated movement all contribute to this control. When your team is stronger, use that advantage to occupy useful areas and limit enemy farming. When behind, avoid unnecessary confrontations and look for opportunities to regain vision and space.",
+                                                   "fa":  "کنترل نقشه یعنی توانایی جابه‌جایی امن، جمع‌آوری منابع و تهدید اهداف مهم در مناطق کلیدی. دید، موقعیت برج‌ها و حرکت هماهنگ تیم همگی به این کنترل کمک می‌کنند. وقتی تیم شما قوی‌تر است، از این برتری برای حضور در مناطق مفید و محدود کردن فارم دشمن استفاده کنید. وقتی عقب هستید، از درگیری‌های غیرضروری دوری کنید و به دنبال فرصت‌هایی برای بازپس‌گیری دید و فضا باشید."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/objectives-map-control.png"
+    },
+    {
+        "id":  "game-strategy-decision-making",
+        "category":  "guides",
+        "title":  {
+                      "en":  "Game Strategy and Decision Making",
+                      "fa":  "استراتژی و تصمیم‌گیری در بازی"
+                  },
+        "description":  {
+                            "en":  "Improve your overall game sense by learning how to evaluate risks, manage advantages and make decisions as a team.",
+                            "fa":  "با یادگیری ارزیابی خطر، مدیریت برتری و تصمیم‌گیری تیمی، درک کلی خود از بازی را بهبود دهید."
+                        },
+        "tags":  [
+                     "strategy",
+                     "decision-making",
+                     "game-sense",
+                     "advanced"
+                 ],
+        "fields":  {
+                       "difficulty":  "Advanced",
+                       "topic":  "Strategy"
+                   },
+        "guide_sections":  [
+                               {
+                                   "title":  {
+                                                 "en":  "Understanding Win Conditions",
+                                                 "fa":  "شناخت شرایط پیروزی"
+                                             },
+                                   "content":  {
+                                                   "en":  "Every team composition has strengths and weaknesses. Some lineups are designed to dominate early fights, while others become stronger after farming important items. Identify what your team needs to accomplish to win. This may involve protecting a carry, creating space for a core hero, forcing objectives early or delaying the game until your lineup reaches its strongest stage.",
+                                                   "fa":  "هر ترکیب تیمی نقاط قوت و ضعف خاص خود را دارد. بعضی ترکیب‌ها برای پیروزی در مبارزات ابتدایی طراحی شده‌اند، درحالی‌که برخی دیگر پس از فارم آیتم‌های مهم قدرتمندتر می‌شوند. مشخص کنید تیم شما برای پیروزی باید چه کاری انجام دهد. این کار ممکن است شامل محافظت از کری، ایجاد فضا برای یک قهرمان اصلی، گرفتن اهداف در ابتدای بازی یا طولانی کردن مسابقه تا رسیدن تیم به اوج قدرت باشد."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Risk and Reward",
+                                                 "fa":  "ارزیابی ریسک و پاداش"
+                                             },
+                                   "content":  {
+                                                   "en":  "Before making a move, compare its possible reward with the risk. Chasing a low-value enemy into an area without vision may lead to several deaths. Attempting a major objective without enough health or information can also be dangerous. Consider what your team gains if the action succeeds and what it loses if it fails. Good decisions do not eliminate risk; they make risk worthwhile.",
+                                                   "fa":  "پیش از هر حرکت، پاداش احتمالی آن را با خطراتش مقایسه کنید. تعقیب یک دشمن کم‌اهمیت در منطقه‌ای بدون دید ممکن است به مرگ چند هم‌تیمی منجر شود. تلاش برای گرفتن یک هدف مهم بدون سلامتی یا اطلاعات کافی نیز خطرناک است. بررسی کنید در صورت موفقیت چه چیزی به دست می‌آورید و در صورت شکست چه چیزی از دست می‌دهید. تصمیم خوب ریسک را کاملاً حذف نمی‌کند، بلکه آن را ارزشمند و حساب‌شده می‌سازد."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Playing from Ahead or Behind",
+                                                 "fa":  "بازی در شرایط برتری یا عقب‌افتادگی"
+                                             },
+                                   "content":  {
+                                                   "en":  "When ahead, avoid giving the enemy unnecessary opportunities to recover. Use your advantage to control vision, pressure lanes and secure important objectives. When behind, focus on safe farming, defending important structures and punishing enemy mistakes. Do not assume that a difficult match is already lost. A well-timed defensive fight or a successful objective contest can change the direction of the game.",
+                                                   "fa":  "وقتی جلو هستید، از دادن فرصت‌های غیرضروری برای بازگشت به دشمن خودداری کنید. از برتری خود برای کنترل دید، فشار روی لاین‌ها و گرفتن اهداف مهم استفاده کنید. وقتی عقب هستید، روی فارم امن، دفاع از سازه‌های مهم و استفاده از اشتباهات دشمن تمرکز کنید. تصور نکنید مسابقه دشوار از قبل باخته شده است. یک دفاع هماهنگ در زمان مناسب یا رقابت موفق بر سر یک هدف می‌تواند مسیر بازی را تغییر دهد."
+                                               }
+                               },
+                               {
+                                   "title":  {
+                                                 "en":  "Communication and Continuous Improvement",
+                                                 "fa":  "ارتباط تیمی و پیشرفت مداوم"
+                                             },
+                                   "content":  {
+                                                   "en":  "Clear communication helps teams coordinate movements, share information and avoid conflicting decisions. Use pings and short messages to communicate important threats or opportunities. After a match, review major mistakes rather than focusing only on the final result. Ask whether you could have farmed more safely, used abilities better or made a smarter decision before a fight. Consistent learning is one of the strongest ways to improve.",
+                                                   "fa":  "ارتباط واضح به تیم کمک می‌کند حرکت‌ها را هماهنگ کند، اطلاعات را به اشتراک بگذارد و از تصمیم‌های متناقض جلوگیری کند. برای اعلام تهدیدها یا فرصت‌های مهم از پینگ و پیام‌های کوتاه استفاده کنید. پس از مسابقه، به‌جای تمرکز صرف بر نتیجه نهایی، اشتباهات مهم را بررسی کنید. از خود بپرسید آیا می‌توانستید امن‌تر فارم کنید، مهارت‌ها را بهتر استفاده کنید یا پیش از مبارزه تصمیم هوشمندانه‌تری بگیرید. یادگیری مداوم یکی از بهترین راه‌های پیشرفت است."
+                                               }
+                               }
+                           ],
+        "image":  "images/guides/game-strategy-decision-making.jpg"
     }
-  },
-  {
-    "id": "hero-roles",
-    "category": "guides",
-    "title": {
-      "en": "Understanding Hero Roles",
-      "fa": "آشنایی با نقش قهرمان‌ها"
-    },
-    "description": {
-      "en": "Understand the five positions and how each role contributes to the team.",
-      "fa": "با پنج پوزیشن بازی و نقش هرکدام در موفقیت تیم آشنا شوید."
-    },
-    "tags": ["roles", "positions", "strategy"],
-    "fields": {
-      "difficulty": "Beginner",
-      "topic": "Roles"
-    }
-  },
-  {
-    "id": "itemization",
-    "category": "guides",
-    "title": {
-      "en": "Itemization Basics",
-      "fa": "آموزش انتخاب آیتم"
-    },
-    "description": {
-      "en": "Learn how to choose items based on your hero, opponents and match situation.",
-      "fa": "یاد بگیرید با توجه به قهرمان خود، حریفان و شرایط مسابقه آیتم مناسب انتخاب کنید."
-    },
-    "tags": ["items", "strategy", "beginner"],
-    "fields": {
-      "difficulty": "Beginner",
-      "topic": "Items"
-    }
-  }
 ]

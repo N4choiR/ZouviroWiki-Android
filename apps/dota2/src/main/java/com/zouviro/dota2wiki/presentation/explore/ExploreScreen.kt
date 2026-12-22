@@ -469,6 +469,42 @@ private fun ContentDetail(
             }
         }
 
+        if (item.category.equals("guides", ignoreCase = true) && item.guideSections.isNotEmpty()) {
+            item {
+                Column(
+                    verticalArrangement = Arrangement.spacedBy(16.dp)
+                ) {
+                    item.guideSections.forEachIndexed { index, section ->
+                        Column(
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Text(
+                                text = "${index + 1}. ${section.title.localized(language)}",
+                                color = MaterialTheme.colorScheme.onBackground,
+                                fontSize = 17.sp,
+                                fontWeight = FontWeight.Bold
+                            )
+
+                            Card(
+                                modifier = Modifier.fillMaxWidth(),
+                                colors = CardDefaults.cardColors(
+                                    containerColor = MaterialTheme.colorScheme.surface
+                                ),
+                                shape = RoundedCornerShape(14.dp)
+                            ) {
+                                Text(
+                                    text = section.content.localized(language),
+                                    modifier = Modifier.padding(16.dp),
+                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                    fontSize = 14.sp,
+                                    lineHeight = 24.sp
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
         val loreText = if (language == "fa") {
             item.loreFa?.takeIf { it.isNotBlank() } ?: item.fields["lore"]
         } else {
@@ -731,6 +767,8 @@ private fun localizeDotaFieldLabel(value: String, language: String): String {
 
     return when (value.lowercase().trim()) {
         "type" -> "نوع"
+        "difficulty" -> "سطح دشواری"
+        "topic" -> "موضوع"
         "category" -> "دسته‌بندی"
         "damage" -> "میزان آسیب"
         "range" -> "برد"
@@ -765,6 +803,19 @@ private fun localizeDotaFieldValue(value: String, language: String): String {
 
     val translations = mapOf(
         "active" to "فعال",
+        "beginner" to "مبتدی",
+        "intermediate" to "متوسط",
+        "advanced" to "پیشرفته",
+        "basics" to "مبانی",
+        "roles" to "نقش‌ها",
+        "items" to "آیتم‌ها",
+        "gameplay" to "گیم‌پلی",
+        "farming" to "فارم کردن",
+        "abilities" to "توانایی‌ها",
+        "map control" to "کنترل نقشه",
+        "combat" to "نبرد",
+        "objectives" to "اهداف",
+        "strategy" to "استراتژی",
         "passive" to "غیرفعال",
         "mobility" to "تحرک",
         "survivability" to "بقا",
@@ -809,6 +860,34 @@ private fun localizeDotaTag(value: String, language: String): String {
 
     return when (value.lowercase().trim()) {
         "mobility" -> "تحرک"
+        "beginner" -> "مبتدی"
+        "basics" -> "مبانی"
+        "farming" -> "فارم کردن"
+        "last-hits" -> "ضربه نهایی"
+        "denies" -> "دنی کردن"
+        "creeps" -> "کریپ‌ها"
+        "early-game" -> "اوایل بازی"
+        "mid-game" -> "میانه بازی"
+        "late-game" -> "اواخر بازی"
+        "talents" -> "استعدادها"
+        "skills" -> "مهارت‌ها"
+        "heroes" -> "قهرمان‌ها"
+        "map" -> "نقشه"
+        "vision" -> "دید نقشه"
+        "wards" -> "واردها"
+        "awareness" -> "آگاهی محیطی"
+        "teamfight" -> "نبرد تیمی"
+        "teamwork" -> "کار تیمی"
+        "positioning" -> "جای‌گیری"
+        "objectives" -> "اهداف"
+        "towers" -> "برج‌ها"
+        "roshan" -> "روشان"
+        "map-control" -> "کنترل نقشه"
+        "decision-making" -> "تصمیم‌گیری"
+        "game-sense" -> "درک بازی"
+        "advanced" -> "پیشرفته"
+        "intermediate" -> "متوسط"
+        "strategy" -> "استراتژی"
         "active" -> "فعال"
         "passive" -> "غیرفعال"
         "core-item" -> "آیتم اصلی"
@@ -982,6 +1061,19 @@ private fun localizeAbilityAttributeHeader(value: String, language: String): Str
         "all" to "همه",
         "current" to "فعلی",
         "active" to "فعال",
+        "beginner" to "مبتدی",
+        "intermediate" to "متوسط",
+        "advanced" to "پیشرفته",
+        "basics" to "مبانی",
+        "roles" to "نقش‌ها",
+        "items" to "آیتم‌ها",
+        "gameplay" to "گیم‌پلی",
+        "farming" to "فارم کردن",
+        "abilities" to "توانایی‌ها",
+        "map control" to "کنترل نقشه",
+        "combat" to "نبرد",
+        "objectives" to "اهداف",
+        "strategy" to "استراتژی",
         "created" to "ایجادشده",
         "create" to "ایجاد",
         "apply" to "اعمال",
@@ -1095,6 +1187,10 @@ private fun parseDotaAbilityAttributes(json: String): List<Pair<String, String>>
         emptyList()
     }
 }
+
+
+
+
 
 
 

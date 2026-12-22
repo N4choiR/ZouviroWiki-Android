@@ -1,4 +1,4 @@
-﻿package com.zouviro.dota2wiki.presentation.explore
+package com.zouviro.dota2wiki.presentation.explore
 
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
@@ -44,6 +44,8 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import org.json.JSONArray
+import org.json.JSONObject
 import com.zouviro.core.common.model.GameContent
 import com.zouviro.core.ui.components.AppCard
 import com.zouviro.core.ui.components.AppPageTitle
@@ -482,31 +484,71 @@ private fun ContentDetail(
             }
 
             items(item.fields.entries.toList()) { field ->
-                Card(
-                    modifier = Modifier.fillMaxWidth(),
-                    colors = CardDefaults.cardColors(
-                        containerColor = MaterialTheme.colorScheme.surface
-                    ),
-                    shape = RoundedCornerShape(12.dp)
-                ) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(16.dp),
-                        horizontalArrangement = Arrangement.SpaceBetween
-                    ) {
-                        Text(
-                            text = localizeDotaFieldLabel(field.key, language),
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            fontSize = 13.sp
-                        )
+                val attributes = if (field.key == "attributes") {
+                    parseDotaAbilityAttributes(field.value)
+                } else {
+                    emptyList()
+                }
 
-                        Text(
-                            text = localizeDotaFieldValue(field.value, language),
-                            color = MaterialTheme.colorScheme.onBackground,
-                            fontSize = 13.sp,
-                            fontWeight = FontWeight.SemiBold
-                        )
+                if (attributes.isNotEmpty()) {
+                    Column(
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        attributes.forEach { attribute ->
+                            Card(
+                                modifier = Modifier.fillMaxWidth(),
+                                colors = CardDefaults.cardColors(
+                                    containerColor = MaterialTheme.colorScheme.surface
+                                ),
+                                shape = RoundedCornerShape(12.dp)
+                            ) {
+                                Column(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .padding(16.dp),
+                                    verticalArrangement = Arrangement.spacedBy(6.dp)
+                                ) {
+                                    Text(
+                                        text = localizeAbilityAttributeHeader(attribute.first, language),
+                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                        fontSize = 13.sp
+                                    )
+                                    Text(
+                                        text = attribute.second,
+                                        color = MaterialTheme.colorScheme.onBackground,
+                                        fontSize = 14.sp,
+                                        fontWeight = FontWeight.SemiBold
+                                    )
+                                }
+                            }
+                        }
+                    }
+                } else {
+                    Card(
+                        modifier = Modifier.fillMaxWidth(),
+                        colors = CardDefaults.cardColors(
+                            containerColor = MaterialTheme.colorScheme.surface
+                        ),
+                        shape = RoundedCornerShape(12.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .padding(16.dp),
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            Text(
+                                text = localizeDotaFieldLabel(field.key, language),
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                fontSize = 13.sp
+                            )
+                            Text(
+                                text = localizeDotaFieldValue(field.value, language),
+                                color = MaterialTheme.colorScheme.onBackground,
+                                fontSize = 13.sp,
+                                fontWeight = FontWeight.SemiBold
+                            )
+                        }
                     }
                 }
             }
@@ -773,3 +815,255 @@ private fun localizeDotaTag(value: String, language: String): String {
     }
 }
 
+
+
+/**
+ * Converts mixed Persian/English Dota ability attribute headers to Persian.
+ * This is intentionally applied only to visible attribute labels; raw IDs and values stay unchanged.
+ */
+private fun localizeAbilityAttributeHeader(value: String, language: String): String {
+    if (language != "fa") return value
+
+    val words = mapOf(
+        "pct" to "درصد",
+        "percentage" to "درصد",
+        "movement" to "حرکت",
+        "move" to "حرکت",
+        "speed" to "سرعت",
+        "attack" to "حمله",
+        "damage" to "آسیب",
+        "dmg" to "آسیب",
+        "bonus" to "اضافی",
+        "extra" to "اضافی",
+        "additional" to "اضافی",
+        "duration" to "مدت",
+        "time" to "زمان",
+        "cooldown" to "زمان بازیابی",
+        "mana" to "مانا",
+        "health" to "سلامتی",
+        "restore" to "بازیابی",
+        "restoration" to "بازیابی",
+        "regen" to "بازیابی",
+        "regeneration" to "بازیابی",
+        "armor" to "زره",
+        "range" to "برد",
+        "radius" to "شعاع",
+        "area" to "محدوده",
+        "target" to "هدف",
+        "enemy" to "دشمن",
+        "enemies" to "دشمنان",
+        "ally" to "متحد",
+        "allied" to "متحد",
+        "allies" to "متحدان",
+        "hero" to "قهرمان",
+        "heroes" to "قهرمانان",
+        "unit" to "واحد",
+        "units" to "واحدها",
+        "creep" to "کریپ",
+        "creeps" to "کریپ‌ها",
+        "stun" to "گیج‌کردن",
+        "stunned" to "گیج‌شده",
+        "slow" to "کاهش سرعت",
+        "root" to "ریشه‌دارکردن",
+        "silence" to "سکوت",
+        "silenced" to "ساکت‌شده",
+        "debuff" to "اثر منفی",
+        "buff" to "اثر مثبت",
+        "duration" to "مدت",
+        "chance" to "احتمال",
+        "threshold" to "آستانه",
+        "minimum" to "حداقل",
+        "maximum" to "حداکثر",
+        "min" to "حداقل",
+        "max" to "حداکثر",
+        "count" to "تعداد",
+        "number" to "تعداد",
+        "amount" to "مقدار",
+        "total" to "مجموع",
+        "bonus" to "اضافی",
+        "base" to "پایه",
+        "per" to "به‌ازای هر",
+        "each" to "هر",
+        "every" to "هر",
+        "level" to "سطح",
+        "stack" to "انباشته",
+        "stacks" to "انباشته‌ها",
+        "charge" to "شارژ",
+        "charges" to "شارژها",
+        "cast" to "اجرا",
+        "channel" to "کانال‌سازی",
+        "delay" to "تأخیر",
+        "travel" to "حرکت",
+        "distance" to "فاصله",
+        "width" to "عرض",
+        "height" to "ارتفاع",
+        "angle" to "زاویه",
+        "vision" to "دید",
+        "day" to "روز",
+        "night" to "شب",
+        "duration" to "مدت",
+        "impact" to "برخورد",
+        "hit" to "ضربه",
+        "hits" to "ضربه‌ها",
+        "attack_speed" to "سرعت حمله",
+        "projectile" to "پرتابه",
+        "projectiles" to "پرتابه‌ها",
+        "pierce" to "عبور از",
+        "piercing" to "نفوذکننده",
+        "knockback" to "پس‌زدن",
+        "pull" to "کشیدن",
+        "push" to "راندن",
+        "jump" to "پرش",
+        "leap" to "جهش",
+        "land" to "فرود",
+        "landing" to "فرود",
+        "bounce" to "جهش",
+        "search" to "جست‌وجو",
+        "radius" to "شعاع",
+        "aura" to "هاله",
+        "vision" to "دید",
+        "sight" to "دید",
+        "debuff" to "اثر منفی",
+        "buff" to "اثر مثبت",
+        "steal" to "سرقت",
+        "stolen" to "سرقت‌شده",
+        "lifesteal" to "سرقت سلامتی",
+        "mana_steal" to "سرقت مانا",
+        "int" to "هوش",
+        "str" to "قدرت",
+        "agi" to "چابکی",
+        "strength" to "قدرت",
+        "agility" to "چابکی",
+        "intelligence" to "هوش",
+        "vector" to "برداری",
+        "direction" to "جهت",
+        "forward" to "روبه‌جلو",
+        "back" to "عقب",
+        "return" to "بازگشت",
+        "on" to "هنگام",
+        "from" to "از",
+        "to" to "به",
+        "as" to "به‌عنوان",
+        "for" to "برای",
+        "by" to "توسط",
+        "with" to "با",
+        "without" to "بدون",
+        "of" to "ِ",
+        "and" to "و",
+        "or" to "یا",
+        "all" to "همه",
+        "current" to "فعلی",
+        "active" to "فعال",
+        "created" to "ایجادشده",
+        "create" to "ایجاد",
+        "apply" to "اعمال",
+        "model" to "مدل",
+        "scale" to "مقیاس",
+        "size" to "اندازه",
+        "formation" to "شکل‌گیری",
+        "wall" to "دیوار",
+        "puddle" to "گودال",
+        "fire" to "آتش",
+        "ice" to "یخ",
+        "frost" to "سرما",
+        "burn" to "سوزاندن",
+        "burning" to "سوزان",
+        "explosion" to "انفجار",
+        "blast" to "موج انفجار",
+        "wave" to "موج",
+        "pulse" to "ضربان",
+        "strike" to "ضربه",
+        "bolt" to "صاعقه",
+        "storm" to "طوفان",
+        "spirit" to "روح",
+        "spirits" to "ارواح",
+        "skeleton" to "اسکلت",
+        "zombie" to "زامبی",
+        "wolf" to "گرگ",
+        "wolves" to "گرگ‌ها",
+        "summon" to "احضار",
+        "summoned" to "احضارشده",
+        "illusion" to "توهم",
+        "illusions" to "توهم‌ها",
+        "talent" to "استعداد",
+        "talents" to "استعدادها",
+        "damage_type" to "نوع آسیب",
+        "physical" to "فیزیکی",
+        "magical" to "جادویی",
+        "pure" to "خالص",
+        "resistance" to "مقاومت",
+        "resist" to "مقاومت",
+        "reduction" to "کاهش",
+        "increase" to "افزایش",
+        "decrease" to "کاهش",
+        "bonus_damage" to "آسیب اضافی",
+        "penalty" to "جریمه",
+        "duration_pct" to "درصد مدت",
+        "threshold" to "آستانه",
+        "travel_speed" to "سرعت حرکت",
+        "cast_range" to "برد اجرا",
+        "attack_range" to "برد حمله",
+        "knockback_duration" to "مدت پس‌زدن",
+        "disarm" to "خلع سلاح",
+        "root_duration" to "مدت ریشه‌دارشدن",
+        "silence_duration" to "مدت سکوت",
+        "quas" to "کواس",
+        "wex" to "وکس",
+        "exort" to "اگزورت",
+        "invoke" to "اینوک",
+        "io" to "آیو",
+        "pct" to "درصد",
+        "z" to "محور Z",
+        "n" to "تعداد"
+    )
+
+    val tokenRegex = Regex("[A-Za-z][A-Za-z0-9_]*")
+    val translated = tokenRegex.replace(value) { match ->
+        val token = match.value
+        words[token.lowercase()] ?: token
+    }
+
+    return translated
+        .replace(Regex("\\s+"), " ")
+        .replace(Regex("\\s*:\\s*"), ": ")
+        .replace(Regex("\\s+([،؛:.])"), "$1")
+        .trim()
+}
+
+private fun parseDotaAbilityAttributes(json: String): List<Pair<String, String>> {
+    return try {
+        val array = JSONArray(json)
+
+        buildList {
+            for (index in 0 until array.length()) {
+                val attribute = array.optJSONObject(index) ?: continue
+                val header = attribute.optString("header").trim().trimEnd(':')
+
+                val rawValue = attribute.opt("value")
+
+                val value = when {
+                    rawValue == null || rawValue == JSONObject.NULL -> ""
+                    rawValue is JSONArray -> {
+                        (0 until rawValue.length())
+                            .mapNotNull { valueIndex ->
+                                val item = rawValue.opt(valueIndex)
+                                if (item == null || item == JSONObject.NULL) {
+                                    null
+                                } else {
+                                    item.toString().trim()
+                                }
+                            }
+                            .joinToString(" / ")
+                    }
+                    else -> rawValue.toString().trim()
+                }
+
+                if (header.isNotBlank() && value.isNotBlank()) {
+                    add(header to value)
+                }
+            }
+        }
+    } catch (_: Exception) {
+        emptyList()
+    }
+}

@@ -5,7 +5,7 @@
         android:allowBackup="true"
         android:label="Dota 2 Wiki"
         android:supportsRtl="true"
-        android:theme="@android:style/Theme.Material.NoActionBar">
+        android:theme="@style/Theme.Dota2Wiki.Splash">
 
         <activity
             android:name=".MainActivity"
@@ -21,3 +21,4 @@
     </application>
 
 </manifest>
+

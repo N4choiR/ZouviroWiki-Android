@@ -94,7 +94,7 @@ fun HomeScreen(
     ) {
         state.allContent
             .filter { item ->
-                item.category.equals("heroes", ignoreCase = true)
+                item.category.equals(state.selectedCategory ?: "heroes", ignoreCase = true)
             }
             .take(6)
             .map { item ->
@@ -186,10 +186,11 @@ fun HomeScreen(
             item {
                 FeaturedSection(
                     language = language,
+                    categoryId = state.selectedCategory ?: "heroes",
                     items = filteredItems,
                     onItemClick = onItemClick,
                     onViewAll = {
-                        onCategoryClick("heroes")
+                        onCategoryClick(state.selectedCategory ?: "heroes")
                     }
                 )
             }
@@ -419,7 +420,7 @@ private fun CategorySection(
                             category = category,
                             selected = selectedCategory == category.id,
                             onClick = {
-                                onCategorySelected(if (selectedCategory == category.id) "All" else category.id)
+                                onCategorySelected(category.id)
                             },
                             modifier = Modifier.weight(1f)
                         )
@@ -509,6 +510,7 @@ private fun CategoryCard(
 @Composable
 private fun FeaturedSection(
     language: String,
+    categoryId: String,
     items: List<DotaFeaturedItem>,
     onItemClick: (GameContent) -> Unit,
     onViewAll: () -> Unit
@@ -818,6 +820,12 @@ private fun SectionHeader(
         )
     }
 }
+
+
+
+
+
+
 
 
 

@@ -2,7 +2,7 @@
 
 [ZouviroWiki](https://github.com/N4choiR/ZouviroWiki-Android) is an Android application platform dedicated to providing comprehensive and accessible information about video games.
 
-It aims to bring game-related information, guides, maps, items, weapons, and other useful content together in one place, with an offline-first experience and support for multiple languages.
+It brings game-related information, guides, maps, items, weapons, and other useful content together in one place, with an offline-first experience and support for multiple languages.
 
 This repository contains the official source code for ZouviroWiki for Android.
 
@@ -10,7 +10,10 @@ This repository contains the official source code for ZouviroWiki for Android.
 
 ZouviroWiki provides dedicated wiki applications for different games. Each application includes carefully organized content and information specific to its game.
 
-The first application is dedicated to **Counter-Strike 2**.
+Currently available applications:
+
+- **CS2 Wiki** – A comprehensive guide for Counter-Strike 2.
+- **Dota 2 Wiki** – A comprehensive guide for Dota 2.
 
 More games and applications will be added over time.
 
@@ -25,7 +28,7 @@ More games and applications will be added over time.
 
 ## Download
 
-Official releases are available on GitHub:
+Official releases for each application are available on GitHub:
 
 [**Download ZouviroWiki**](https://github.com/N4choiR/ZouviroWiki-Android/releases)
 
@@ -47,7 +50,7 @@ Clone the repository:
 git clone https://github.com/N4choiR/ZouviroWiki-Android.git
 ```
 
-Open the project in Android Studio to explore the source code and build the application.
+Open the project in Android Studio to explore the source code and build the applications.
 
 ## Localization
 
@@ -55,4 +58,4 @@ ZouviroWiki currently supports English and Persian (Farsi).
 
 ## License
 
-See the [LICENSE](LICENSE) file for licensing information.
+See the [LICENSE](https://github.com/N4choiR/ZouviroWiki-Android/blob/main/LICENSE) file for licensing information.

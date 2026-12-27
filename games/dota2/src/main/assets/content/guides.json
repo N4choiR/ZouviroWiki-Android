@@ -1,4 +1,4 @@
-﻿[
+[
     {
         "id":  "beginner-guide",
         "category":  "guides",
@@ -125,7 +125,7 @@
                                                }
                                }
                            ],
-        "image":  "images/guides/hero-roles.jpg"
+        "image":  "images/guides/hero-roles.webp"
     },
     {
         "id":  "itemization",
@@ -189,7 +189,7 @@
                                                }
                                }
                            ],
-        "image":  "images/guides/itemization.png"
+        "image":  "images/guides/itemization.webp"
     },
     {
         "id":  "lanes-and-game-phases",
@@ -254,7 +254,7 @@
                                                }
                                }
                            ],
-        "image":  "images/guides/lanes-and-game-phases.jpg"
+        "image":  "images/guides/lanes-and-game-phases.webp"
     },
     {
         "id":  "farming-last-hits-denies",
@@ -319,7 +319,7 @@
                                                }
                                }
                            ],
-        "image":  "images/guides/farming-last-hits-denies.jpg"
+        "image":  "images/guides/farming-last-hits-denies.webp"
     },
     {
         "id":  "abilities-and-talents",
@@ -384,7 +384,7 @@
                                                }
                                }
                            ],
-        "image":  "images/guides/abilities-and-talents.jpg"
+        "image":  "images/guides/abilities-and-talents.webp"
     },
     {
         "id":  "map-awareness-vision",
@@ -514,7 +514,7 @@
                                                }
                                }
                            ],
-        "image":  "images/guides/teamfighting-teamwork.jpg"
+        "image":  "images/guides/teamfighting-teamwork.webp"
     },
     {
         "id":  "objectives-map-control",
@@ -579,7 +579,7 @@
                                                }
                                }
                            ],
-        "image":  "images/guides/objectives-map-control.png"
+        "image":  "images/guides/objectives-map-control.webp"
     },
     {
         "id":  "game-strategy-decision-making",
@@ -644,6 +644,6 @@
                                                }
                                }
                            ],
-        "image":  "images/guides/game-strategy-decision-making.jpg"
+        "image":  "images/guides/game-strategy-decision-making.webp"
     }
 ]

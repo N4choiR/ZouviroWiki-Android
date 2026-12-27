@@ -508,7 +508,7 @@ private fun ContentDetail(
         val loreText = if (language == "fa") {
             item.loreFa?.takeIf { it.isNotBlank() } ?: item.fields["lore"]
         } else {
-            item.fields["lore"]
+            item.fields["lore_en"]?.takeIf { it.isNotBlank() }
         }
 
         if (!loreText.isNullOrBlank()) {
@@ -547,7 +547,7 @@ private fun ContentDetail(
                 )
             }
 
-            items(item.fields.entries.filter { it.key != "lore" }) { field ->
+            items(item.fields.entries.filter { it.key !in setOf("lore", "lore_en") }) { field ->
                 val attributes = if (field.key == "attributes") {
                     parseDotaAbilityAttributes(field.value)
                 } else {
@@ -572,13 +572,21 @@ private fun ContentDetail(
                                         .padding(16.dp),
                                     verticalArrangement = Arrangement.spacedBy(6.dp)
                                 ) {
+                                    val attributeHeader = if (language == "fa") {
+                                        localizeAbilityAttributeHeader(attribute.headerFa, language)
+                                    } else {
+                                        attribute.headerEn
+                                    }
+
+                                    if (!attributeHeader.isNullOrBlank()) {
+                                        Text(
+                                            text = attributeHeader,
+                                            color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                            fontSize = 13.sp
+                                        )
+                                    }
                                     Text(
-                                        text = localizeAbilityAttributeHeader(attribute.first, language),
-                                        color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                        fontSize = 13.sp
-                                    )
-                                    Text(
-                                        text = attribute.second,
+                                        text = attribute.value,
                                         color = MaterialTheme.colorScheme.onBackground,
                                         fontSize = 14.sp,
                                         fontWeight = FontWeight.SemiBold
@@ -1150,7 +1158,13 @@ private fun localizeAbilityAttributeHeader(value: String, language: String): Str
         .trim()
 }
 
-private fun parseDotaAbilityAttributes(json: String): List<Pair<String, String>> {
+private data class DotaAbilityAttribute(
+    val headerFa: String,
+    val headerEn: String?,
+    val value: String
+)
+
+private fun parseDotaAbilityAttributes(json: String): List<DotaAbilityAttribute> {
     return try {
         val array = JSONArray(json)
 
@@ -1158,6 +1172,10 @@ private fun parseDotaAbilityAttributes(json: String): List<Pair<String, String>>
             for (index in 0 until array.length()) {
                 val attribute = array.optJSONObject(index) ?: continue
                 val header = attribute.optString("header").trim().trimEnd(':')
+                val headerEn = attribute.optString("header_en")
+                    .trim()
+                    .trimEnd(':')
+                    .takeIf { it.isNotBlank() }
 
                 val rawValue = attribute.opt("value")
 
@@ -1179,7 +1197,7 @@ private fun parseDotaAbilityAttributes(json: String): List<Pair<String, String>>
                 }
 
                 if (header.isNotBlank() && value.isNotBlank()) {
-                    add(header to value)
+                    add(DotaAbilityAttribute(header, headerEn, value))
                 }
             }
         }

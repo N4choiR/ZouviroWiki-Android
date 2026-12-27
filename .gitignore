@@ -18,3 +18,12 @@ captures/
 *.jks
 *.keystore
 keystore.properties
+
+tools/
+
+games/cs2/src/main/assets/images/guides/_source/
+
+# Local image backups and temporary source files
+.image-originals-backup/
+.webp-staging/
+.dota2-source-temp/

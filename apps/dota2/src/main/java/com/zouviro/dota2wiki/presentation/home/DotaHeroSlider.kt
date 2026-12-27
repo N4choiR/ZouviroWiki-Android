@@ -1,4 +1,4 @@
-﻿package com.zouviro.dota2wiki.presentation.home
+package com.zouviro.dota2wiki.presentation.home
 
 import android.graphics.BitmapFactory
 import androidx.compose.animation.Crossfade
@@ -56,28 +56,28 @@ private data class DotaSlide(
 
 private val dotaSlides = listOf(
     DotaSlide(
-        "images/slider/dota-slide-1.jpg",
+        "images/slider/dota-slide-1.webp",
         "ENTER THE BATTLE",
         "وارد میدان نبرد شوید",
         "Discover the world of Dota 2",
         "جهان شگفت‌انگیز دوتا ۲ را کشف کنید"
     ),
     DotaSlide(
-        "images/slider/dota-slide-2.jpg",
+        "images/slider/dota-slide-2.webp",
         "LEGENDARY HEROES",
         "قهرمانان افسانه‌ای",
         "Every hero has a story",
         "هر قهرمان داستانی برای گفتن دارد"
     ),
     DotaSlide(
-        "images/slider/dota-slide-3.jpg",
+        "images/slider/dota-slide-3.webp",
         "UNLEASH YOUR POWER",
         "قدرت خود را آزاد کنید",
         "Master abilities and strategies",
         "مهارت‌ها و استراتژی‌ها را فرا بگیرید"
     ),
     DotaSlide(
-        "images/slider/dota-slide-4.jpg",
+        "images/slider/dota-slide-4.webp",
         "FIGHT FOR GLORY",
         "برای افتخار بجنگید",
         "Your journey starts here",

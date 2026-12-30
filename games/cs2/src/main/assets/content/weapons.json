@@ -1,1 +1,818 @@
-[{"id":"ak-47","category":"weapon","title":{"en":"AK-47","fa":"ای‌کی ۴۷"},"description":{"en":"A powerful assault rifle known for its high damage and strong recoil.","fa":"یک تفنگ تهاجمی قدرتمند با آسیب بالا و لگد قابل توجه."},"tags":["rifle","terrorist","automatic"],"fields":{"type":"Rifle","side":"Terrorist","fireMode":"Automatic","magazine":"30 rounds"},"image":"images/weapons/ak-47.webp"},{"id":"m4a4","category":"weapon","title":{"en":"M4A4","fa":"ام‌۴ ای۴"},"description":{"en":"A reliable automatic rifle available to the Counter-Terrorist side.","fa":"یک تفنگ خودکار قابل اعتماد که در اختیار نیروهای ضدتروریست قرار دارد."},"tags":["rifle","counter-terrorist","automatic"],"fields":{"type":"Rifle","side":"Counter-Terrorist","fireMode":"Automatic","magazine":"30 rounds"},"image":"images/weapons/m4a4.webp"},{"id":"m4a1-s","category":"weapon","title":{"en":"M4A1-S","fa":"ام‌۴ ای۱ اس"},"description":{"en":"A silenced Counter-Terrorist rifle with controlled recoil and reduced magazine capacity.","fa":"تفنگ ضدتروریست مجهز به صداخفه‌کن با لگد کنترل‌شده و ظرفیت خشاب کمتر."},"tags":["rifle","counter-terrorist","silenced"],"fields":{"type":"Rifle","side":"Counter-Terrorist","fireMode":"Automatic","magazine":"20 rounds"},"image":"images/weapons/m4a1-s.webp"},{"id":"awp","category":"weapon","title":{"en":"AWP","fa":"ای‌دبلیو‌پی"},"description":{"en":"A powerful bolt-action sniper rifle capable of eliminating most enemies with one body shot.","fa":"یک اسنایپر قدرتمند که می‌تواند با یک شلیک به بیشتر نقاط بدن، دشمن را از بین ببرد."},"tags":["sniper","bolt-action","long-range"],"fields":{"type":"Sniper Rifle","side":"Both","fireMode":"Bolt-action","magazine":"5 rounds"},"image":"images/weapons/awp.webp"},{"id":"desert-eagle","category":"weapon","title":{"en":"Desert Eagle","fa":"دزرت ایگل"},"description":{"en":"A high-damage pistol with strong recoil and excellent long-range potential.","fa":"یک تپانچه با آسیب بالا، لگد زیاد و توانایی مؤثر در درگیری‌های دوربرد."},"tags":["pistol","high-damage","semi-automatic"],"fields":{"type":"Pistol","side":"Both","fireMode":"Semi-automatic","magazine":"7 rounds"},"image":"images/weapons/desert-eagle.webp"},{"id":"glock-18","category":"weapon","title":{"en":"Glock-18","fa":"گلاک ۱۸"},"description":{"en":"The standard starting pistol for the Terrorist side, featuring a burst-fire mode.","fa":"تپانچه شروع بازی برای تروریست‌ها که حالت شلیک رگباری نیز دارد."},"tags":["pistol","terrorist","burst"],"fields":{"type":"Pistol","side":"Terrorist","fireMode":"Semi-automatic / Burst","magazine":"20 rounds"},"image":"images/weapons/glock-18.webp"},{"id":"usp-s","category":"weapon","title":{"en":"USP-S","fa":"یو‌اس‌پی اس"},"description":{"en":"A silenced starting pistol for the Counter-Terrorist side.","fa":"تپانچه شروع بازی برای ضدتروریست‌ها که به صداخفه‌کن مجهز است."},"tags":["pistol","counter-terrorist","silenced"],"fields":{"type":"Pistol","side":"Counter-Terrorist","fireMode":"Semi-automatic","magazine":"12 rounds"},"image":"images/weapons/usp-s.webp"},{"id":"mp9","category":"weapon","title":{"en":"MP9","fa":"ام‌پی ۹"},"description":{"en":"A fast-firing submachine gun available to Counter-Terrorists.","fa":"یک مسلسل دستی با سرعت شلیک بالا برای نیروهای ضدتروریست."},"tags":["smg","counter-terrorist","automatic"],"fields":{"type":"SMG","side":"Counter-Terrorist","fireMode":"Automatic","magazine":"30 rounds"},"image":"images/weapons/mp9.webp"},{"id":"mac-10","category":"weapon","title":{"en":"MAC-10","fa":"مک ۱۰"},"description":{"en":"A fast-firing and affordable submachine gun used by Terrorists.","fa":"یک مسلسل دستی سریع و اقتصادی برای نیروهای تروریست."},"tags":["smg","terrorist","automatic"],"fields":{"type":"SMG","side":"Terrorist","fireMode":"Automatic","magazine":"30 rounds"},"image":"images/weapons/mac-10.webp"},{"id":"p90","category":"weapon","title":{"en":"P90","fa":"پی ۹۰"},"description":{"en":"A fully automatic submachine gun with a large magazine.","fa":"یک مسلسل دستی تمام‌خودکار با خشاب بزرگ."},"tags":["smg","automatic","large-magazine"],"fields":{"type":"SMG","side":"Both","fireMode":"Automatic","magazine":"50 rounds"},"image":"images/weapons/p90.webp"}]
+﻿[
+    {
+        "id":  "ak-47",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "AK-47",
+                      "fa":  "ای‌کی ۴۷"
+                  },
+        "description":  {
+                            "en":  "A powerful assault rifle known for its high damage and strong recoil.",
+                            "fa":  "یک تفنگ تهاجمی قدرتمند با آسیب بالا و لگد قابل توجه."
+                        },
+        "tags":  [
+                     "rifle",
+                     "terrorist",
+                     "automatic"
+                 ],
+        "fields":  {
+                       "type":  "Rifle",
+                       "side":  "Terrorist",
+                       "fireMode":  "Automatic",
+                       "magazine":  "30 rounds"
+                   },
+        "image":  "images/weapons/ak-47.webp"
+    },
+    {
+        "id":  "m4a4",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "M4A4",
+                      "fa":  "ام‌۴ ای۴"
+                  },
+        "description":  {
+                            "en":  "A reliable automatic rifle available to the Counter-Terrorist side.",
+                            "fa":  "یک تفنگ خودکار قابل اعتماد که در اختیار نیروهای ضدتروریست قرار دارد."
+                        },
+        "tags":  [
+                     "rifle",
+                     "counter-terrorist",
+                     "automatic"
+                 ],
+        "fields":  {
+                       "type":  "Rifle",
+                       "side":  "Counter-Terrorist",
+                       "fireMode":  "Automatic",
+                       "magazine":  "30 rounds"
+                   },
+        "image":  "images/weapons/m4a4.webp"
+    },
+    {
+        "id":  "m4a1-s",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "M4A1-S",
+                      "fa":  "ام‌۴ ای۱ اس"
+                  },
+        "description":  {
+                            "en":  "A silenced Counter-Terrorist rifle with controlled recoil and reduced magazine capacity.",
+                            "fa":  "تفنگ ضدتروریست مجهز به صداخفه‌کن با لگد کنترل‌شده و ظرفیت خشاب کمتر."
+                        },
+        "tags":  [
+                     "rifle",
+                     "counter-terrorist",
+                     "silenced"
+                 ],
+        "fields":  {
+                       "type":  "Rifle",
+                       "side":  "Counter-Terrorist",
+                       "fireMode":  "Automatic",
+                       "magazine":  "20 rounds"
+                   },
+        "image":  "images/weapons/m4a1-s.webp"
+    },
+    {
+        "id":  "awp",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "AWP",
+                      "fa":  "ای‌دبلیو‌پی"
+                  },
+        "description":  {
+                            "en":  "A powerful bolt-action sniper rifle capable of eliminating most enemies with one body shot.",
+                            "fa":  "یک اسنایپر قدرتمند که می‌تواند با یک شلیک به بیشتر نقاط بدن، دشمن را از بین ببرد."
+                        },
+        "tags":  [
+                     "sniper",
+                     "bolt-action",
+                     "long-range"
+                 ],
+        "fields":  {
+                       "type":  "Sniper Rifle",
+                       "side":  "Both",
+                       "fireMode":  "Bolt-action",
+                       "magazine":  "5 rounds"
+                   },
+        "image":  "images/weapons/awp.webp"
+    },
+    {
+        "id":  "desert-eagle",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "Desert Eagle",
+                      "fa":  "دزرت ایگل"
+                  },
+        "description":  {
+                            "en":  "A high-damage pistol with strong recoil and excellent long-range potential.",
+                            "fa":  "یک تپانچه با آسیب بالا، لگد زیاد و توانایی مؤثر در درگیری‌های دوربرد."
+                        },
+        "tags":  [
+                     "pistol",
+                     "high-damage",
+                     "semi-automatic"
+                 ],
+        "fields":  {
+                       "type":  "Pistol",
+                       "side":  "Both",
+                       "fireMode":  "Semi-automatic",
+                       "magazine":  "7 rounds"
+                   },
+        "image":  "images/weapons/desert-eagle.webp"
+    },
+    {
+        "id":  "glock-18",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "Glock-18",
+                      "fa":  "گلاک ۱۸"
+                  },
+        "description":  {
+                            "en":  "The standard starting pistol for the Terrorist side, featuring a burst-fire mode.",
+                            "fa":  "تپانچه شروع بازی برای تروریست‌ها که حالت شلیک رگباری نیز دارد."
+                        },
+        "tags":  [
+                     "pistol",
+                     "terrorist",
+                     "burst"
+                 ],
+        "fields":  {
+                       "type":  "Pistol",
+                       "side":  "Terrorist",
+                       "fireMode":  "Semi-automatic / Burst",
+                       "magazine":  "20 rounds"
+                   },
+        "image":  "images/weapons/glock-18.webp"
+    },
+    {
+        "id":  "usp-s",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "USP-S",
+                      "fa":  "یو‌اس‌پی اس"
+                  },
+        "description":  {
+                            "en":  "A silenced starting pistol for the Counter-Terrorist side.",
+                            "fa":  "تپانچه شروع بازی برای ضدتروریست‌ها که به صداخفه‌کن مجهز است."
+                        },
+        "tags":  [
+                     "pistol",
+                     "counter-terrorist",
+                     "silenced"
+                 ],
+        "fields":  {
+                       "type":  "Pistol",
+                       "side":  "Counter-Terrorist",
+                       "fireMode":  "Semi-automatic",
+                       "magazine":  "12 rounds"
+                   },
+        "image":  "images/weapons/usp-s.webp"
+    },
+    {
+        "id":  "mp9",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "MP9",
+                      "fa":  "ام‌پی ۹"
+                  },
+        "description":  {
+                            "en":  "A fast-firing submachine gun available to Counter-Terrorists.",
+                            "fa":  "یک مسلسل دستی با سرعت شلیک بالا برای نیروهای ضدتروریست."
+                        },
+        "tags":  [
+                     "smg",
+                     "counter-terrorist",
+                     "automatic"
+                 ],
+        "fields":  {
+                       "type":  "SMG",
+                       "side":  "Counter-Terrorist",
+                       "fireMode":  "Automatic",
+                       "magazine":  "30 rounds"
+                   },
+        "image":  "images/weapons/mp9.webp"
+    },
+    {
+        "id":  "mac-10",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "MAC-10",
+                      "fa":  "مک ۱۰"
+                  },
+        "description":  {
+                            "en":  "A fast-firing and affordable submachine gun used by Terrorists.",
+                            "fa":  "یک مسلسل دستی سریع و اقتصادی برای نیروهای تروریست."
+                        },
+        "tags":  [
+                     "smg",
+                     "terrorist",
+                     "automatic"
+                 ],
+        "fields":  {
+                       "type":  "SMG",
+                       "side":  "Terrorist",
+                       "fireMode":  "Automatic",
+                       "magazine":  "30 rounds"
+                   },
+        "image":  "images/weapons/mac-10.webp"
+    },
+    {
+        "id":  "p90",
+        "category":  "weapon",
+        "title":  {
+                      "en":  "P90",
+                      "fa":  "پی ۹۰"
+                  },
+        "description":  {
+                            "en":  "A fully automatic submachine gun with a large magazine.",
+                            "fa":  "یک مسلسل دستی تمام‌خودکار با خشاب بزرگ."
+                        },
+        "tags":  [
+                     "smg",
+                     "automatic",
+                     "large-magazine"
+                 ],
+        "fields":  {
+                       "type":  "SMG",
+                       "side":  "Both",
+                       "fireMode":  "Automatic",
+                       "magazine":  "50 rounds"
+                   },
+        "image":  "images/weapons/p90.webp"
+    },
+    {
+        "id":  "aug",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "آوگ",
+                      "en":  "AUG"
+                  },
+        "description":  {
+                            "fa":  "تفنگ تهاجمی مجهز به دوربین با دقت بالا و قابلیت شلیک خودکار.",
+                            "en":  "AUG is a rifle available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "rifle",
+                     "counter-terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Counter-Terrorist",
+                       "magazine":  "30 rounds",
+                       "type":  "Rifle",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/aug.webp"
+    },
+    {
+        "id":  "famas",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "فاماس",
+                      "en":  "FAMAS"
+                  },
+        "description":  {
+                            "fa":  "تفنگ تهاجمی اقتصادی با قابلیت شلیک خودکار و رگبار سه‌تیر.",
+                            "en":  "FAMAS is a rifle available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "rifle",
+                     "counter-terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Counter-Terrorist",
+                       "magazine":  "25 rounds",
+                       "type":  "Rifle",
+                       "fireMode":  "Automatic / 3-round Burst"
+                   },
+        "image":  "images/weapons/famas.webp"
+    },
+    {
+        "id":  "g3sg1",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "جی۳ اس‌جی۱",
+                      "en":  "G3SG1"
+                  },
+        "description":  {
+                            "fa":  "تفنگ تک‌تیرانداز خودکار مخصوص نیروهای تروریست.",
+                            "en":  "G3SG1 is a sniper rifle available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "sniper",
+                     "terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Terrorist",
+                       "magazine":  "20 rounds",
+                       "type":  "Sniper Rifle",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/g3sg1.webp"
+    },
+    {
+        "id":  "galil-ar",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "گالیل ای‌آر",
+                      "en":  "Galil AR"
+                  },
+        "description":  {
+                            "fa":  "تفنگ تهاجمی اقتصادی و خودکار در اختیار نیروهای تروریست.",
+                            "en":  "Galil AR is a rifle available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "rifle",
+                     "terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Terrorist",
+                       "magazine":  "35 rounds",
+                       "type":  "Rifle",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/galil-ar.webp"
+    },
+    {
+        "id":  "scar-20",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "اسکار ۲۰",
+                      "en":  "SCAR-20"
+                  },
+        "description":  {
+                            "fa":  "تفنگ تک‌تیرانداز خودکار با قدرت بالا در اختیار نیروهای ضدتروریست.",
+                            "en":  "SCAR-20 is a sniper rifle available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "sniper",
+                     "counter-terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Counter-Terrorist",
+                       "magazine":  "20 rounds",
+                       "type":  "Sniper Rifle",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/scar-20.webp"
+    },
+    {
+        "id":  "sg-553",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "اس‌جی ۵۵۳",
+                      "en":  "SG 553"
+                  },
+        "description":  {
+                            "fa":  "تفنگ تهاجمی مجهز به دوربین مخصوص نیروهای تروریست.",
+                            "en":  "SG 553 is a rifle available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "rifle",
+                     "terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Terrorist",
+                       "magazine":  "30 rounds",
+                       "type":  "Rifle",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/sg-553.webp"
+    },
+    {
+        "id":  "ssg-08",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "اس‌اس‌جی ۰۸",
+                      "en":  "SSG 08"
+                  },
+        "description":  {
+                            "fa":  "تفنگ تک‌تیرانداز سبک با عملکرد گلنگدنی.",
+                            "en":  "SSG 08 is a sniper rifle available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "sniper",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "10 rounds",
+                       "type":  "Sniper Rifle",
+                       "fireMode":  "Bolt-action"
+                   },
+        "image":  "images/weapons/ssg-08.webp"
+    },
+    {
+        "id":  "cz75-auto",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "سی‌زد ۷۵ خودکار",
+                      "en":  "CZ75-Auto"
+                  },
+        "description":  {
+                            "fa":  "تپانچه‌ای تمام‌خودکار با ظرفیت خشاب محدود.",
+                            "en":  "CZ75-Auto is a pistol available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "pistol",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "12 rounds",
+                       "type":  "Pistol",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/cz75-auto.webp"
+    },
+    {
+        "id":  "dual-berettas",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "دو برتا",
+                      "en":  "Dual Berettas"
+                  },
+        "description":  {
+                            "fa":  "دو تپانچه هم‌زمان با ظرفیت خشاب بالا.",
+                            "en":  "Dual Berettas is a pistol available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "pistol",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "30 rounds",
+                       "type":  "Pistol",
+                       "fireMode":  "Semi-automatic"
+                   },
+        "image":  "images/weapons/dual-berettas.webp"
+    },
+    {
+        "id":  "five-seven",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "فایو سون",
+                      "en":  "Five-SeveN"
+                  },
+        "description":  {
+                            "fa":  "تپانچه‌ای دقیق با ظرفیت خشاب بالا مخصوص نیروهای ضدتروریست.",
+                            "en":  "Five-SeveN is a pistol available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "pistol",
+                     "counter-terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Counter-Terrorist",
+                       "magazine":  "20 rounds",
+                       "type":  "Pistol",
+                       "fireMode":  "Semi-automatic"
+                   },
+        "image":  "images/weapons/five-seven.webp"
+    },
+    {
+        "id":  "p2000",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "پی ۲۰۰۰",
+                      "en":  "P2000"
+                  },
+        "description":  {
+                            "fa":  "تپانچه استاندارد و دقیق نیروهای ضدتروریست.",
+                            "en":  "P2000 is a pistol available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "pistol",
+                     "counter-terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Counter-Terrorist",
+                       "magazine":  "13 rounds",
+                       "type":  "Pistol",
+                       "fireMode":  "Semi-automatic"
+                   },
+        "image":  "images/weapons/p2000.webp"
+    },
+    {
+        "id":  "p250",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "پی ۲۵۰",
+                      "en":  "P250"
+                  },
+        "description":  {
+                            "fa":  "تپانچه‌ای اقتصادی با قدرت آسیب مناسب.",
+                            "en":  "P250 is a pistol available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "pistol",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "13 rounds",
+                       "type":  "Pistol",
+                       "fireMode":  "Semi-automatic"
+                   },
+        "image":  "images/weapons/p250.webp"
+    },
+    {
+        "id":  "r8-revolver",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "رولور آر۸",
+                      "en":  "R8 Revolver"
+                  },
+        "description":  {
+                            "fa":  "رولوری قدرتمند با آسیب بالا و مکانیزم شلیک ویژه.",
+                            "en":  "R8 Revolver is a pistol available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "pistol",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "8 rounds",
+                       "type":  "Pistol",
+                       "fireMode":  "Semi-automatic"
+                   },
+        "image":  "images/weapons/r8-revolver.webp"
+    },
+    {
+        "id":  "tec-9",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "تک ۹",
+                      "en":  "Tec-9"
+                  },
+        "description":  {
+                            "fa":  "تپانچه‌ای سریع و قدرتمند مخصوص نیروهای تروریست.",
+                            "en":  "Tec-9 is a pistol available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "pistol",
+                     "terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Terrorist",
+                       "magazine":  "18 rounds",
+                       "type":  "Pistol",
+                       "fireMode":  "Semi-automatic"
+                   },
+        "image":  "images/weapons/tec-9.webp"
+    },
+    {
+        "id":  "mp5-sd",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "ام‌پی۵ اس‌دی",
+                      "en":  "MP5-SD"
+                  },
+        "description":  {
+                            "fa":  "مسلسل دستی مجهز به صداخفه‌کن.",
+                            "en":  "MP5-SD is a smg available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "smg",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "30 rounds",
+                       "type":  "SMG",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/mp5-sd.webp"
+    },
+    {
+        "id":  "mp7",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "ام‌پی۷",
+                      "en":  "MP7"
+                  },
+        "description":  {
+                            "fa":  "مسلسل دستی دقیق با قابلیت شلیک خودکار.",
+                            "en":  "MP7 is a smg available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "smg",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "30 rounds",
+                       "type":  "SMG",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/mp7.webp"
+    },
+    {
+        "id":  "pp-bizon",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "پی‌پی بیزون",
+                      "en":  "PP-Bizon"
+                  },
+        "description":  {
+                            "fa":  "مسلسل دستی با خشاب بزرگ و ظرفیت مهمات بالا.",
+                            "en":  "PP-Bizon is a smg available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "smg",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "64 rounds",
+                       "type":  "SMG",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/pp-bizon.webp"
+    },
+    {
+        "id":  "ump-45",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "یو‌ام‌پی ۴۵",
+                      "en":  "UMP-45"
+                  },
+        "description":  {
+                            "fa":  "مسلسل دستی قدرتمند با ظرفیت خشاب متوسط.",
+                            "en":  "UMP-45 is a smg available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "smg",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "25 rounds",
+                       "type":  "SMG",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/ump-45.webp"
+    },
+    {
+        "id":  "m249",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "ام ۲۴۹",
+                      "en":  "M249"
+                  },
+        "description":  {
+                            "fa":  "مسلسل سنگین با خشاب بسیار بزرگ و قدرت شلیک مداوم.",
+                            "en":  "M249 is a machine gun available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "machine-gun",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "100 rounds",
+                       "type":  "Heavy Machine Gun",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/m249.webp"
+    },
+    {
+        "id":  "mag-7",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "مگ ۷",
+                      "en":  "MAG-7"
+                  },
+        "description":  {
+                            "fa":  "شات‌گان قدرتمند با عملکرد پمپی مخصوص نیروهای ضدتروریست.",
+                            "en":  "MAG-7 is a shotgun available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "shotgun",
+                     "counter-terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Counter-Terrorist",
+                       "magazine":  "5 rounds",
+                       "type":  "Shotgun",
+                       "fireMode":  "Pump-action"
+                   },
+        "image":  "images/weapons/mag-7.webp"
+    },
+    {
+        "id":  "negev",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "نگو",
+                      "en":  "Negev"
+                  },
+        "description":  {
+                            "fa":  "مسلسل سنگین با ظرفیت مهمات بسیار بالا.",
+                            "en":  "Negev is a machine gun available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "machine-gun",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "150 rounds",
+                       "type":  "Heavy Machine Gun",
+                       "fireMode":  "Automatic"
+                   },
+        "image":  "images/weapons/negev.webp"
+    },
+    {
+        "id":  "nova",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "نووا",
+                      "en":  "Nova"
+                  },
+        "description":  {
+                            "fa":  "شات‌گان پمپی با قدرت بالا در فاصله نزدیک.",
+                            "en":  "Nova is a shotgun available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "shotgun",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "8 rounds",
+                       "type":  "Shotgun",
+                       "fireMode":  "Pump-action"
+                   },
+        "image":  "images/weapons/nova.webp"
+    },
+    {
+        "id":  "sawed-off",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "ساود آف",
+                      "en":  "Sawed-Off"
+                  },
+        "description":  {
+                            "fa":  "شات‌گان قدرتمند مخصوص نیروهای تروریست.",
+                            "en":  "Sawed-Off is a shotgun available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "shotgun",
+                     "terrorist",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Terrorist",
+                       "magazine":  "7 rounds",
+                       "type":  "Shotgun",
+                       "fireMode":  "Pump-action"
+                   },
+        "image":  "images/weapons/sawed-off.webp"
+    },
+    {
+        "id":  "xm1014",
+        "category":  "weapon",
+        "title":  {
+                      "fa":  "ایکس‌ام ۱۰۱۴",
+                      "en":  "XM1014"
+                  },
+        "description":  {
+                            "fa":  "شات‌گان نیمه‌خودکار با قابلیت شلیک سریع.",
+                            "en":  "XM1014 is a shotgun available in Counter-Strike 2."
+                        },
+        "tags":  [
+                     "shotgun",
+                     "both",
+                     "weapon"
+                 ],
+        "fields":  {
+                       "side":  "Both",
+                       "magazine":  "7 rounds",
+                       "type":  "Shotgun",
+                       "fireMode":  "Semi-automatic"
+                   },
+        "image":  "images/weapons/xm1014.webp"
+    }
+]

@@ -1,4 +1,4 @@
-package com.zouviro.cs2wiki.presentation.explore
+﻿package com.zouviro.cs2wiki.presentation.explore
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -593,12 +593,26 @@ private fun localizedFieldValue(value: String, language: String): String {
         "Sniper Rifle" -> "تفنگ تک‌تیرانداز"
         "Pistol" -> "تپانچه"
         "SMG" -> "مسلسل دستی"
+        "Shotgun" -> "شات‌گان"
+        "Heavy Machine Gun" -> "مسلسل سنگین"
         "Terrorist" -> "تروریست"
         "Counter-Terrorist" -> "ضدتروریست"
         "Both" -> "هر دو جناح"
         "Automatic" -> "تمام‌خودکار"
         "Semi-automatic" -> "نیمه‌خودکار"
         "Bolt-action" -> "گلنگدنی"
+        "Pump-action" -> "پمپی"
+        "Automatic / 3-round Burst" -> "تمام‌خودکار / رگبار سه‌تیر"
+        "8 rounds" -> "۸ تیر"
+        "10 rounds" -> "۱۰ تیر"
+        "13 rounds" -> "۱۳ تیر"
+        "15 rounds" -> "۱۵ تیر"
+        "18 rounds" -> "۱۸ تیر"
+        "25 rounds" -> "۲۵ تیر"
+        "35 rounds" -> "۳۵ تیر"
+        "64 rounds" -> "۶۴ تیر"
+        "100 rounds" -> "۱۰۰ تیر"
+        "150 rounds" -> "۱۵۰ تیر"
         "Semi-automatic / Burst" -> "نیمه‌خودکار / رگباری"
         "12 rounds" -> "۱۲ گلوله"
         "20 rounds" -> "۲۰ گلوله"
@@ -657,6 +671,10 @@ private fun localizedTag(tag: String, language: String): String {
         "strategy" -> "استراتژی"
         "automatic" -> "تمام‌خودکار"
         "bolt-action" -> "گلنگدنی"
+        "both" -> "هر دو جناح"
+        "machine-gun" -> "مسلسل"
+        "shotgun" -> "شات‌گان"
+        "weapon" -> "سلاح"
         "burst" -> "رگباری"
         "counter-terrorist" -> "ضدتروریست"
         "high-damage" -> "آسیب بالا"
@@ -686,3 +704,4 @@ private fun localizedTag(tag: String, language: String): String {
         else -> tag
     }
 }
+

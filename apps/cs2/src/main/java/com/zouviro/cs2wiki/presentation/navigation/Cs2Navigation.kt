@@ -196,7 +196,7 @@ fun Cs2Navigation(
                 title = { Text(if (language == "fa") "زوویرو ویکی" else "ZouviroWiki") },
                 navigationIcon = {
                     IconButton(onClick = { coroutineScope.launch { drawerState.open() } }) {
-                        Icon(Icons.Filled.Menu, contentDescription = "Open menu")
+                        Icon(Icons.Filled.Menu, contentDescription = if (language == "fa") "باز کردن منو" else "Open menu")
                     }
                 }
             )

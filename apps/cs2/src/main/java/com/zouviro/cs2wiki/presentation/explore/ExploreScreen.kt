@@ -1,4 +1,4 @@
-﻿package com.zouviro.cs2wiki.presentation.explore
+package com.zouviro.cs2wiki.presentation.explore
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -130,6 +130,7 @@ private fun CategoryList(
         } else if (error != null) {
             item {
                 ErrorContent(
+                    language = language,
                     message = error,
                     onRetry = onRetry
                 )
@@ -228,6 +229,7 @@ private fun ContentList(
             isLoading -> LoadingContent()
 
             error != null -> ErrorContent(
+                language = language,
                 message = error,
                 onRetry = onRetry
             )
@@ -320,9 +322,9 @@ private fun ContentCard(
                         Icons.Default.FavoriteBorder
                     },
                     contentDescription = if (isFavorite) {
-                        "Remove from favorites"
+                        if (language == "fa") "حذف از علاقه‌مندی‌ها" else "Remove from favorites"
                     } else {
-                        "Add to favorites"
+                        if (language == "fa") "افزودن به علاقه‌مندی‌ها" else "Add to favorites"
                     },
                     tint = if (isFavorite) {
                         MaterialTheme.colorScheme.primary
@@ -398,9 +400,9 @@ private fun ContentDetail(
                                 Icons.Default.FavoriteBorder
                             },
                             contentDescription = if (isFavorite) {
-                                "Remove from favorites"
+                                if (language == "fa") "حذف از علاقه‌مندی‌ها" else "Remove from favorites"
                             } else {
-                                "Add to favorites"
+                                if (language == "fa") "افزودن به علاقه‌مندی‌ها" else "Add to favorites"
                             },
                             tint = if (isFavorite) {
                                 MaterialTheme.colorScheme.primary
@@ -539,6 +541,7 @@ private fun LoadingContent() {
 
 @Composable
 private fun ErrorContent(
+    language: String,
     message: String,
     onRetry: () -> Unit
 ) {
@@ -550,7 +553,7 @@ private fun ErrorContent(
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         Text(
-            text = message,
+            text = if (language == "fa") "بارگذاری محتوای بازی ناموفق بود" else message,
             color = MaterialTheme.colorScheme.error,
             fontSize = 13.sp
         )
@@ -558,7 +561,7 @@ private fun ErrorContent(
         IconButton(onClick = onRetry) {
             Icon(
                 imageVector = Icons.Default.Refresh,
-                contentDescription = "Retry",
+                contentDescription = if (language == "fa") "تلاش دوباره" else "Retry",
                 tint = MaterialTheme.colorScheme.primary
             )
         }
@@ -621,6 +624,10 @@ private fun localizedFieldValue(value: String, language: String): String {
         "50 rounds" -> "۵۰ گلوله"
         "7 rounds" -> "۷ گلوله"
         "Defusal" -> "خنثی‌سازی بمب"
+        "Hostage Rescue" -> "نجات گروگان"
+        "Hostage areas" -> "مناطق گروگان‌ها"
+        "Arms Race" -> "رقابت تسلیحاتی"
+        "N/A" -> "نامشخص"
         "A and B" -> "سایت A و B"
         "Beginner friendly" -> "مناسب مبتدی‌ها"
         "Beginner" -> "مبتدی"
@@ -694,6 +701,16 @@ private fun localizedTag(tag: String, language: String): String {
         "utility" -> "تجهیزات کمکی"
         "vertical" -> "عمودی"
         "competitive" -> "رقابتی"
+        "angles" -> "زوایای درگیری"
+        "hostage" -> "گروگان‌گیری"
+        "indoor" -> "محیط داخلی"
+        "outdoor" -> "محیط بیرونی"
+        "close-range" -> "برد نزدیک"
+        "compact" -> "کوچک و فشرده"
+        "waterways" -> "مسیرهای آبی"
+        "airport" -> "فرودگاه"
+        "jungle" -> "جنگلی"
+        "arms-race" -> "رقابت تسلیحاتی"
         "eagle" -> "عقاب"
         "global-elite" -> "نخبه جهانی"
         "gold-nova" -> "نوا طلایی"
@@ -704,4 +721,3 @@ private fun localizedTag(tag: String, language: String): String {
         else -> tag
     }
 }
-

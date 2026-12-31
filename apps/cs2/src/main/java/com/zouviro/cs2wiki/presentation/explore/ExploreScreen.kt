@@ -73,7 +73,7 @@ fun ExploreScreen(
             state.selectedCategory != null -> {
                 ContentList(
                     language = language,
-                    title = if (language == "fa") when (state.selectedCategory) { "weapon" -> "سلاح‌ها"; "knifes" -> "چاقوها"; "map" -> "نقشه‌ها"; "rank" -> "رتبه‌ها"; "guide" -> "راهنماها"; else -> "کاوش" } else state.categories.firstOrNull { it.id == state.selectedCategory }?.title ?: "Explore",
+                    title = if (language == "fa") when (state.selectedCategory) { "weapon" -> "سلاح‌ها"; "equipment" -> "تجهیزات"; "knifes" -> "چاقوها"; "map" -> "نقشه‌ها"; "rank" -> "رتبه‌ها"; "guide" -> "راهنماها"; else -> "کاوش" } else state.categories.firstOrNull { it.id == state.selectedCategory }?.title ?: "Explore",
                     items = state.items,
                     favoriteIds = favoriteIds,
                     isLoading = state.isLoading,
@@ -174,14 +174,14 @@ private fun CategoryCard(
                 verticalArrangement = Arrangement.spacedBy(7.dp)
             ) {
                 Text(
-                    text = if (language == "fa") when (category.id) { "weapon" -> "سلاح‌ها"; "knifes" -> "چاقوها"; "map" -> "نقشه‌ها"; "rank" -> "رتبه‌ها"; "guide" -> "راهنماها"; else -> category.title } else category.title,
+                    text = if (language == "fa") when (category.id) { "weapon" -> "سلاح‌ها"; "equipment" -> "تجهیزات"; "knifes" -> "چاقوها"; "map" -> "نقشه‌ها"; "rank" -> "رتبه‌ها"; "guide" -> "راهنماها"; else -> category.title } else category.title,
                     color = MaterialTheme.colorScheme.onBackground,
                     fontSize = 17.sp,
                     fontWeight = FontWeight.Bold
                 )
 
                 Text(
-                    text = if (language == "fa") when (category.id) { "weapon" -> "تفنگ‌ها، تپانچه‌ها و تجهیزات"; "knifes" -> "انواع چاقوهای کانتر استرایک ۲"; "map" -> "آشنایی با میدان‌های نبرد رقابتی"; "rank" -> "سیستم رتبه‌بندی رقابتی"; "guide" -> "نکته‌ها و آموزش‌های بازیکنان"; else -> category.description } else category.description,
+                    text = if (language == "fa") when (category.id) { "weapon" -> "تفنگ‌ها، تپانچه‌ها و تجهیزات"; "knifes" -> "انواع چاقوهای کانتر استرایک ۲"; "equipment" -> "نارنجک‌ها و تجهیزات تاکتیکی"; "map" -> "آشنایی با میدان‌های نبرد رقابتی"; "rank" -> "سیستم رتبه‌بندی رقابتی"; "guide" -> "نکته‌ها و آموزش‌های بازیکنان"; else -> category.description } else category.description,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     fontSize = 12.sp
                 )
@@ -597,7 +597,7 @@ private fun localizedFieldValue(value: String, language: String): String {
         "Pistol" -> "تپانچه"
         "SMG" -> "مسلسل دستی"
         "Shotgun" -> "شات‌گان"
-        "Heavy Machine Gun" -> "????? ?????"
+        "Heavy Machine Gun" -> "مسلسل سنگین"
         "Knife" -> "چاقو"
         "Melee" -> "نزدیک‌برد"
         "Terrorist" -> "تروریست"
@@ -652,6 +652,10 @@ private fun localizedFieldValue(value: String, language: String): String {
         "Economy" -> "اقتصاد"
         "Movement" -> "حرکت"
         "Utility" -> "تجهیزات کمکی"
+        "Grenade" -> "نارنجک"
+        "Armor" -> "زره"
+        "Electroshock Weapon" -> "سلاح شوک الکتریکی"
+        "Objective" -> "هدف مأموریت"
         "1" -> "۱"
         "2" -> "۲"
         "3" -> "۳"
@@ -669,6 +673,21 @@ private fun localizedTag(tag: String, language: String): String {
 
     return when (tag) {
         "aim" -> "نشانه‌گیری"
+        "grenade" -> "نارنجک"
+        "explosive" -> "انفجاری"
+        "flash" -> "فلش"
+        "smoke" -> "دودزا"
+        "fire" -> "آتش‌زا"
+        "decoy" -> "فریب‌دهنده"
+        "armor" -> "زره"
+        "protection" -> "محافظت"
+        "helmet" -> "کلاه"
+        "equipment" -> "تجهیزات"
+        "defuse" -> "خنثی‌سازی"
+        "taser" -> "شوکر"
+        "melee-range" -> "فاصله نزدیک"
+        "objective" -> "هدف مأموریت"
+        "bomb" -> "بمب"
         "basics" -> "مبانی"
         "beginner" -> "مبتدی"
         "buying" -> "خرید تجهیزات"

@@ -213,7 +213,7 @@ private fun FavoriteCard(
                 )
 
                 Text(
-                    text = if (language == "fa") when (item.category) { "weapon" -> "سلاح"; "map" -> "نقشه"; "rank" -> "رتبه"; "guide" -> "راهنما"; else -> item.category } else item.category.replaceFirstChar { it.uppercase() },
+                    text = if (language == "fa") when (item.category) { "weapon" -> "سلاح"; "equipment" -> "تجهیزات"; "map" -> "نقشه"; "rank" -> "رتبه"; "guide" -> "راهنما"; else -> item.category } else item.category.replaceFirstChar { it.uppercase() },
                     color = MaterialTheme.colorScheme.primary,
                     fontSize = 11.sp,
                     fontWeight = FontWeight.SemiBold

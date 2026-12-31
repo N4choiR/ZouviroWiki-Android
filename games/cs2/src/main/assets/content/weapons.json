@@ -1298,5 +1298,238 @@
       "fireMode": "Melee"
     },
     "image": "images/weapons/kukri-knife.webp"
+  },
+  {
+    "id": "he-grenade",
+    "category": "equipment",
+    "title": {
+      "en": "HE Grenade",
+      "fa": "نارنج انفجاری"
+    },
+    "description": {
+      "en": "An explosive grenade that deals damage to enemies within its blast radius.",
+      "fa": "نارنجی که با انفجارش به دشمنان آسیب وارد می‌کند."
+    },
+    "tags": [
+      "grenade",
+      "explosive"
+    ],
+    "fields": {
+      "type": "Grenade",
+      "side": "Both"
+    },
+    "image": "images/equipment/he-grenade.png"
+  },
+  {
+    "id": "flashbang",
+    "category": "equipment",
+    "title": {
+      "en": "Flashbang",
+      "fa": "نارنج فلش"
+    },
+    "description": {
+      "en": "A tactical grenade that blinds and deafens players who face its detonation.",
+      "fa": "با نور شدید و صدای بلند، دید و شنوایی دشمنان را مدت کوتاهی مختل می‌کند."
+    },
+    "tags": [
+      "grenade",
+      "flash"
+    ],
+    "fields": {
+      "type": "Grenade",
+      "side": "Both"
+    },
+    "image": "images/equipment/flashbang.png"
+  },
+  {
+    "id": "smoke-grenade",
+    "category": "equipment",
+    "title": {
+      "en": "Smoke Grenade",
+      "fa": "نارنج دودزا"
+    },
+    "description": {
+      "en": "Creates a smoke cloud that blocks vision and can disrupt enemy sightlines.",
+      "fa": "ابری از دود ایجاد می‌کند و دید دشمنان را مسدود می‌کند."
+    },
+    "tags": [
+      "grenade",
+      "smoke"
+    ],
+    "fields": {
+      "type": "Grenade",
+      "side": "Both"
+    },
+    "image": "images/equipment/smoke-grenade.png"
+  },
+  {
+    "id": "molotov",
+    "category": "equipment",
+    "title": {
+      "en": "Molotov",
+      "fa": "مولوتوف"
+    },
+    "description": {
+      "en": "Creates a pool of fire that damages players who enter it.",
+      "fa": "با ایجاد منطقه‌ای آتشی، به دشمنان آسیب می‌رساند و مسیر آنها را مسدود می‌کند."
+    },
+    "tags": [
+      "grenade",
+      "fire"
+    ],
+    "fields": {
+      "type": "Incendiary Grenade",
+      "side": "Terrorist"
+    },
+    "image": "images/equipment/molotov.png"
+  },
+  {
+    "id": "incendiary-grenade",
+    "category": "equipment",
+    "title": {
+      "en": "Incendiary Grenade",
+      "fa": "نارنج آتش‌زا"
+    },
+    "description": {
+      "en": "A Counter-Terrorist incendiary grenade that spreads fire across an area.",
+      "fa": "نارنج آتش‌زای تیم ضدتروریست که منطقه‌ای از زمین را مشتعل می‌کند."
+    },
+    "tags": [
+      "grenade",
+      "fire"
+    ],
+    "fields": {
+      "type": "Incendiary Grenade",
+      "side": "Counter-Terrorist"
+    },
+    "image": "images/equipment/incendiary-grenade.png"
+  },
+  {
+    "id": "decoy-grenade",
+    "category": "equipment",
+    "title": {
+      "en": "Decoy Grenade",
+      "fa": "نارنج فریب‌دهنده"
+    },
+    "description": {
+      "en": "Mimics weapon sounds to distract and mislead opponents.",
+      "fa": "صدای تیراندازی سلاح را شبیه‌سازی می‌کند تا دشمن را گمراه کند."
+    },
+    "tags": [
+      "grenade",
+      "decoy"
+    ],
+    "fields": {
+      "type": "Grenade",
+      "side": "Both"
+    },
+    "image": "images/equipment/decoy-grenade.png"
+  },
+  {
+    "id": "kevlar-vest",
+    "category": "equipment",
+    "title": {
+      "en": "Kevlar Vest",
+      "fa": "جلیقه ضدگلوله"
+    },
+    "description": {
+      "en": "Provides body armor and reduces damage from incoming attacks.",
+      "fa": "از بدن در برابر بخشی از آسیب تیراندازی محافظت می‌کند."
+    },
+    "tags": [
+      "armor",
+      "protection"
+    ],
+    "fields": {
+      "type": "Armor",
+      "side": "Both"
+    },
+    "image": "images/equipment/kevlar-vest.png"
+  },
+  {
+    "id": "kevlar-helmet",
+    "category": "equipment",
+    "title": {
+      "en": "Kevlar + Helmet",
+      "fa": "جلیقه و کلاه ضدگلوله"
+    },
+    "description": {
+      "en": "Provides body armor and head protection against incoming attacks.",
+      "fa": "ترکیب جلیقه ضدگلوله و کلاه برای محافظت بهتر از سر و بدن."
+    },
+    "tags": [
+      "armor",
+      "helmet",
+      "protection"
+    ],
+    "fields": {
+      "type": "Armor",
+      "side": "Both"
+    },
+    "image": "images/equipment/kevlar-and-helmet.png"
+  },
+  {
+    "id": "defuse-kit",
+    "category": "equipment",
+    "title": {
+      "en": "Defuse Kit",
+      "fa": "کیت خنثی‌سازی"
+    },
+    "description": {
+      "en": "Allows Counter-Terrorists to defuse the planted C4 faster.",
+      "fa": "ابزاری برای خنثی کردن سریع‌تر بمب C4."
+    },
+    "tags": [
+      "equipment",
+      "defuse"
+    ],
+    "fields": {
+      "type": "Utility",
+      "side": "Counter-Terrorist"
+    },
+    "image": "images/equipment/defuse-kit.png"
+  },
+  {
+    "id": "zeus-x27",
+    "category": "equipment",
+    "title": {
+      "en": "Zeus x27",
+      "fa": "زئوس ایکس 27"
+    },
+    "description": {
+      "en": "A single-shot taser that eliminates an enemy at very close range.",
+      "fa": "سلاح شوک الکتریکی برای از پای درآوردن دشمن در فاصله نزدیک."
+    },
+    "tags": [
+      "taser",
+      "melee-range"
+    ],
+    "fields": {
+      "type": "Electroshock Weapon",
+      "side": "Both"
+    },
+    "image": "images/equipment/zeus-x27.png"
+  },
+  {
+    "id": "c4",
+    "category": "equipment",
+    "title": {
+      "en": "C4 Explosive",
+      "fa": "بمب C4"
+    },
+    "description": {
+      "en": "The Terrorist team's objective explosive, which must be planted at a bomb site.",
+      "fa": "متفجره‌ای که توسط تیم تروریست کاشته می‌شود و باید توسط تیم ضدتروریست خنثی شود."
+    },
+    "tags": [
+      "objective",
+      "explosive",
+      "bomb"
+    ],
+    "fields": {
+      "type": "Objective",
+      "side": "Terrorist"
+    },
+    "image": "images/equipment/c4.png"
   }
 ]

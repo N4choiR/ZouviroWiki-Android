@@ -73,7 +73,7 @@ fun ExploreScreen(
             state.selectedCategory != null -> {
                 ContentList(
                     language = language,
-                    title = if (language == "fa") when (state.selectedCategory) { "weapon" -> "سلاح‌ها"; "map" -> "نقشه‌ها"; "rank" -> "رتبه‌ها"; "guide" -> "راهنماها"; else -> "کاوش" } else state.categories.firstOrNull { it.id == state.selectedCategory }?.title ?: "Explore",
+                    title = if (language == "fa") when (state.selectedCategory) { "weapon" -> "سلاح‌ها"; "knifes" -> "چاقوها"; "map" -> "نقشه‌ها"; "rank" -> "رتبه‌ها"; "guide" -> "راهنماها"; else -> "کاوش" } else state.categories.firstOrNull { it.id == state.selectedCategory }?.title ?: "Explore",
                     items = state.items,
                     favoriteIds = favoriteIds,
                     isLoading = state.isLoading,
@@ -174,14 +174,14 @@ private fun CategoryCard(
                 verticalArrangement = Arrangement.spacedBy(7.dp)
             ) {
                 Text(
-                    text = if (language == "fa") when (category.id) { "weapon" -> "سلاح‌ها"; "map" -> "نقشه‌ها"; "rank" -> "رتبه‌ها"; "guide" -> "راهنماها"; else -> category.title } else category.title,
+                    text = if (language == "fa") when (category.id) { "weapon" -> "سلاح‌ها"; "knifes" -> "چاقوها"; "map" -> "نقشه‌ها"; "rank" -> "رتبه‌ها"; "guide" -> "راهنماها"; else -> category.title } else category.title,
                     color = MaterialTheme.colorScheme.onBackground,
                     fontSize = 17.sp,
                     fontWeight = FontWeight.Bold
                 )
 
                 Text(
-                    text = if (language == "fa") when (category.id) { "weapon" -> "تفنگ‌ها، تپانچه‌ها و تجهیزات"; "map" -> "آشنایی با میدان‌های نبرد رقابتی"; "rank" -> "سیستم رتبه‌بندی رقابتی"; "guide" -> "نکته‌ها و آموزش‌های بازیکنان"; else -> category.description } else category.description,
+                    text = if (language == "fa") when (category.id) { "weapon" -> "تفنگ‌ها، تپانچه‌ها و تجهیزات"; "knifes" -> "انواع چاقوهای کانتر استرایک ۲"; "map" -> "آشنایی با میدان‌های نبرد رقابتی"; "rank" -> "سیستم رتبه‌بندی رقابتی"; "guide" -> "نکته‌ها و آموزش‌های بازیکنان"; else -> category.description } else category.description,
                     color = MaterialTheme.colorScheme.onSurfaceVariant,
                     fontSize = 12.sp
                 )
@@ -597,7 +597,9 @@ private fun localizedFieldValue(value: String, language: String): String {
         "Pistol" -> "تپانچه"
         "SMG" -> "مسلسل دستی"
         "Shotgun" -> "شات‌گان"
-        "Heavy Machine Gun" -> "مسلسل سنگین"
+        "Heavy Machine Gun" -> "????? ?????"
+        "Knife" -> "چاقو"
+        "Melee" -> "نزدیک‌برد"
         "Terrorist" -> "تروریست"
         "Counter-Terrorist" -> "ضدتروریست"
         "Both" -> "هر دو جناح"
@@ -685,6 +687,8 @@ private fun localizedTag(tag: String, language: String): String {
         "burst" -> "رگباری"
         "counter-terrorist" -> "ضدتروریست"
         "high-damage" -> "آسیب بالا"
+        "knife" -> "چاقو"
+        "melee" -> "سلاح سرد"
         "large-magazine" -> "خشاب بزرگ"
         "long-range" -> "برد بلند"
         "pistol" -> "تپانچه"

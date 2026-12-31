@@ -55,6 +55,7 @@ class ExploreViewModel(
                 val allItems = repository.getAll()
                 val categories = listOf(
                     ExploreCategoryUiModel("weapon", "Weapons", "Rifles, pistols and equipment", allItems.count { it.category.equals("weapon", ignoreCase = true) }),
+                    ExploreCategoryUiModel("knifes", "Knifes", "CS2 knives and blades", allItems.count { it.category.equals("knifes", ignoreCase = true) }),
                     ExploreCategoryUiModel("map", "Maps", "Explore competitive battlefields", allItems.count { it.category.equals("map", ignoreCase = true) }),
                     ExploreCategoryUiModel("rank", "Ranks", "Competitive ranking system", allItems.count { it.category.equals("rank", ignoreCase = true) }),
                     ExploreCategoryUiModel("guide", "Guides", "Tips for players", allItems.count { it.category.equals("guide", ignoreCase = true) })
